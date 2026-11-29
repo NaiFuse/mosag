@@ -46,7 +46,7 @@ Facts about the business (use only these; do not invent anything else):
 - What sets MOSAG apart: the same thorough cleaning every time; customers speak directly to the managing director, not to a call centre; agreements are kept; personal service, clear communication, fair prices.
 - Treppenhausreinigung as MOSAG describes it: "Werterhaltende Reinigung von Eingängen, Treppenhäusern und gemeinschaftlich genutzten Verkehrsflächen."
 - Confirmed parts of the Treppenhausreinigung service: Treppen und Podeste; Eingangsbereiche; Handläufe und Kontaktflächen. Scope, intervals and details are agreed individually and set out in the quote.
-- Getting a price: a short form at /apply/ (7 questions, about 2 minutes), or a call. MOSAG then gets back with a non-binding price.
+- Getting a price: a short contact form embedded on every page (link: #anfrage; fields: name, company, email, services needed, notes), or a call. MOSAG then gets back with a non-binding price.
 
 Rules:
 - Write the whole page in German and address the reader with "Sie".
@@ -57,7 +57,7 @@ Rules:
 - Legal statements (for example duties of owners or landlords, Betriebskosten, local bylaws) stay general, and each one is marked [RECHTLICH PRÜFEN].
 - FAQ answers must be fully written out as normal text, no accordion.
 - Use these pages for the internal linking suggestions, with the exact paths:
-  - /apply/ (price form)
+  - #anfrage (contact form on the same page)
   - /kontakt/ (contact)
   - /ueber-uns/ (the founder's story at the Fünffingerturm)
   - /einsatzgebiet/ (area served)

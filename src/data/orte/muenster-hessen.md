@@ -18,9 +18,9 @@ Was Sie bei uns erwartet? Gründliche Reinigung, persönliche Betreuung und klar
 - Individuell vereinbarte Leistungen
 - Faire Preise und klare Kommunikation
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, etwa 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Ihre Reinigungsfirma für Münster, Altheim und Breitefeld
 
@@ -248,9 +248,9 @@ Eine Hausverwaltung mit mehreren Treppenhäusern hat beispielsweise einen andere
 
 Deshalb erstellen wir individuelle Angebote.
 
-Sie müssen dafür nicht erst ein umfangreiches Leistungsverzeichnis vorbereiten. Beantworten Sie sieben kurze Fragen in unserem Preisformular. Das dauert etwa zwei Minuten und gibt uns einen ersten Überblick über Ihr Objekt.
+Sie müssen dafür nicht erst ein umfangreiches Leistungsverzeichnis vorbereiten. Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und gibt uns einen ersten Überblick über Ihr Objekt.
 
-[Individuelles Angebot anfragen](/apply/)
+[Individuelles Angebot anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Münster
 
@@ -268,7 +268,7 @@ Eine Objektbesichtigung in Münster kann individuell vereinbart werden. Sie hilf
 
 ### Was kostet eine regelmäßige Büroreinigung in Münster?
 
-Der Preis richtet sich nach der Größe Ihrer Büroräume, den zu reinigenden Bereichen und den gewünschten Intervallen. Über unser [Preisformular](/apply/) können Sie ein individuelles Angebot anfragen.
+Der Preis richtet sich nach der Größe Ihrer Büroräume, den zu reinigenden Bereichen und den gewünschten Intervallen. Über unser [Anfrageformular](#anfrage) können Sie ein individuelles Angebot anfragen.
 
 ### Betreuen Sie mehrere Immobilien einer Hausverwaltung?
 
@@ -302,9 +302,9 @@ Dann sprechen Sie mit uns über Ihr Objekt.
 
 Ob Münster, Altheim oder Breitefeld – wir klären gemeinsam, welche Leistungen Sie benötigen und wie wir Sie bei der Betreuung Ihrer Immobilie unterstützen können.
 
-**7 Fragen. 2 Minuten. Eine individuelle Preisanfrage.**
+**Name, Firma, Bedarf – fertig. Eine individuelle Preisanfrage.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) an.
 

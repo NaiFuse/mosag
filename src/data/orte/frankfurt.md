@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Frankfurt am Main – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Bankenviertel, Westend, Sachsenhausen, Niederrad & alle Stadtteile
 h1: Gebäudereinigung Frankfurt – zuverlässig, gründlich und persönlich
-description: Gebäudereinigung in Frankfurt für Büros, Hausverwaltungen und Gewerbe. Direkt mit dem Geschäftsführer sprechen. In 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Frankfurt für Büros, Hausverwaltungen und Gewerbe. Direkt mit dem Geschäftsführer sprechen. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Frankfurt am Main – persönlich betreut aus Darmstadt.
 ---
 
@@ -18,9 +18,9 @@ Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callc
 - Klare Absprachen und faire Preise
 - Individuelle Leistungen für Ihr Objekt
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
-Sieben Fragen, rund zwei Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Ihr Gebäudeservice für Frankfurt und seine Stadtteile
 
@@ -250,7 +250,7 @@ Ja, entsprechende Anfragen nehmen wir gerne entgegen. Welche Treppenhäuser, Ein
 
 ### Was kostet eine Gebäudereinigung in Frankfurt?
 
-Der Preis richtet sich nach der Größe, Nutzung und Beschaffenheit Ihrer Immobilie sowie dem gewünschten Leistungsumfang und den Reinigungsintervallen. Über unser [Preisformular](/apply/) können Sie in rund zwei Minuten eine individuelle Anfrage stellen.
+Der Preis richtet sich nach der Größe, Nutzung und Beschaffenheit Ihrer Immobilie sowie dem gewünschten Leistungsumfang und den Reinigungsintervallen. Über unser [Anfrageformular](#anfrage) können Sie eine individuelle Anfrage stellen.
 
 ### Können Hausverwaltungen mehrere Immobilien betreuen lassen?
 
@@ -280,11 +280,11 @@ Sie suchen eine Reinigungsfirma in Frankfurt, die gründlich arbeitet, erreichba
 
 Dann erzählen Sie uns kurz von Ihrer Immobilie.
 
-Unser Preisformular besteht aus sieben Fragen und dauert rund zwei Minuten. So erfahren wir, welche Leistungen Sie benötigen, und können ein individuelles Angebot für Ihr Objekt vorbereiten.
+Unser Anfrageformular ist kurz und schnell ausgefüllt. So erfahren wir, welche Leistungen Sie benötigen, und können ein individuelles Angebot für Ihr Objekt vorbereiten.
 
-**Sieben Fragen. Zwei Minuten. Ihr individuelles Angebot.**
+**Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).
 

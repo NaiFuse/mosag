@@ -16,9 +16,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 - Klare Absprachen und faire Preise.
 - Nur rund acht Kilometer Luftlinie von Pfungstadt entfernt.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, ca. 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Ihre Reinigungsfirma für Pfungstadt und Umgebung
 
@@ -231,11 +231,11 @@ Für die Angebotserstellung sind unter anderem folgende Faktoren relevant:
 
 Deshalb erstellen wir individuelle Angebote, statt Ihnen einen pauschalen Preis zu nennen, der möglicherweise nicht zu Ihrem Objekt passt.
 
-Über unser kurzes Preisformular können Sie uns mit sieben Fragen die wichtigsten Informationen zu Ihrer Immobilie mitteilen.
+Über unser kurzes Anfrageformular können Sie uns die wichtigsten Informationen zu Ihrer Immobilie mitteilen.
 
-Das dauert ungefähr zwei Minuten.
+Das geht schnell.
 
-[Jetzt individuelle Reinigungskosten anfragen.](/apply/)
+[Jetzt individuelle Reinigungskosten anfragen.](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Pfungstadt
 
@@ -277,11 +277,11 @@ Nein. Unser Unternehmensstandort befindet sich in der Moltkestraße 10 in Darmst
 
 ### Wie erreiche ich MOSAG persönlich?
 
-Unter der Telefonnummer [+49 172 3103033](tel:+491723103033) erreichen Sie Ihren direkten Ansprechpartner Mohamed El Yassini. Alternativ können Sie uns über das [Kontaktformular](/kontakt/) oder unser [Preisformular](/apply/) eine Anfrage senden.
+Unter der Telefonnummer [+49 172 3103033](tel:+491723103033) erreichen Sie Ihren direkten Ansprechpartner Mohamed El Yassini. Alternativ können Sie uns über das [Kontaktformular](/kontakt/) oder unser [Anfrageformular](#anfrage) eine Anfrage senden.
 
 Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Seeheim-Jugenheim](/einsatzgebiet/seeheim-jugenheim/), [Gebäudereinigung Griesheim](/einsatzgebiet/griesheim/) und [Gebäudereinigung Mühltal](/einsatzgebiet/muehltal/).
 
-## Ihre Gebäudereinigung in Pfungstadt beginnt mit sieben Fragen
+## Ihre Gebäudereinigung in Pfungstadt beginnt mit einer kurzen Anfrage
 
 Sie suchen eine Reinigungsfirma, bei der Sie wissen, wer Ihr Ansprechpartner ist, was vereinbart wurde und welche Leistungen Sie erhalten?
 
@@ -289,8 +289,8 @@ Dann sprechen Sie mit uns über Ihre Immobilie.
 
 Ob Büro in der Robert-Bosch-Straße, Mehrfamilienhaus in Hahn oder Geschäft in der Pfungstädter Innenstadt: Wir erstellen Ihnen ein individuelles Angebot, das zu Ihrem Objekt passt.
 
-**7 Fragen. 2 Minuten. Ein Angebot für Ihr Gebäude.**
+**Name, Firma, Bedarf – fertig. Ein Angebot für Ihr Gebäude.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit Mohamed El Yassini: [+49 172 3103033](tel:+491723103033).

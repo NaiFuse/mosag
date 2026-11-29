@@ -61,3 +61,4 @@ Offen: /leistungen/hausmeisterservice/: 1 × [BESTÄTIGEN] (Reparaturen/Technik)
 Offen: /leistungen/sonderreinigung/: 2 × [BESTÄTIGEN] (Grundreinigung, Arbeiten bei Veranstaltungen); kurzfristige Einsätze und Referenzprojekt klären; genannte Orte bestätigen.
 Offen: /leistungen/winterdienst/: 3 × [BESTÄTIGEN] (Dokumentation, Räum-/Streuleistungen & Geräte, Abrechnungsmodelle), mehrere [RECHTLICH PRÜFEN], genannte Orte bestätigen.
 - Schema: Öffnungszeiten und Geo-Koordinaten ergänzen, sobald bestätigt; danach mit dem Google Rich Results Test prüfen.
+| alle Seiten | Fragen-Flow `/apply/` entfernt. Stattdessen einfaches Anfrageformular (Name, Firma, E-Mail, Leistungen, Hinweise) im CTA-Block jeder Seite (`#anfrage`); auf Leistungsseiten ist die Leistung vorausgewählt. Alle `/apply/`-Links und Texte zu „7 Fragen / 2 Minuten“ in Artikeln, Ortsseiten und Meta-Descriptions angepasst. 301 `/apply/` → `/kontakt/#anfrage` | 2026-11-29 | Einfachere Conversion |

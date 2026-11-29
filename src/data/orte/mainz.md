@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Mainz – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Altstadt, Neustadt, Hechtsheim, Gonsenheim & alle 15 Stadtteile
 h1: Gebäudereinigung Mainz – gründlich, zuverlässig und persönlich
-description: Gebäudereinigung in Mainz für Büros, Gewerbe und Hausverwaltungen. Konstant gründlich, persönlicher Kontakt, faire Preise. In 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Mainz für Büros, Gewerbe und Hausverwaltungen. Konstant gründlich, persönlicher Kontakt, faire Preise. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in der Landeshauptstadt Mainz und allen 15 Stadtteilen – persönlich betreut aus Darmstadt.
 ---
 
@@ -13,7 +13,7 @@ MOSAG Gebäudeservice ist Ihr regionaler Ansprechpartner für professionelle Geb
 
 Bei uns wissen Sie, wer für Ihr Objekt verantwortlich ist, welche Leistungen vereinbart wurden und an wen Sie sich bei Fragen wenden können.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt in 2 Minuten Ihren Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Ihren Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Mainz und seine Stadtteile
 
@@ -207,7 +207,7 @@ Bei der Abstimmung sind insbesondere folgende örtliche Gegebenheiten relevant:
 - Neustadt und Zollhafen: Parkmöglichkeiten und Gebäudezugänge entlang der Rheinallee.
 - Innenstadt: mögliche Verkehrseinschränkungen während der Fastnacht oder Johannisnacht.
 
-Sie müssen für eine Objektanfrage nicht nach Darmstadt fahren. Kontaktieren Sie uns telefonisch oder über unser [Preisformular](/apply/), um die weiteren Schritte zu besprechen.
+Sie müssen für eine Objektanfrage nicht nach Darmstadt fahren. Kontaktieren Sie uns telefonisch oder über unser [Anfrageformular](#anfrage), um die weiteren Schritte zu besprechen.
 
 **Unser Unternehmensstandort:**
 
@@ -234,9 +234,9 @@ Für die Angebotserstellung berücksichtigen wir unter anderem:
 
 Damit Sie nicht lange auf der Suche nach einem passenden Ansprechpartner sind, haben wir unsere Preisanfrage bewusst einfach gestaltet.
 
-**7 Fragen. Rund 2 Minuten. Eine individuelle Preisanfrage für Ihr Objekt.**
+**Name, Firma, Bedarf – fertig. Eine individuelle Preisanfrage für Ihr Objekt.**
 
-[Jetzt Preis anfragen](/apply/)
+[Jetzt Preis anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Mainz
 
@@ -278,7 +278,7 @@ Achten Sie auf einen klar definierten Leistungsumfang, nachvollziehbare Preise, 
 
 ### Wie erhalte ich ein Angebot für meine Immobilie in Mainz?
 
-Beantworten Sie die sieben Fragen in unserem [Preisformular](/apply/). Das dauert rund zwei Minuten. Alternativ erreichen Sie Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033), um Ihre Anforderungen persönlich zu besprechen.
+Füllen Sie unser [Anfrageformular](#anfrage) aus. Das geht schnell. Alternativ erreichen Sie Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033), um Ihre Anforderungen persönlich zu besprechen.
 
 Auch in Ihrer Umgebung erreichbar: [Gebäudereinigung Wiesbaden](/einsatzgebiet/wiesbaden/), [Gebäudereinigung Rüsselsheim](/einsatzgebiet/ruesselsheim/) und [Gebäudereinigung Groß-Gerau](/einsatzgebiet/gross-gerau/).
 
@@ -292,6 +292,6 @@ Ob Büro in Hechtsheim, Mehrfamilienhaus in Gonsenheim oder Geschäft in der Mai
 
 **Schauen Sie sich an, was die Reinigung Ihres Objekts kostet.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt in 2 Minuten Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 [Persönlichen Kontakt aufnehmen](/kontakt/) oder direkt anrufen: [+49 172 3103033](tel:+491723103033)

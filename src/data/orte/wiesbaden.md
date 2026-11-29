@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Wiesbaden – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Biebrich, Schierstein, Erbenheim & alle Stadtteile
 h1: Gebäudereinigung Wiesbaden – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Wiesbaden für Büros, Gewerbe und Hausverwaltungen. Persönlich, gründlich, direkt erreichbar. Preis in 2 Minuten anfragen.
+description: Gebäudereinigung in Wiesbaden für Büros, Gewerbe und Hausverwaltungen. Persönlich, gründlich, direkt erreichbar. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in der Landeshauptstadt Wiesbaden – persönlich betreut aus Darmstadt.
 ---
 
@@ -17,9 +17,9 @@ Unser Unternehmenssitz befindet sich in Darmstadt, rund 37 Kilometer Luftlinie v
 
 Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine langen Kommunikationswege. Sie schildern, was Ihr Gebäude braucht, und wir besprechen die passende Lösung.
 
-**Sie möchten wissen, was die Reinigung Ihres Objekts kostet?** Beantworten Sie sieben kurze Fragen. Das dauert etwa zwei Minuten.
+**Sie möchten wissen, was die Reinigung Ihres Objekts kostet?** Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Preis für Gebäudereinigung anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Preis für Gebäudereinigung anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Gebäudeservice für Wiesbaden und seine Stadtteile
 
@@ -245,7 +245,7 @@ Eine Objektbesichtigung in Wiesbaden kann individuell vereinbart werden. Ob sie 
 
 ### Was kostet eine Gebäudereinigung in Wiesbaden?
 
-Die Kosten hängen unter anderem von den zu reinigenden Flächen, den gewünschten Leistungen und den vereinbarten Intervallen ab. Deshalb nennen wir keine pauschalen Quadratmeterpreise, die möglicherweise nicht zu Ihrem Objekt passen. Über unser [Preisformular](/apply/) können Sie in etwa zwei Minuten sieben Fragen beantworten und eine individuelle Preisanfrage stellen.
+Die Kosten hängen unter anderem von den zu reinigenden Flächen, den gewünschten Leistungen und den vereinbarten Intervallen ab. Deshalb nennen wir keine pauschalen Quadratmeterpreise, die möglicherweise nicht zu Ihrem Objekt passen. Über unser [Anfrageformular](#anfrage) können Sie eine individuelle Preisanfrage stellen.
 
 ### Reinigen Sie auch Büros in Wiesbaden-Biebrich oder Erbenheim?
 
@@ -273,7 +273,7 @@ Ja, öffentliche Einrichtungen und gewerblich genutzte Gebäude gehören zu unse
 
 ### Wie schnell kann ich einen Preis für meine Immobilie anfragen?
 
-Unsere Online-Preisanfrage besteht aus sieben Fragen und dauert ungefähr zwei Minuten. Darin können Sie die wesentlichen Informationen zu Ihrem Objekt angeben. Anschließend kann auf dieser Grundlage geklärt werden, welche Leistungen benötigt werden und welche weiteren Angaben für ein individuelles Angebot erforderlich sind.
+Unsere Online-Preisanfrage ist kurz gehalten. Darin können Sie die wesentlichen Informationen zu Ihrem Objekt angeben. Anschließend kann auf dieser Grundlage geklärt werden, welche Leistungen benötigt werden und welche weiteren Angaben für ein individuelles Angebot erforderlich sind.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Mainz](/einsatzgebiet/mainz/), [Gebäudereinigung Rüsselsheim](/einsatzgebiet/ruesselsheim/) und [Gebäudereinigung Groß-Gerau](/einsatzgebiet/gross-gerau/).
 
@@ -287,9 +287,9 @@ Ob Büro in Wiesbaden-Mitte, Gewerbeimmobilie in Biebrich oder Mehrfamilienhaus 
 
 Sie haben zwei Möglichkeiten:
 
-**Online-Preisanfrage:** Sie beantworten sieben Fragen in ungefähr zwei Minuten. Wir erhalten die notwendigen Angaben, um Ihre Anfrage einzuordnen.
+**Online-Preisanfrage:** Sie füllen unser kurzes Anfrageformular aus. Wir erhalten die notwendigen Angaben, um Ihre Anfrage einzuordnen.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Gebäudereinigung anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Gebäudereinigung anfragen</span> <span aria-hidden="true">↗</span></a>
 
 **Persönlicher Kontakt:** Sie möchten zunächst eine Frage klären oder Ihr Objekt beschreiben? Rufen Sie uns direkt an: [+49 172 3103033 anrufen](tel:+491723103033)
 

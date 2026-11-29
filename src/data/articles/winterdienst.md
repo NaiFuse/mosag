@@ -11,7 +11,7 @@ MOSAG Gebäudeservice bietet Winterdienstleistungen für gewerbliche Außenfläc
 
 Gemeinsam mit Ihnen stimmen wir ab, welche Flächen betreut werden sollen und welche Anforderungen Ihr Objekt mit sich bringt. Sie haben dabei einen persönlichen Ansprechpartner, klare Vereinbarungen und faire Konditionen.
 
-Über unser [kurzes Preisformular](/apply/?leistung=winterdienst) können Sie in etwa zwei Minuten einen unverbindlichen Preis anfragen.
+Über unser [kurzes Anfrageformular](#anfrage) können Sie einen unverbindlichen Preis anfragen.
 
 ## Warum ein zuverlässiger Winterdienst wichtig ist
 
@@ -217,7 +217,7 @@ Wichtig ist bei beiden Varianten, welche Leistungen enthalten sind und unter wel
 
 Wir erstellen einen individuellen Preis auf Grundlage Ihrer Anforderungen und der zu betreuenden Flächen.
 
-Über unser Preisformular beantworten Sie sieben kurze Fragen zu Ihrem Anliegen. Das dauert etwa zwei Minuten.
+Über unser Anfrageformular teilen Sie uns kurz mit, was Sie brauchen. Das geht schnell.
 
 Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen.
 
@@ -358,7 +358,7 @@ Ja, MOSAG bietet Gebäudeserviceleistungen in Darmstadt und im Rhein-Main-Gebiet
 
 ### Wie erhalte ich ein Angebot für meinen Winterdienst?
 
-Sie können unser kurzes Preisformular ausfüllen oder uns direkt unter [+49 172 3103033](tel:+491723103033) anrufen. Anhand Ihrer Angaben stimmen wir die Anforderungen ab und melden uns mit einem unverbindlichen Preis bei Ihnen.
+Sie können unser kurzes Anfrageformular ausfüllen oder uns direkt unter [+49 172 3103033](tel:+491723103033) anrufen. Anhand Ihrer Angaben stimmen wir die Anforderungen ab und melden uns mit einem unverbindlichen Preis bei Ihnen.
 
 ## Jetzt unverbindlich Ihren Winterdienst in Darmstadt anfragen
 
@@ -368,9 +368,9 @@ Bei MOSAG erhalten Sie einen persönlichen Ansprechpartner, individuelle Vereinb
 
 Teilen Sie uns mit, welche Außenflächen betreut werden sollen und welche Anforderungen Ihre Immobilie hat.
 
-Unser Preisformular besteht aus sieben kurzen Fragen und dauert etwa zwei Minuten. Anschließend melden wir uns persönlich mit einem unverbindlichen Preis bei Ihnen.
+Unser Anfrageformular ist kurz und schnell ausgefüllt. Anschließend melden wir uns persönlich mit einem unverbindlichen Preis bei Ihnen.
 
-<a class="button button-primary" href="/apply/?leistung=winterdienst"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber direkt mit uns sprechen? Rufen Sie uns unter [+49 172 3103033](tel:+491723103033) an.
 

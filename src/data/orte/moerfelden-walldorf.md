@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Mörfelden-Walldorf – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Mörfelden, Walldorf, Mörfelden Ost, Mörfelden Süd & Walldorf Nord
 h1: Gebäudereinigung Mörfelden-Walldorf – sauber, zuverlässig und persönlich
-description: Gebäudereinigung in Mörfelden-Walldorf für Firmen und Hausverwaltungen. Gründlich, persönlich und zuverlässig. In 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Mörfelden-Walldorf für Firmen und Hausverwaltungen. Gründlich, persönlich und zuverlässig. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64546 Mörfelden-Walldorf – persönlich betreut aus Darmstadt.
 ---
 
@@ -18,9 +18,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichb
 
 **Was kostet die Reinigung Ihres Gebäudes?**
 
-Beantworten Sie sieben kurze Fragen und fragen Sie in rund zwei Minuten Ihr individuelles Angebot an.
+Füllen Sie unser kurzes Anfrageformular aus und fragen Sie Ihr individuelles Angebot an.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Mörfelden und Walldorf
 
@@ -234,9 +234,9 @@ Ein Bürogebäude im Gewerbegebiet Walldorf Nord benötigt möglicherweise einen
 
 Deshalb erstellen wir individuelle Angebote, statt einen pauschalen Preis für sämtliche Immobilien zu nennen.
 
-Um eine Preisanfrage zu stellen, müssen Sie lediglich sieben kurze Fragen beantworten. Das dauert etwa zwei Minuten.
+Um eine Preisanfrage zu stellen, müssen Sie lediglich unser kurzes Formular ausfüllen. Das geht schnell.
 
-[Individuelles Angebot für Ihr Objekt anfragen](/apply/)
+[Individuelles Angebot für Ihr Objekt anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Mörfelden-Walldorf
 
@@ -278,7 +278,7 @@ Nein. Unser Unternehmensstandort befindet sich in der Moltkestraße 10 in Darmst
 
 ### Wie erhalte ich ein Angebot für meine Gebäudereinigung?
 
-Über unser [Anfrageformular](/apply/) beantworten Sie sieben kurze Fragen zu Ihrem Objekt und den gewünschten Leistungen. Alternativ können Sie Mohamed El Yassini direkt telefonisch kontaktieren und Ihre Anforderungen persönlich besprechen.
+Über unser [Anfrageformular](#anfrage) teilen Sie uns kurz mit, was Sie brauchen. Alternativ können Sie Mohamed El Yassini direkt telefonisch kontaktieren und Ihre Anforderungen persönlich besprechen.
 
 ## Fragen Sie jetzt den Preis für Ihre Gebäudereinigung in Mörfelden-Walldorf an
 
@@ -286,9 +286,9 @@ Sie suchen eine Reinigungsfirma, bei der Absprachen eingehalten werden und Sie I
 
 Ob Gewerbeimmobilie in Mörfelden Ost, Bürogebäude in Walldorf Nord oder Mehrfamilienhaus im Ortskern: Wir besprechen mit Ihnen, welche Leistungen Ihr Gebäude benötigt.
 
-**Sieben Fragen. Zwei Minuten. Ihre individuelle Preisanfrage.**
+**Name, Firma, Bedarf – fertig. Ihre individuelle Preisanfrage.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

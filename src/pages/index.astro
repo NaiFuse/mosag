@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
+import CTA from '../components/CTA.astro';
 import {services,site,photos,towns} from '../data/site';
 const orte = Object.keys(import.meta.glob('../data/orte/*.md')).map(p=>p.split('/').pop()!.replace(/\.md$/,''));
 const nearby = towns.filter(t=>orte.includes(t.slug)).slice(0,8);
@@ -11,7 +12,7 @@ const reasons = [
  { n: '03', title: 'Direkt erreichbar', text: '„Da muss ich erst den Kollegen fragen.“ hören Sie bei uns nicht. Sie sprechen direkt mit der Geschäftsführung.' }
 ];
 ---
-<Base title="Beste Gebäudereinigung in Darmstadt – Unterhaltsreinigung, Treppenhausreinigung, Fensterreinigung, Winterdienst & Hausmeisterservice in Ihrer Nähe" description="Gebäudereinigung in Darmstadt für Unternehmen und Hausverwaltungen: Büro-, Treppenhaus- und Fensterreinigung, Winterdienst & Hausmeisterservice. Preis in 2 Minuten anfragen.">
+<Base title="Beste Gebäudereinigung in Darmstadt – Unterhaltsreinigung, Treppenhausreinigung, Fensterreinigung, Winterdienst & Hausmeisterservice in Ihrer Nähe" description="Gebäudereinigung in Darmstadt für Unternehmen und Hausverwaltungen: Büro-, Treppenhaus- und Fensterreinigung, Winterdienst & Hausmeisterservice. Jetzt unverbindlich anfragen.">
 
  <!-- Hero -->
  <section class="hero" aria-labelledby="hero-title">
@@ -22,7 +23,7 @@ const reasons = [
      <div class="hero-bottom">
       <p class="hero-lead">Zuverlässige Gebäudereinigung und Gebäudeservice für Unternehmen, Hausverwaltungen und Gewerbeimmobilien – persönlich betreut.</p>
       <div class="btn-group">
-       <a class="btn btn-secondary btn-lg hero-cta" href="/apply/"><span class="btn-label">Wie viel kostet das?</span></a>
+       <a class="btn btn-secondary btn-lg hero-cta" href="#anfrage"><span class="btn-label">Wie viel kostet das?</span></a>
       </div>
      </div>
     </div>
@@ -89,14 +90,6 @@ const reasons = [
   </div>
  </section>
 
- <!-- Preis-CTA -->
- <section class="section section-price" id="kontakt" aria-labelledby="preis-title">
-  <div class="container">
-   <div class="price-cta">
-    <h2 id="preis-title"><span class="accent">Wie viel</span> kostet mich das?</h2>
-    <p>Schauen Sie sich an, wie viel es kostet, konkret Ihr Objekt zu reinigen.</p>
-    <a class="btn btn-primary btn-xl" href="/apply/"><span class="btn-label">Preise ansehen</span></a>
-   </div>
-  </div>
- </section>
+ <!-- Anfrage -->
+ <CTA title="Wie viel kostet mich das?" text="Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Preis für Ihr Objekt."/>
 </Base>

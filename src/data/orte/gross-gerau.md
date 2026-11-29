@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Groß-Gerau – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Dornberg, Dornheim, Berkach & Wallerstädten
 h1: Gebäudereinigung Groß-Gerau – Gründlich. Persönlich. Verlässlich.
-description: Gründliche Gebäudereinigung in Groß-Gerau, Dornheim, Dornberg, Berkach und Wallerstädten. Persönlicher Service. Jetzt in 2 Minuten Preis anfragen.
+description: Gründliche Gebäudereinigung in Groß-Gerau, Dornheim, Dornberg, Berkach und Wallerstädten. Persönlicher Service. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in der Kreisstadt Groß-Gerau und allen Stadtteilen – persönlich betreut aus Darmstadt.
 ---
 
@@ -18,9 +18,9 @@ Bei uns sprechen Sie direkt mit dem Geschäftsführer. Wir halten uns an Absprac
 - Individuelle Leistungen und faire Preise
 - Regionaler Gebäudeservice aus Darmstadt
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, etwa 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Ihre Reinigungsfirma für Groß-Gerau und Umgebung
 
@@ -239,11 +239,11 @@ Zu den wichtigsten Preisfaktoren gehören die Größe der zu reinigenden Fläche
 
 Bei MOSAG können Sie Ihre Preisanfrage direkt online starten.
 
-Dafür beantworten Sie sieben kurze Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten und liefert eine erste Grundlage für die weitere Abstimmung.
+Dafür füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und liefert eine erste Grundlage für die weitere Abstimmung.
 
 Der konkrete Leistungsumfang und die Konditionen werden anschließend individuell im Angebot festgehalten.
 
-[Jetzt individuellen Preis anfragen](/apply/)
+[Jetzt individuellen Preis anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Groß-Gerau
 
@@ -293,10 +293,10 @@ Sie suchen eine Reinigungsfirma, die ihre Arbeit sorgfältig erledigt, Absprache
 
 Ob Bürogebäude, Ladenfläche, Mehrfamilienhaus oder öffentliche Einrichtung: Wir besprechen mit Ihnen, welche Gebäudereinigung zu Ihrem Objekt in Groß-Gerau passt.
 
-Sie beantworten sieben kurze Fragen. In etwa zwei Minuten haben Sie Ihre Preisanfrage gestellt.
+Sie füllen unser kurzes Anfrageformular aus. Schon ist Ihre Preisanfrage gestellt.
 
 **Ihr Gebäude verdient eine Reinigung, auf die Sie sich verlassen können.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).

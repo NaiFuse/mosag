@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Bensheim – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Auerbach, Stubenwald & alle Stadtteile
 h1: Gebäudereinigung Bensheim – gründlich, persönlich, zuverlässig
-description: Gebäudereinigung in Bensheim für Büros, Gewerbe & Hausverwaltungen. Gründlich, persönlich & fair. Jetzt in 2 Minuten Preis bei MOSAG anfragen.
+description: Gebäudereinigung in Bensheim für Büros, Gewerbe & Hausverwaltungen. Gründlich, persönlich & fair. Jetzt Preis bei MOSAG anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64625 Bensheim an der Bergstraße – persönlich betreut aus Darmstadt.
 ---
 
@@ -17,7 +17,7 @@ Unser Unternehmenssitz befindet sich in Darmstadt, rund 21 Kilometer Luftlinie v
 
 Sie suchen eine Reinigungsfirma, bei der Sie direkt mit dem Verantwortlichen sprechen können?
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">In etwa 2 Minuten Preis anfragen – nur 7 Fragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder rufen Sie direkt an: **[+49 172 3103033](tel:+491723103033)**
 
@@ -210,7 +210,7 @@ Telefon: [+49 172 3103033](tel:+491723103033)
 
 ### 1. Preis anfragen
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt. Das dauert ungefähr zwei Minuten.
+Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
 Sie teilen uns mit, welche Reinigung Sie benötigen und welche Anforderungen Ihr Gebäude hat.
 
@@ -226,7 +226,7 @@ Auf Grundlage der abgestimmten Anforderungen erhalten Sie ein Angebot, das die v
 
 So wissen beide Seiten, was vereinbart ist.
 
-[Jetzt in 2 Minuten Preis anfragen](/apply/)
+[Jetzt Preis anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Bensheim
 
@@ -248,7 +248,7 @@ Ja, Anfragen für Büro- und Gewerbeimmobilien im Gewerbegebiet Stubenwald sind 
 
 ### Was kostet eine Gebäudereinigung in Bensheim?
 
-Die Kosten hängen unter anderem von der Größe des Objekts, den gewünschten Reinigungsleistungen, den Intervallen und den besonderen Anforderungen ab. Deshalb nennen wir keine pauschalen Quadratmeterpreise. Über unser kurzes [Preisformular](/apply/) können Sie in ungefähr zwei Minuten eine individuelle Anfrage stellen.
+Die Kosten hängen unter anderem von der Größe des Objekts, den gewünschten Reinigungsleistungen, den Intervallen und den besonderen Anforderungen ab. Deshalb nennen wir keine pauschalen Quadratmeterpreise. Über unser kurzes [Anfrageformular](#anfrage) können Sie eine individuelle Anfrage stellen.
 
 ### Kann MOSAG mehrere Immobilien einer Hausverwaltung in Bensheim betreuen?
 
@@ -268,7 +268,7 @@ Ja. Bei MOSAG ist Mohamed El Yassini Ihr direkter Ansprechpartner. Sie erreichen
 
 ### Wie schnell kann ich ein Angebot für mein Gebäude erhalten?
 
-Die Anfrage über unser Onlineformular dauert ungefähr zwei Minuten und besteht aus sieben Fragen. Wie umfangreich die anschließende Abstimmung ist, hängt von Ihrem Objekt ab. Bei besonderen Anforderungen kann eine Besichtigung sinnvoll sein. Eine pauschale Bearbeitungszeit nennen wir deshalb nicht.
+Die Anfrage über unser Onlineformular geht schnell. Wie umfangreich die anschließende Abstimmung ist, hängt von Ihrem Objekt ab. Bei besonderen Anforderungen kann eine Besichtigung sinnvoll sein. Eine pauschale Bearbeitungszeit nennen wir deshalb nicht.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Seeheim-Jugenheim](/einsatzgebiet/seeheim-jugenheim/), [Gebäudereinigung Pfungstadt](/einsatzgebiet/pfungstadt/) und [Gebäudereinigung Mühltal](/einsatzgebiet/muehltal/).
 
@@ -280,9 +280,9 @@ Dann sprechen Sie mit MOSAG.
 
 Ob Bürogebäude im Stubenwald, Geschäftshaus in der Innenstadt oder Mehrfamilienhaus in Auerbach: Wir schauen gemeinsam, welche Reinigung Ihr Objekt benötigt und ob wir die Betreuung übernehmen können.
 
-**Sieben Fragen. Etwa zwei Minuten. Ein erster Schritt zu einem passenden Angebot.**
+**Name, Firma, Bedarf – fertig. Ein erster Schritt zu einem passenden Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihre Gebäudereinigung in Bensheim anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihre Gebäudereinigung in Bensheim anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit Mohamed El Yassini: **[+49 172 3103033](tel:+491723103033)**
 

@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Weiterstadt – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Riedbahn, Braunshardt, Gräfenhausen & Schneppenhausen
 h1: Gebäudereinigung Weiterstadt – direkt aus Ihrer Nachbarschaft
-description: Gebäudereinigung in Weiterstadt für Büros, Gewerbe und Hausverwaltungen. Persönlicher Service, faire Preise. In 2 Minuten ein Angebot anfragen.
+description: Gebäudereinigung in Weiterstadt für Büros, Gewerbe und Hausverwaltungen. Persönlicher Service, faire Preise. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Weiterstadt – persönlich betreut aus Darmstadt.
 ---
 
@@ -16,9 +16,9 @@ Was uns wichtig ist? Dass Sie sich auf unsere Arbeit verlassen können, Absprach
 - Individuelle Leistungen zu fairen Preisen
 - Nur rund sechs Kilometer Luftlinie von Weiterstadt entfernt
 
-Finden Sie mit sieben kurzen Fragen heraus, was die Reinigung Ihres Objekts kosten könnte.
+Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Objekts kosten könnte.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Weiterstadt und alle Stadtteile
 
@@ -263,7 +263,7 @@ Unser vorgesehenes Einsatzgebiet umfasst die Weiterstädter Kernstadt sowie Ried
 
 ### Was kostet eine Gebäudereinigung in Weiterstadt?
 
-Die Kosten hängen von der Größe Ihres Objekts, dem Leistungsumfang, den gewünschten Reinigungsintervallen und dem tatsächlichen Aufwand ab. Über unser Preisformular können Sie mit sieben kurzen Fragen ein individuelles Angebot anfragen.
+Die Kosten hängen von der Größe Ihres Objekts, dem Leistungsumfang, den gewünschten Reinigungsintervallen und dem tatsächlichen Aufwand ab. Über unser Anfrageformular können Sie ein individuelles Angebot anfragen.
 
 ### Bieten Sie Büroreinigung im Gewerbegebiet Riedbahn an?
 
@@ -297,12 +297,12 @@ Achten Sie darauf, dass der Anbieter einen nachvollziehbaren Leistungsumfang fes
 
 Sie suchen einen Gebäudeservice, bei dem Sie sich nicht ständig um die Reinigung kümmern müssen?
 
-Dann erzählen Sie uns kurz etwas über Ihr Gebäude. Unser Preisformular besteht aus sieben Fragen und dauert ungefähr zwei Minuten.
+Dann erzählen Sie uns kurz etwas über Ihr Gebäude. Unser Anfrageformular ist kurz und schnell ausgefüllt.
 
 Ob Büro in Riedbahn, Ladenfläche in der Innenstadt oder Mehrfamilienhaus in Braunshardt: Wir besprechen mit Ihnen, welche Leistungen für Ihr Objekt sinnvoll sind.
 
 **Sie kümmern sich um Ihr Geschäft. Wir kümmern uns um die vereinbarte Reinigung Ihres Gebäudes.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).

@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Rüsselsheim am Main – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Hasengrund, Blauer See, Haßloch, Königstädten & Bauschheim
 h1: Gebäudereinigung Rüsselsheim – sauber, zuverlässig und persönlich
-description: Zuverlässige Gebäudereinigung in Rüsselsheim, Haßloch, Königstädten und Bauschheim. Persönlicher Ansprechpartner. Jetzt in 2 Minuten Preis anfragen.
+description: Zuverlässige Gebäudereinigung in Rüsselsheim, Haßloch, Königstädten und Bauschheim. Persönlicher Ansprechpartner. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 65428 Rüsselsheim am Main – persönlich betreut aus Darmstadt.
 ---
 
@@ -18,7 +18,7 @@ Unser Unternehmenssitz befindet sich im rund 22 Kilometer entfernten Darmstadt. 
 
 **Schauen Sie sich an, wie viel es kostet, Ihr Objekt reinigen zu lassen.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen – 7 Fragen, 2 Minuten</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Rüsselsheim am Main
 
@@ -257,9 +257,9 @@ Ein kleines Treppenhaus in Haßloch benötigt einen anderen Reinigungsaufwand al
 
 Deshalb erstellen wir individuelle Angebote, statt einen pauschalen Preis für unterschiedliche Immobilien anzusetzen.
 
-Sie müssen dafür kein langes Formular ausfüllen. Beantworten Sie sieben kurze Fragen zu Ihrer Immobilie. Das dauert etwa zwei Minuten.
+Sie müssen dafür kein langes Formular ausfüllen. Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
-[Jetzt individuelles Angebot anfragen](/apply/)
+[Jetzt individuelles Angebot anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Rüsselsheim
 
@@ -301,7 +301,7 @@ Die gewünschten Reinigungszeiten können Sie bei Ihrer Anfrage angeben. Ob dies
 
 ### Wie erhalte ich ein Angebot für meine Immobilie in Rüsselsheim?
 
-Nutzen Sie unser kurzes [Anfrageformular](/apply/) mit sieben Fragen oder rufen Sie Mohamed El Yassini direkt an. Anhand Ihrer Angaben besprechen wir die möglichen Leistungen und erstellen ein individuelles Angebot.
+Nutzen Sie unser kurzes [Anfrageformular](#anfrage) oder rufen Sie Mohamed El Yassini direkt an. Anhand Ihrer Angaben besprechen wir die möglichen Leistungen und erstellen ein individuelles Angebot.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Groß-Gerau](/einsatzgebiet/gross-gerau/), [Gebäudereinigung Mainz](/einsatzgebiet/mainz/) und [Gebäudereinigung Mörfelden-Walldorf](/einsatzgebiet/moerfelden-walldorf/).
 
@@ -313,8 +313,8 @@ Keine unnötigen Umwege. Keine unklaren Absprachen. Ein persönlicher Ansprechpa
 
 **Schauen Sie sich an, wie viel es kostet, Ihr Objekt reinigen zu lassen.**
 
-Sieben Fragen. Rund zwei Minuten. Individuell auf Ihre Immobilie abgestimmt.
+Kurzes Formular, persönliche Antwort. Individuell auf Ihre Immobilie abgestimmt.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt an: [+49 172 3103033](tel:+491723103033)

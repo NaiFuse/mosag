@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Mühltal – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Nieder-Ramstadt, Traisa, Trautheim, Nieder-Beerbach, Frankenhausen & Waschenbach
 h1: Gebäudereinigung Mühltal – Ihr Gebäudeservice direkt aus der Nachbarschaft
-description: Gebäudereinigung in Mühltal und allen 6 Ortsteilen. Gründliche Reinigung, faire Preise und direkter Ansprechpartner. Jetzt Preis in 2 Minuten anfragen.
+description: Gebäudereinigung in Mühltal und allen 6 Ortsteilen. Gründliche Reinigung, faire Preise und direkter Ansprechpartner. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in allen sechs Mühltaler Ortsteilen – persönlich betreut aus Darmstadt.
 ---
 
@@ -13,9 +13,9 @@ Bei uns sprechen Sie direkt mit dem Geschäftsführer Mohamed El Yassini. Keine 
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, etwa 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Saubere Gebäude zwischen Modautal und Darmstadt
 
@@ -231,9 +231,9 @@ Bei der Angebotserstellung berücksichtigen wir unter anderem:
 
 Damit Sie nicht erst ein langes Anfrageformular ausfüllen müssen, haben wir unsere Preisanfrage bewusst kurz gehalten.
 
-Sie beantworten sieben Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten und liefert uns eine erste Grundlage für Ihr individuelles Angebot.
+Sie füllen unser kurzes Anfrageformular aus. Das geht schnell und liefert uns eine erste Grundlage für Ihr individuelles Angebot.
 
-[Preis für Ihre Gebäudereinigung anfragen](/apply/)
+[Preis für Ihre Gebäudereinigung anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Mühltal
 
@@ -285,9 +285,9 @@ Ob Büro in Nieder-Ramstadt, Mehrfamilienhaus in Traisa oder Gewerbeobjekt in ei
 
 Wir besprechen gemeinsam, wie eine passende Betreuung aussehen kann.
 
-**7 Fragen. 2 Minuten. Ihr individuelles Angebot.**
+**Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

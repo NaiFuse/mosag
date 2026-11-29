@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Reinheim – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Ueberau, Spachbrücken, Georgenhausen & Zeilhard
 h1: Gebäudereinigung Reinheim – gründlich, zuverlässig und persönlich
-description: Gebäudereinigung in Reinheim und allen Stadtteilen. Konstant gründlich, persönlich und zu fairen Preisen. Jetzt in 2 Minuten Preis bei MOSAG anfragen.
+description: Gebäudereinigung in Reinheim und allen Stadtteilen. Konstant gründlich, persönlich und zu fairen Preisen. Jetzt Preis bei MOSAG anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64354 Reinheim und allen Stadtteilen – persönlich betreut aus Darmstadt.
 ---
 
@@ -16,9 +16,9 @@ Was uns wichtig ist?
 - **Zuverlässig:** Was wir vereinbaren, halten wir ein.
 - **Faire Preise:** Sie erhalten ein Angebot, das auf Ihr Objekt zugeschnitten ist.
 
-Finden Sie mit sieben kurzen Fragen heraus, was die Reinigung Ihres Gebäudes kostet.
+Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Gebäudes kostet.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen – in nur 2 Minuten</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Reinheim und alle Stadtteile
 
@@ -248,9 +248,9 @@ Für die Angebotserstellung sind insbesondere folgende Faktoren relevant:
 
 Damit Sie nicht lange nach einer passenden Lösung suchen müssen, haben wir unsere Preisanfrage bewusst einfach gestaltet.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt. Das dauert ungefähr zwei Minuten und liefert uns die Grundlage für die weitere Abstimmung Ihres individuellen Angebots.
+Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und liefert uns die Grundlage für die weitere Abstimmung Ihres individuellen Angebots.
 
-[Jetzt Preis für Ihr Gebäude anfragen](/apply/)
+[Jetzt Preis für Ihr Gebäude anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Reinheim
 
@@ -292,7 +292,7 @@ Nein. Unser Unternehmenssitz befindet sich in der Moltkestraße 10 in Darmstadt,
 
 ### Wie erreiche ich meinen Ansprechpartner bei MOSAG?
 
-Sie können Geschäftsführer Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) kontaktieren. Alternativ erreichen Sie uns über unsere [Kontaktseite](/kontakt/) oder das [Formular zur Preisanfrage](/apply/).
+Sie können Geschäftsführer Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) kontaktieren. Alternativ erreichen Sie uns über unsere [Kontaktseite](/kontakt/) oder das [Formular zur Preisanfrage](#anfrage).
 
 ## Finden Sie heraus, was die Reinigung Ihres Gebäudes in Reinheim kostet
 
@@ -302,11 +302,11 @@ Dann lernen Sie MOSAG Gebäudeservice kennen.
 
 Ob Büro im Gewerbegebiet Nordwest II, Geschäftsräume an der Darmstädter Straße oder Mehrfamilienhaus in Spachbrücken: Wir besprechen mit Ihnen, welche Leistungen Ihr Objekt tatsächlich benötigt.
 
-Sie beantworten sieben kurze Fragen. Wir erhalten einen ersten Eindruck von Ihrem Gebäude. Auf dieser Grundlage stimmen wir das weitere Vorgehen persönlich mit Ihnen ab.
+Sie füllen unser kurzes Anfrageformular aus. Wir erhalten einen ersten Eindruck von Ihrem Gebäude. Auf dieser Grundlage stimmen wir das weitere Vorgehen persönlich mit Ihnen ab.
 
-**Sieben Fragen. Zwei Minuten. Ihr individuelles Angebot.**
+**Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Lieber persönlich sprechen? Rufen Sie uns direkt unter [+49 172 3103033](tel:+491723103033) an.
 

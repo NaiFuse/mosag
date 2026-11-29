@@ -17,9 +17,9 @@ Unser Unternehmenssitz liegt in der Moltkestraße 10 in Darmstadt, ungefähr 9 K
 - **Direkter Ansprechpartner:** Sie sprechen mit Geschäftsführer Mohamed El Yassini, nicht mit einem Callcenter.
 - **Klare Absprachen:** Wir legen gemeinsam fest, was gereinigt wird und wie oft.
 - **Faire Konditionen:** Sie erhalten ein Angebot passend zu Ihrem Objekt.
-- **Schnelle Preisanfrage:** Sie beantworten sieben Fragen in ungefähr zwei Minuten.
+- **Schnelle Preisanfrage:** Sie füllen unser kurzes Anfrageformular aus.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Gebäudereinigung in Erzhausen – warum MOSAG gut zu Ihrem Objekt passt
 
@@ -302,7 +302,7 @@ Eine Objektbesichtigung ist nach individueller Abstimmung möglich. Dabei könne
 
 ### Was kostet eine Gebäudereinigung in Erzhausen?
 
-Die Kosten hängen unter anderem von der Größe der Reinigungsflächen, dem Gebäudezustand, den gewünschten Leistungen und den vereinbarten Intervallen ab. Deshalb nennen wir keine pauschalen Preise für alle Objekte. Sie können über unser Formular in ungefähr zwei Minuten eine Preisanfrage mit sieben Fragen stellen. Auf dieser Grundlage lässt sich Ihr Bedarf weiter klären.
+Die Kosten hängen unter anderem von der Größe der Reinigungsflächen, dem Gebäudezustand, den gewünschten Leistungen und den vereinbarten Intervallen ab. Deshalb nennen wir keine pauschalen Preise für alle Objekte. Sie können über unser Formular eine Preisanfrage stellen. Auf dieser Grundlage lässt sich Ihr Bedarf weiter klären.
 
 ### Reinigen Sie auch Büros im Gewerbegebiet Am Ohlenberg?
 
@@ -330,11 +330,11 @@ Die Reinigungsintervalle stimmen wir individuell mit Ihnen ab. Entscheidend sind
 
 ### Wie kann ich für meine Immobilie in Erzhausen ein Angebot anfordern?
 
-Am einfachsten über unser [Preisformular](/apply/). Sie beantworten sieben Fragen, was ungefähr zwei Minuten dauert. Alternativ erreichen Sie uns telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Wir klären Ihren Bedarf und die Möglichkeiten der Betreuung.
+Am einfachsten über unser kurzes [Anfrageformular](#anfrage). Alternativ erreichen Sie uns telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Wir klären Ihren Bedarf und die Möglichkeiten der Betreuung.
 
 Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Langen](/einsatzgebiet/langen/), [Gebäudereinigung Mörfelden-Walldorf](/einsatzgebiet/moerfelden-walldorf/) und [Gebäudereinigung Messel](/einsatzgebiet/messel/).
 
-## Gebäudereinigung Erzhausen anfragen – sieben Fragen, ungefähr zwei Minuten
+## Gebäudereinigung Erzhausen anfragen
 
 Sie verwalten ein Mehrfamilienhaus in Erzhausen? Sie möchten die Reinigung Ihrer Büroräume neu organisieren? Oder suchen Sie einen Ansprechpartner für die Pflege einer gewerblich genutzten Immobilie?
 
@@ -344,12 +344,12 @@ Bei MOSAG müssen Sie sich nicht erst durch lange Leistungslisten arbeiten oder 
 
 **So einfach funktioniert Ihre Anfrage:**
 
-1. Sie öffnen unser Preisformular.
-2. Sie beantworten sieben kurze Fragen zu Ihrem Objekt.
-3. Sie senden Ihre Anfrage in ungefähr zwei Minuten ab.
+1. Sie öffnen unser Anfrageformular.
+2. Sie tragen Name, Firma und Ihren Bedarf ein.
+3. Sie senden Ihre Anfrage ab.
 4. Wir klären den Bedarf und die mögliche Betreuung Ihres Standorts.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Reinigungspreis anfragen – ca. 2 Minuten</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

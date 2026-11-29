@@ -11,7 +11,7 @@ Dabei ist uns eines besonders wichtig: Die Reinigung soll beim fünfzigsten Besu
 
 Ob Büro, Praxis, Ladenfläche oder Gewerbeobjekt – wir stimmen unsere Unterhaltsreinigung auf Ihre Anforderungen ab. Sie haben einen direkten Ansprechpartner und wissen, mit wem Sie sprechen, wenn etwas ansteht.
 
-Über unser [kurzes Preisformular](/apply/?leistung=unterhaltsreinigung) können Sie in etwa zwei Minuten einen unverbindlichen Preis für Ihr Objekt anfragen.
+Über unser [kurzes Anfrageformular](#anfrage) können Sie einen unverbindlichen Preis für Ihr Objekt anfragen.
 
 ## Was ist eine Unterhaltsreinigung?
 
@@ -326,7 +326,7 @@ Bei MOSAG müssen Sie kein umfangreiches Leistungsverzeichnis vorbereiten, um ei
 
 Der Ablauf ist unkompliziert:
 
-1. Sie beantworten sieben kurze Fragen zu Ihrem Objekt.
+1. Sie füllen unser kurzes Anfrageformular aus.
 2. Wir melden uns mit einem unverbindlichen Preis bei Ihnen.
 3. Gemeinsam stimmen wir den konkreten Leistungsumfang, die Reinigungsintervalle und weitere Details ab.
 
@@ -376,9 +376,9 @@ Sie suchen eine Reinigungsfirma in Darmstadt, die ihre Absprachen einhält, orde
 
 Dann würden wir Sie gerne kennenlernen.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten. Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen.
+Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell. Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen.
 
-<a class="button button-primary" href="/apply/?leistung=unterhaltsreinigung"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich mit uns sprechen?
 

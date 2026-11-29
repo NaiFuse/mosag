@@ -11,7 +11,7 @@ MOSAG Gebäudeservice übernimmt die professionelle Treppenhausreinigung in Darm
 
 Dabei legen wir Wert auf drei Dinge: gründliche Arbeit, eingehaltene Absprachen und einen persönlichen Ansprechpartner, den Sie direkt erreichen können.
 
-Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser [kurzes Preisformular](/apply/?leistung=treppenhausreinigung) können Sie in etwa zwei Minuten ein unverbindliches Angebot anfragen.
+Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser [kurzes Anfrageformular](#anfrage) können Sie ein unverbindliches Angebot anfragen.
 
 ## Was gehört zu einer professionellen Treppenhausreinigung?
 
@@ -265,7 +265,7 @@ Zu unseren Leistungen gehören die Reinigung von Treppen und Podesten, Eingangsb
 
 ### Wie viel kostet eine Treppenhausreinigung im Monat?
 
-Die monatlichen Kosten hängen von der Gebäudegröße, der Anzahl der Etagen, dem Reinigungsintervall und dem gewünschten Leistungsumfang ab. Über unser Preisformular oder telefonisch können Sie ein individuelles, unverbindliches Angebot für Ihr Objekt anfragen.
+Die monatlichen Kosten hängen von der Gebäudegröße, der Anzahl der Etagen, dem Reinigungsintervall und dem gewünschten Leistungsumfang ab. Über unser Anfrageformular oder telefonisch können Sie ein individuelles, unverbindliches Angebot für Ihr Objekt anfragen.
 
 ### Wie oft sollte das Treppenhaus eines Mehrfamilienhauses gereinigt werden?
 
@@ -293,7 +293,7 @@ Wenn sich die Nutzung Ihres Gebäudes oder der Reinigungsbedarf verändert, kön
 
 ### Wie kann ich ein Angebot für meine Treppenhausreinigung erhalten?
 
-Sie können unser kurzes Preisformular ausfüllen. Es besteht aus sieben Fragen und dauert ungefähr zwei Minuten. Alternativ erreichen Sie uns telefonisch unter 0172 3103033. Auf Grundlage Ihrer Angaben melden wir uns mit einem unverbindlichen Preis bei Ihnen zurück.
+Sie können unser kurzes Anfrageformular ausfüllen. Alternativ erreichen Sie uns telefonisch unter 0172 3103033. Auf Grundlage Ihrer Angaben melden wir uns mit einem unverbindlichen Preis bei Ihnen zurück.
 
 ## Was kostet die Reinigung Ihres Treppenhauses?
 
@@ -303,9 +303,9 @@ Mit MOSAG haben Sie einen persönlichen Ansprechpartner aus Darmstadt, mit dem S
 
 Teilen Sie uns mit, welches Objekt Sie betreuen und welche Reinigung Sie benötigen. Wir melden uns anschließend mit einem unverbindlichen Preis bei Ihnen zurück.
 
-<a class="button button-primary" href="/apply/?leistung=treppenhausreinigung"><span class="btn-label">Preis für Ihre Treppenhausreinigung anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Preis für Ihre Treppenhausreinigung anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen. Ungefähr 2 Minuten. Unverbindlich.
+Kurzes Formular, persönliche Antwort. Unverbindlich.
 
 Sie möchten lieber persönlich mit uns sprechen? [Persönlich Kontakt aufnehmen](/kontakt/)
 

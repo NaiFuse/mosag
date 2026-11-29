@@ -60,7 +60,7 @@ Rules:
 - Legal statements (e.g. Räum- und Streupflicht, local bylaws) stay general and are marked [RECHTLICH PRÜFEN].
 - FAQ answers fully written out as normal text.
 - Use these pages for the internal linking suggestions, with the exact paths:
-  - /apply/ (price form)
+  - #anfrage (contact form on the same page)
   - /kontakt/ (contact)
   - /ueber-uns/ (the founder's story at the Fünffingerturm)
   - /einsatzgebiet/ (area served)

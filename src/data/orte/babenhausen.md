@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Babenhausen (Hessen) – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Kaisergärten, Hergershausen, Langstadt & alle Stadtteile
 h1: Gebäudereinigung Babenhausen – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Babenhausen und allen Stadtteilen. Gründliche Reinigung, direkter Ansprechpartner und faire Preise. Jetzt Angebot in 2 Minuten anfragen.
+description: Gebäudereinigung in Babenhausen und allen Stadtteilen. Gründliche Reinigung, direkter Ansprechpartner und faire Preise. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64832 Babenhausen (Hessen), Landkreis Darmstadt-Dieburg – persönlich betreut aus Darmstadt.
 ---
 
@@ -15,9 +15,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichb
 
 **Was würde die Reinigung Ihres Gebäudes kosten?**
 
-Beantworten Sie sieben kurze Fragen in rund zwei Minuten.
+Füllen Sie unser kurzes Anfrageformular aus.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihre Reinigungsfirma für Babenhausen und Umgebung
 
@@ -234,7 +234,7 @@ MOSAG hat seinen Unternehmensstandort ausschließlich in Darmstadt. Termine und 
 
 ### Was kostet eine Gebäudereinigung in Babenhausen?
 
-Die Kosten richten sich nach der Größe Ihres Objekts, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen. Über unser [Preisformular](/apply/) können Sie mit sieben kurzen Fragen ein individuelles Angebot anfragen.
+Die Kosten richten sich nach der Größe Ihres Objekts, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen. Über unser [Anfrageformular](#anfrage) können Sie ein individuelles Angebot anfragen.
 
 ### Kommen Sie auch nach Babenhausen zur Objektbesichtigung?
 
@@ -280,10 +280,10 @@ Sie suchen einen Gebäudeservice, bei dem Sie nicht ständig nachfragen müssen?
 
 Dann sprechen Sie mit uns über Ihr Gebäude.
 
-Beantworten Sie sieben kurze Fragen in rund zwei Minuten und fragen Sie ein individuelles Angebot für Ihre Immobilie in Babenhausen an.
+Füllen Sie unser kurzes Anfrageformular aus und fragen Sie ein individuelles Angebot für Ihre Immobilie in Babenhausen an.
 
 **Gründlich. Persönlich. Verlässlich.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt an: [+49 172 3103033](tel:+491723103033) oder nutzen Sie unser [Kontaktformular](/kontakt/).

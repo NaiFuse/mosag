@@ -11,7 +11,7 @@ MOSAG Gebäudeservice bietet Unternehmen, Hausverwaltungen und öffentlichen Ein
 
 Dabei richten wir uns nach Ihrem Objekt und Ihrem tatsächlichen Bedarf. Sie erhalten ein individuelles Angebot, wissen vorab, welche Arbeiten vereinbart wurden, und sprechen direkt mit unserem Geschäftsführer.
 
-Sie möchten wissen, was die Sonderreinigung Ihres Objekts kostet? Über unser [kurzes Preisformular](/apply/?leistung=sonderreinigung) können Sie uns innerhalb von etwa zwei Minuten die wichtigsten Informationen zukommen lassen.
+Sie möchten wissen, was die Sonderreinigung Ihres Objekts kostet? Über unser [kurzes Anfrageformular](#anfrage) können Sie uns schnell die wichtigsten Informationen zukommen lassen.
 
 ## Was versteht man unter einer Sonderreinigung?
 
@@ -192,7 +192,7 @@ Fragen Sie deshalb immer nach, welche Arbeiten im Preis enthalten sind.
 
 ### Wie erhalten Sie einen konkreten Preis?
 
-Bei MOSAG können Sie Ihre Anfrage über ein kurzes Formular stellen. Es umfasst sieben Fragen und dauert ungefähr zwei Minuten.
+Bei MOSAG können Sie Ihre Anfrage über ein kurzes Formular stellen. Es ist in wenigen Augenblicken ausgefüllt.
 
 Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen. Falls weitere Informationen benötigt werden, können diese persönlich besprochen werden.
 
@@ -292,7 +292,7 @@ Eine Sonderreinigung sollte für Sie keinen unnötigen organisatorischen Aufwand
 
 ### Schritt 1: Sie stellen eine Anfrage
 
-Nutzen Sie unser kurzes Preisformular oder rufen Sie uns direkt an. Beschreiben Sie Ihr Objekt und den Anlass der gewünschten Reinigung.
+Nutzen Sie unser kurzes Anfrageformular oder rufen Sie uns direkt an. Beschreiben Sie Ihr Objekt und den Anlass der gewünschten Reinigung.
 
 ### Schritt 2: Wir besprechen Ihren Bedarf
 
@@ -322,7 +322,7 @@ Ja. Eine Sonderreinigung ist grundsätzlich auch als einmalig vereinbarte Reinig
 
 Ein allgemeingültiger Quadratmeterpreis lässt sich ohne Informationen zum Objekt nicht sinnvoll nennen. Flächengröße, Verschmutzungsgrad, Zugänglichkeit und Leistungsumfang beeinflussen den tatsächlichen Aufwand.
 
-Über unser Preisformular können Sie einen unverbindlichen Preis für Ihr Objekt anfragen.
+Über unser Anfrageformular können Sie einen unverbindlichen Preis für Ihr Objekt anfragen.
 
 ### Bietet MOSAG auch eine Reinigung nach Veranstaltungen an?
 
@@ -356,9 +356,9 @@ Sie benötigen eine zusätzliche Reinigung für Ihr Büro, Ihr Gewerbeobjekt ode
 
 Dann erzählen Sie uns, was gereinigt werden soll. Gemeinsam können wir klären, welche Leistungen für Ihr Objekt sinnvoll sind.
 
-Über unser Preisformular beantworten Sie sieben kurze Fragen. Das dauert ungefähr zwei Minuten. Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen.
+Über unser Anfrageformular teilen Sie uns kurz mit, was Sie brauchen. Das geht schnell. Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen.
 
-<a class="button button-primary" href="/apply/?leistung=sonderreinigung"><span class="btn-label">Jetzt individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich mit uns sprechen?
 

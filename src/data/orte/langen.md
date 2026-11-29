@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Langen (Hessen) – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Altstadt, Neurott, Oberlinden, Steinberg & Nordend
 h1: Gebäudereinigung Langen – zuverlässig, persönlich und gründlich
-description: Gebäudereinigung in Langen gesucht? MOSAG bietet Büro-, Treppenhaus- und Fensterreinigung. Persönlicher Kontakt. Preis in nur 2 Minuten anfragen.
+description: Gebäudereinigung in Langen gesucht? MOSAG bietet Büro-, Treppenhaus- und Fensterreinigung. Persönlicher Kontakt. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 63225 Langen (Hessen), Kreis Offenbach – persönlich betreut aus Darmstadt.
 ---
 
@@ -15,9 +15,9 @@ Wir sind ein inhabergeführter Gebäudeservice aus Darmstadt und betreuen nach i
 
 Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen, was Ihr Objekt benötigt, legen den Leistungsumfang gemeinsam fest und halten uns an unsere Vereinbarungen.
 
-Sie möchten wissen, was die Reinigung Ihrer Immobilie kostet? Beantworten Sie sieben kurze Fragen. Das dauert etwa zwei Minuten.
+Sie möchten wissen, was die Reinigung Ihrer Immobilie kostet? Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Reinigungspreis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Reinigungspreis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Gebäudeservice für Langen und seine Stadtteile
 
@@ -243,7 +243,7 @@ Für eine genaue Anfahrt zu unserem Standort können Sie Google Maps verwenden.
 
 Sie möchten nicht nach Darmstadt kommen? Das ist für eine erste Anfrage nicht notwendig.
 
-Über unser [Onlineformular](/apply/) können Sie uns die wichtigsten Informationen zu Ihrem Objekt direkt übermitteln. Ob eine bestimmte Adresse in Langen betreut werden kann und ob eine Besichtigung vor Ort sinnvoll ist, klären wir individuell.
+Über unser [Onlineformular](#anfrage) können Sie uns die wichtigsten Informationen zu Ihrem Objekt direkt übermitteln. Ob eine bestimmte Adresse in Langen betreut werden kann und ob eine Besichtigung vor Ort sinnvoll ist, klären wir individuell.
 
 Auch wenn sich Ihr Objekt außerhalb von Langen befindet, können Sie uns ansprechen. MOSAG ist ebenfalls für Anfragen aus dem Rhein-Main-Gebiet offen. Informationen zu benachbarten Einsatzorten finden Sie beispielsweise auf unseren Seiten für [Dreieich](/einsatzgebiet/dreieich/), [Erzhausen](/einsatzgebiet/erzhausen/) und [Mörfelden-Walldorf](/einsatzgebiet/moerfelden-walldorf/).
 
@@ -259,7 +259,7 @@ Eine Objektbesichtigung in Langen kann individuell vereinbart werden. Besonders 
 
 ### Was kostet eine Gebäudereinigung in Langen?
 
-Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Bereichen, dem gewünschten Reinigungsintervall und den vereinbarten Leistungen ab. Eine pauschale Preisangabe wäre deshalb wenig aussagekräftig. Über unser [Preisformular](/apply/) beantworten Sie sieben Fragen in ungefähr zwei Minuten. Auf dieser Grundlage können wir Ihre Anfrage individuell prüfen.
+Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Bereichen, dem gewünschten Reinigungsintervall und den vereinbarten Leistungen ab. Eine pauschale Preisangabe wäre deshalb wenig aussagekräftig. Über unser [Anfrageformular](#anfrage) teilen Sie uns kurz mit, was Sie brauchen. Auf dieser Grundlage können wir Ihre Anfrage individuell prüfen.
 
 ### Übernehmen Sie Büroreinigung im Gewerbegebiet Neurott?
 
@@ -287,9 +287,9 @@ Nein. MOSAG ist ein inhabergeführtes Einzelunternehmen mit Sitz in der Moltkest
 
 ### Wie kann ich ein Angebot für mein Gebäude in Langen anfordern?
 
-Am einfachsten über unser Online-Preisformular. Sie beantworten sieben Fragen zu Ihrem Reinigungsbedarf, wofür Sie ungefähr zwei Minuten benötigen. Alternativ erreichen Sie uns telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Wir klären anschließend die Einzelheiten Ihres Objekts und die gewünschten Leistungen.
+Am einfachsten über unser kurzes Online-Anfrageformular. Alternativ erreichen Sie uns telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Wir klären anschließend die Einzelheiten Ihres Objekts und die gewünschten Leistungen.
 
-## Gebäudereinigung in Langen anfragen – sieben Fragen, etwa zwei Minuten
+## Gebäudereinigung in Langen anfragen
 
 Sie betreuen ein Büro, eine Gewerbeimmobilie oder ein Mehrfamilienhaus in Langen?
 
@@ -303,11 +303,11 @@ Sie müssen keine komplizierte Leistungsbeschreibung vorbereiten. Die wichtigste
 - Persönlicher Kontakt zu Geschäftsführer Mohamed El Yassini.
 - Individuell vereinbarte Leistungen und Reinigungsintervalle.
 - Transparente Absprachen und faire Konditionen.
-- Ein Preisformular mit sieben Fragen, das etwa zwei Minuten dauert.
+- Ein kurzes Anfrageformular.
 
 Vom Gewerbegebiet Neurott bis zum Wohngebäude in Oberlinden: Wir besprechen mit Ihnen, welcher Service zu Ihrer Immobilie passt.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Reinigungspreis anfragen – in etwa 2 Minuten</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie sprechen lieber direkt mit uns?
 

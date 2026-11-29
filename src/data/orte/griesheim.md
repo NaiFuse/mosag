@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Griesheim bei Darmstadt – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Nordring, Am Kirschberg, Euler-Flugfeld & Innenstadt
 h1: Gebäudereinigung Griesheim – Ihr Gebäudeservice aus der Nachbarschaft
-description: Gebäudereinigung in Griesheim für Firmen und Hausverwaltungen. Persönlich erreichbar, gründlich und fair. Jetzt in 2 Minuten ein Preisangebot anfragen.
+description: Gebäudereinigung in Griesheim für Firmen und Hausverwaltungen. Persönlich erreichbar, gründlich und fair. Jetzt ein Preisangebot anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64347 Griesheim (Landkreis Darmstadt-Dieburg) – persönlich betreut aus dem benachbarten Darmstadt.
 ---
 
@@ -17,9 +17,9 @@ Wir unterstützen Unternehmen, Hausverwaltungen, Gewerbeimmobilien und öffentli
 
 Sie bekommen eine sorgfältige Reinigung, klare Absprachen und einen persönlichen Ansprechpartner, der sich um Ihr Anliegen kümmert.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, etwa 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Professionelle Gebäudereinigung in ganz Griesheim
 
@@ -265,9 +265,9 @@ Ein kleines Büro in der Griesheimer Innenstadt hat einen anderen Reinigungsbeda
 
 Deshalb erstellen wir individuelle Angebote statt pauschaler Preisversprechen.
 
-Über unser kurzes Anfrageformular können Sie uns die wichtigsten Informationen zu Ihrem Objekt mitteilen. Sie beantworten sieben Fragen und benötigen dafür etwa zwei Minuten.
+Über unser kurzes Anfrageformular können Sie uns die wichtigsten Informationen zu Ihrem Objekt mitteilen. Das geht schnell.
 
-[Jetzt individuelles Preisangebot anfragen](/apply/)
+[Jetzt individuelles Preisangebot anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Griesheim
 
@@ -309,7 +309,7 @@ Ja. Sie können verschiedene Leistungen gemeinsam anfragen. Welche Kombination f
 
 ### Wie erhalte ich ein Angebot für meine Immobilie in Griesheim?
 
-Beantworten Sie die sieben Fragen in unserem Anfrageformular. Alternativ können Sie Mohamed El Yassini direkt telefonisch kontaktieren und Ihren Bedarf persönlich besprechen.
+Füllen Sie unser Anfrageformular aus. Alternativ können Sie Mohamed El Yassini direkt telefonisch kontaktieren und Ihren Bedarf persönlich besprechen.
 
 Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Weiterstadt](/einsatzgebiet/weiterstadt/), [Gebäudereinigung Pfungstadt](/einsatzgebiet/pfungstadt/) und [Gebäudereinigung Groß-Gerau](/einsatzgebiet/gross-gerau/).
 
@@ -323,9 +323,9 @@ Persönlich, unkompliziert und mit klaren Absprachen.
 
 **Schauen Sie sich an, was die Reinigung Ihres Objekts kostet.**
 
-7 Fragen. Etwa 2 Minuten. Ein individuelles Angebot für Ihre Immobilie.
+Kurzes Formular, persönliche Antwort. Ein individuelles Angebot für Ihre Immobilie.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit Mohamed El Yassini: [+49 172 3103033](tel:+491723103033)
 

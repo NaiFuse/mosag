@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Ober-Ramstadt – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Modau, Rohrbach, Wembach-Hahn & Pomawiese
 h1: Gebäudereinigung Ober-Ramstadt – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Ober-Ramstadt, Modau, Rohrbach und Wembach-Hahn. Persönlich, gründlich und fair. Jetzt in 2 Minuten ein Preisangebot anfragen.
+description: Gebäudereinigung in Ober-Ramstadt, Modau, Rohrbach und Wembach-Hahn. Persönlich, gründlich und fair. Jetzt ein Preisangebot anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Ober-Ramstadt, Modau, Rohrbach und Wembach-Hahn – persönlich betreut aus Darmstadt.
 ---
 
@@ -15,7 +15,7 @@ Von unserem Standort in Darmstadt sind es nur rund acht Kilometer Luftlinie bis 
 
 Bei uns sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen gemeinsam, was Ihr Objekt benötigt, und erstellen Ihnen ein individuelles Angebot.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt in 2 Minuten ein Preisangebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt ein Preisangebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Ober-Ramstadt und seine Stadtteile
 
@@ -209,11 +209,11 @@ Ein kleines Büro benötigt in der Regel einen anderen Leistungsumfang als ein M
 
 Deshalb haben wir die Preisanfrage möglichst einfach gestaltet.
 
-**Sie beantworten sieben Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten.**
+**Sie füllen unser kurzes Anfrageformular aus. Das geht schnell.**
 
 Anhand Ihrer Angaben können wir Ihren Bedarf besser einschätzen und die Grundlage für ein individuelles Angebot schaffen.
 
-[Jetzt Preis für Ihre Gebäudereinigung anfragen](/apply/)
+[Jetzt Preis für Ihre Gebäudereinigung anfragen](#anfrage)
 
 ## Ihr Gebäudeservice aus der direkten Umgebung
 
@@ -266,7 +266,7 @@ Das hängt von der Anzahl der Bewohner, der Nutzung des Gebäudes und dem Versch
 
 ### Was kostet eine professionelle Reinigungsfirma in Ober-Ramstadt?
 
-Ein allgemeingültiger Preis lässt sich ohne Angaben zum Gebäude nicht nennen. Über unser Preisformular können Sie in etwa zwei Minuten die wichtigsten Informationen übermitteln. Anschließend stimmen wir das individuelle Angebot mit Ihnen ab.
+Ein allgemeingültiger Preis lässt sich ohne Angaben zum Gebäude nicht nennen. Über unser Anfrageformular können Sie die wichtigsten Informationen übermitteln. Anschließend stimmen wir das individuelle Angebot mit Ihnen ab.
 
 ### Kann ich Gebäudereinigung und Hausmeisterservice kombinieren?
 
@@ -290,11 +290,11 @@ Sie möchten ein sauberes Gebäude, klare Absprachen und einen Ansprechpartner, 
 
 Ob Büro in der Pomawiese, Mehrfamilienhaus in Modau oder Geschäft in der Ober-Ramstädter Innenstadt: Teilen Sie uns mit, was Ihr Objekt benötigt.
 
-Sie beantworten sieben kurze Fragen. In etwa zwei Minuten ist Ihre Preisanfrage ausgefüllt.
+Sie füllen unser kurzes Anfrageformular aus. Mehr braucht es für Ihre Preisanfrage nicht.
 
 **Schauen Sie sich an, was es kostet, Ihr Objekt reinigen zu lassen.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber direkt mit uns sprechen?
 

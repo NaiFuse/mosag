@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Roßdorf – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Roßdorf, Gundernhausen & das Gewerbegebiet Roßdorf-West
 h1: Gebäudereinigung Roßdorf – gründlich, persönlich und direkt aus Ihrer Nähe
-description: Gebäudereinigung in Roßdorf & Gundernhausen. Gründliche Reinigung, persönliche Betreuung und faire Preise. Jetzt in 2 Minuten Angebot anfragen.
+description: Gebäudereinigung in Roßdorf & Gundernhausen. Gründliche Reinigung, persönliche Betreuung und faire Preise. Jetzt Angebot anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Roßdorf und Gundernhausen – persönlich betreut aus Darmstadt.
 ---
 
@@ -13,9 +13,9 @@ Unser Unternehmenssitz in Darmstadt liegt nur rund acht Kilometer Luftlinie von 
 
 Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Unser Anspruch ist bei jeder Reinigung derselbe.
 
-**Finden Sie heraus, was die Reinigung Ihres Objekts kostet. Beantworten Sie sieben kurze Fragen – das dauert ungefähr zwei Minuten.**
+**Finden Sie heraus, was die Reinigung Ihres Objekts kostet. Füllen Sie unser kurzes Anfrageformular aus – das geht schnell.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Roßdorf und Gundernhausen
 
@@ -235,9 +235,9 @@ Für die Preisgestaltung sind insbesondere folgende Faktoren relevant:
 
 Deshalb erstellen wir individuelle Angebote, statt einen pauschalen Preis für unterschiedliche Gebäude zu nennen.
 
-Über unser Preisformular beantworten Sie sieben kurze Fragen zu Ihrem Bedarf. Das dauert ungefähr zwei Minuten und liefert uns eine erste Grundlage für Ihr individuelles Angebot.
+Über unser Anfrageformular teilen Sie uns kurz mit, was Sie brauchen. Das geht schnell und liefert uns eine erste Grundlage für Ihr individuelles Angebot.
 
-[Jetzt Reinigungskosten anfragen](/apply/)
+[Jetzt Reinigungskosten anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Roßdorf
 
@@ -279,7 +279,7 @@ Achten Sie auf nachvollziehbare Angebote, klar definierte Leistungen, erreichbar
 
 ### Wie kann ich ein Angebot für mein Gebäude erhalten?
 
-Nutzen Sie unser kurzes Preisformular oder rufen Sie uns direkt unter [0172 3103033](tel:+491723103033) an. Gemeinsam klären wir, welche Leistungen Sie benötigen und wie eine Zusammenarbeit aussehen kann.
+Nutzen Sie unser kurzes Anfrageformular oder rufen Sie uns direkt unter [0172 3103033](tel:+491723103033) an. Gemeinsam klären wir, welche Leistungen Sie benötigen und wie eine Zusammenarbeit aussehen kann.
 
 ## Lassen Sie uns über Ihr Objekt in Roßdorf sprechen
 
@@ -287,10 +287,10 @@ Sie suchen eine Reinigungsfirma, die gründlich arbeitet, Absprachen einhält un
 
 Ob im Gewerbegebiet Roßdorf-West, rund um den historischen Ortskern oder in Gundernhausen: Wir möchten Ihnen die Reinigung und Betreuung Ihres Gebäudes so unkompliziert wie möglich machen.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt oder sprechen Sie direkt mit unserem Geschäftsführer.
+Füllen Sie unser kurzes Anfrageformular aus oder sprechen Sie direkt mit unserem Geschäftsführer.
 
 **Gründlich. Persönlich. Aus Ihrer Region.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 [Direkt Kontakt aufnehmen](/kontakt/) | [0172 3103033](tel:+491723103033)

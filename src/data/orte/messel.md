@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Messel – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Ortskern, Grube Messel & Gewerbegebiet Roßdörfer Straße
 h1: Gebäudereinigung Messel – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Messel und Grube Messel. Persönlicher Ansprechpartner, konstante Sauberkeit und faire Preise. Jetzt in 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Messel und Grube Messel. Persönlicher Ansprechpartner, konstante Sauberkeit und faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64409 Messel und Grube Messel – persönlich betreut aus Darmstadt.
 ---
 
@@ -16,9 +16,9 @@ Unser Unternehmensstandort liegt nur rund 10 Kilometer Luftlinie von Messel entf
 - **Verlässliche Absprachen:** Was wir vereinbaren, halten wir ein.
 - **Faire Preise:** Ein individuelles Angebot passend zu Ihrem Gebäude.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, ca. 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Ihre Reinigungsfirma für Messel und Grube Messel
 
@@ -221,9 +221,9 @@ Folgende Faktoren beeinflussen Ihr Angebot:
 
 Damit Sie nicht lange auf der Suche nach einer passenden Lösung sein müssen, haben wir unsere Preisanfrage möglichst einfach gestaltet.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten und liefert uns die Grundlage für die weitere Angebotserstellung.
+Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und liefert uns die Grundlage für die weitere Angebotserstellung.
 
-[Jetzt Preis für Ihr Gebäude anfragen](/apply/)
+[Jetzt Preis für Ihr Gebäude anfragen](#anfrage)
 
 ## Rund 10 Kilometer von Ihrem Objekt in Messel entfernt
 
@@ -286,7 +286,7 @@ Nein. MOSAG hat seinen Unternehmensstandort in der Moltkestraße 10 in Darmstadt
 
 ### Wie erhalte ich ein Angebot für meine Gebäudereinigung?
 
-Füllen Sie unser [Preisformular](/apply/) mit sieben kurzen Fragen aus oder rufen Sie uns direkt an. Anhand Ihrer Angaben besprechen wir die Anforderungen und erstellen ein individuelles Angebot für die vereinbarten Leistungen.
+Füllen Sie unser [Anfrageformular](#anfrage) aus oder rufen Sie uns direkt an. Anhand Ihrer Angaben besprechen wir die Anforderungen und erstellen ein individuelles Angebot für die vereinbarten Leistungen.
 
 ## Was würde die Reinigung Ihres Gebäudes in Messel kosten?
 
@@ -294,11 +294,11 @@ Sie suchen einen Gebäudeservice, bei dem Absprachen eingehalten werden, die Rei
 
 Dann lernen Sie MOSAG kennen.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Gebäude und finden Sie heraus, welches Angebot zu Ihrem Objekt passt.
+Füllen Sie unser kurzes Anfrageformular aus und finden Sie heraus, welches Angebot zu Ihrem Objekt passt.
 
-**7 Fragen. Rund 2 Minuten. Individuelles Angebot.**
+**Name, Firma, Bedarf – fertig. Individuelles Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

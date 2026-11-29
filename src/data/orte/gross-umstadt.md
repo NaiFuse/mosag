@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Groß-Umstadt – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Gewerbegebiet Nord, Klein-Umstadt & alle Stadtteile
 h1: Gebäudereinigung Groß-Umstadt – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Groß-Umstadt für Büros, Gewerbe und Hausverwaltungen. Gründlich, persönlich und zu fairen Preisen. Jetzt in 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Groß-Umstadt für Büros, Gewerbe und Hausverwaltungen. Gründlich, persönlich und zu fairen Preisen. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64823 Groß-Umstadt und allen Stadtteilen – persönlich betreut aus Darmstadt.
 ---
 
@@ -13,9 +13,9 @@ Bei uns sprechen Sie direkt mit dem Geschäftsführer, erhalten ein individuelle
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
-7 Fragen, ca. 2 Minuten.
+Kurzes Formular, persönliche Antwort. 
 
 ## Gebäudereinigung für die Odenwälder Weininsel
 
@@ -224,9 +224,9 @@ Die Kosten einer professionellen Gebäudereinigung richten sich nach den Anforde
 
 Eine pauschale Preisangabe würde diesen unterschiedlichen Anforderungen nicht gerecht werden.
 
-Deshalb haben wir die Preisanfrage möglichst einfach gestaltet. Sie beantworten sieben kurze Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten und liefert uns erste Informationen für die Angebotserstellung.
+Deshalb haben wir die Preisanfrage möglichst einfach gestaltet. Sie füllen unser kurzes Anfrageformular aus. Das geht schnell und liefert uns erste Informationen für die Angebotserstellung.
 
-[Jetzt individuelles Angebot anfragen](/apply/)
+[Jetzt individuelles Angebot anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Groß-Umstadt
 
@@ -268,7 +268,7 @@ Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer und Inhaber von MO
 
 ### Wie bekomme ich ein Angebot für meine Immobilie?
 
-Nutzen Sie unser kurzes [Preisformular](/apply/) mit sieben Fragen oder kontaktieren Sie uns telefonisch. Auf Grundlage Ihrer Angaben stimmen wir die weiteren Schritte und den gewünschten Leistungsumfang mit Ihnen ab.
+Nutzen Sie unser kurzes [Anfrageformular](#anfrage) oder kontaktieren Sie uns telefonisch. Auf Grundlage Ihrer Angaben stimmen wir die weiteren Schritte und den gewünschten Leistungsumfang mit Ihnen ab.
 
 ## Lassen Sie uns über Ihr Objekt in Groß-Umstadt sprechen
 
@@ -280,6 +280,6 @@ Keine komplizierten Anfragen. Keine anonymen Ansprechpartner. Stattdessen persö
 
 **Schauen Sie sich an, wie viel es kostet, Ihr Objekt reinigen zu lassen.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen – 7 Fragen, ca. 2 Minuten</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit uns: [0172 3103033 anrufen](tel:+491723103033) | [Kontakt aufnehmen](/kontakt/)

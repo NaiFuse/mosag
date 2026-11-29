@@ -14,9 +14,9 @@ Genau dafür gibt es MOSAG Gebäudeservice. Wir betreuen gewerbliche Immobilien,
 - **Faire Preise:** Sie erhalten ein individuelles Angebot für Ihr Objekt.
 - **Verlässlich:** Wir halten uns an unsere Vereinbarungen.
 
-Finden Sie mit sieben kurzen Fragen heraus, was die Reinigung Ihres Gebäudes kosten kann.
+Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Gebäudes kosten kann.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a> oder [0172 3103033 anrufen](tel:+491723103033)
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a> oder [0172 3103033 anrufen](tel:+491723103033)
 
 ## Ihre Reinigungsfirma für Hanau und Umgebung
 
@@ -234,7 +234,7 @@ Eine Objektbesichtigung in Hanau kann individuell vereinbart werden. Teilen Sie 
 
 ### Was kostet eine Gebäudereinigung in Hanau?
 
-Die Kosten hängen von der Gebäudegröße, den zu reinigenden Flächen, der Nutzung und den gewünschten Reinigungsintervallen ab. Über unser [Preisformular](/apply/) können Sie mit sieben kurzen Fragen eine individuelle Preisanfrage stellen.
+Die Kosten hängen von der Gebäudegröße, den zu reinigenden Flächen, der Nutzung und den gewünschten Reinigungsintervallen ab. Über unser [Anfrageformular](#anfrage) können Sie eine individuelle Preisanfrage stellen.
 
 ### Bieten Sie Büroreinigung im Umfeld des Industrieparks Wolfgang an?
 
@@ -276,10 +276,10 @@ Sie suchen eine Reinigungsfirma, die gründlich arbeitet, erreichbar ist und sic
 
 Dann möchten wir Ihr Objekt kennenlernen.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Gebäude und den gewünschten Leistungen. Das dauert etwa zwei Minuten und bildet die Grundlage für Ihre individuelle Preisanfrage.
+Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und bildet die Grundlage für Ihre individuelle Preisanfrage.
 
-**Sieben Fragen. Zwei Minuten. Ihre individuelle Preisanfrage.**
+**Name, Firma, Bedarf – fertig. Ihre individuelle Preisanfrage.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt unter [0172 3103033](tel:+491723103033) an.

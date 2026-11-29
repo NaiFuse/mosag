@@ -9,7 +9,7 @@ Dabei sollte die Fensterreinigung nichts sein, worüber Sie sich als Geschäftsf
 
 MOSAG Gebäudeservice bietet Ihnen eine professionelle Fensterreinigung in Darmstadt und im Rhein-Main-Gebiet. Wir kümmern uns um die Reinigung Ihrer Fenster und Glasflächen in individuell vereinbarten Abständen, damit Ihre Immobilie einen gepflegten Eindruck hinterlässt.
 
-Sie möchten wissen, was die Fensterreinigung für Ihr Objekt kosten würde? Beantworten Sie einfach sieben kurze Fragen in unserem [Preisformular](/apply/?leistung=fensterreinigung).
+Sie möchten wissen, was die Fensterreinigung für Ihr Objekt kosten würde? Füllen Sie unser kurzes [Anfrageformular](#anfrage) aus.
 
 ## Warum eine regelmäßige Fensterreinigung wichtig ist
 
@@ -274,7 +274,7 @@ Mehr über die Entstehung unseres Unternehmens erfahren Sie auf unserer [Über-u
 
 Eine Preisanfrage bei MOSAG ist unkompliziert.
 
-1. Sie beantworten sieben kurze Fragen in unserem Preisformular. Das dauert etwa zwei Minuten.
+1. Sie füllen unser kurzes Anfrageformular aus. Das geht schnell.
 2. Wir prüfen Ihre Angaben und stimmen gegebenenfalls offene Fragen mit Ihnen ab.
 3. Sie erhalten eine unverbindliche Preisangabe für Ihr Objekt.
 
@@ -288,7 +288,7 @@ Bei MOSAG umfasst die Fensterreinigung die vereinbarte Reinigung von Fenstern, G
 
 ### Was kostet eine gewerbliche Fensterreinigung?
 
-Die Kosten richten sich unter anderem nach der Anzahl und Größe der Fenster, ihrer Zugänglichkeit, dem Verschmutzungsgrad und den gewünschten Reinigungsintervallen. Über unser kurzes Preisformular können Sie eine unverbindliche Preisangabe für Ihre Immobilie anfragen.
+Die Kosten richten sich unter anderem nach der Anzahl und Größe der Fenster, ihrer Zugänglichkeit, dem Verschmutzungsgrad und den gewünschten Reinigungsintervallen. Über unser kurzes Anfrageformular können Sie eine unverbindliche Preisangabe für Ihre Immobilie anfragen.
 
 ### Wie oft sollte man Bürofenster reinigen lassen?
 
@@ -324,7 +324,7 @@ Unser Anspruch ist derselbe, mit dem alles am Fünffingerturm begonnen hat: Es m
 
 Finden Sie heraus, was eine regelmäßige Fensterreinigung für Ihr Objekt kosten würde.
 
-<a class="button button-primary" href="/apply/?leistung=fensterreinigung"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich mit uns sprechen?
 

@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Dieburg – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Industriegebiet Nord, Innenstadt & Minnefeld
 h1: Gebäudereinigung Dieburg – gründlich, zuverlässig und persönlich
-description: Zuverlässige Gebäudereinigung in Dieburg für Gewerbe und Hausverwaltungen. Persönlicher Ansprechpartner, faire Preise. Jetzt in 2 Minuten Preis anfragen.
+description: Zuverlässige Gebäudereinigung in Dieburg für Gewerbe und Hausverwaltungen. Persönlicher Ansprechpartner, faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64807 Dieburg – persönlich betreut aus Darmstadt.
 ---
 
@@ -17,9 +17,9 @@ Was Sie von uns erwarten können?
 - **Klare Vereinbarungen:** Wir halten uns an das, was wir mit Ihnen besprechen.
 - **Faire Preise:** Ein individuelles Angebot passend zu Ihrem Gebäude.
 
-Finden Sie mit sieben kurzen Fragen heraus, was die Reinigung Ihres Objekts kosten könnte. Die Anfrage dauert etwa zwei Minuten.
+Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Objekts kosten könnte. Die Anfrage geht schnell.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihre Reinigungsfirma für Dieburg und Umgebung
 
@@ -204,9 +204,9 @@ Ein Bürogebäude mit regelmäßig genutzten Sanitäranlagen lässt sich nicht p
 
 Deshalb erhalten Sie von MOSAG ein individuelles Angebot statt eines allgemeinen Pauschalpreises.
 
-Über unser Preisformular können Sie uns mit sieben kurzen Fragen die wichtigsten Informationen zu Ihrem Objekt mitteilen. Das dauert etwa zwei Minuten.
+Über unser Anfrageformular können Sie uns die wichtigsten Informationen zu Ihrem Objekt mitteilen. Das geht schnell.
 
-[Individuelles Angebot anfragen](/apply/)
+[Individuelles Angebot anfragen](#anfrage)
 
 ## Ihr Gebäudeservice aus der direkten Umgebung von Dieburg
 
@@ -271,7 +271,7 @@ Sie können eine Sonderreinigung nach einer Veranstaltung oder einem anderen bes
 
 ### Was kostet eine regelmäßige Gebäudereinigung in Dieburg?
 
-Die Kosten richten sich nach der Größe des Objekts, der Reinigungshäufigkeit und den vereinbarten Leistungen. Über unser [Preisformular](/apply/) können Sie uns die wichtigsten Informationen übermitteln, damit ein individuelles Angebot erstellt werden kann.
+Die Kosten richten sich nach der Größe des Objekts, der Reinigungshäufigkeit und den vereinbarten Leistungen. Über unser [Anfrageformular](#anfrage) können Sie uns die wichtigsten Informationen übermitteln, damit ein individuelles Angebot erstellt werden kann.
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
@@ -283,9 +283,9 @@ Sie möchten, dass Ihr Büro, Ihr Treppenhaus oder Ihre Gewerbeimmobilie regelm�
 
 Dann sprechen Sie mit uns.
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt und fragen Sie Ihr individuelles Angebot an. Das dauert nur etwa zwei Minuten.
+Füllen Sie unser kurzes Anfrageformular aus und fragen Sie Ihr individuelles Angebot an. Das geht schnell.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

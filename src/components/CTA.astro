@@ -1,1 +1,22 @@
-<section class="cta-band"><div class="container"><div class="cta-inner"><div><h2>Ihr Objekt. Unser Anspruch an Sauberkeit.</h2><p>Beschreiben Sie uns Ihren Bedarf – wir freuen uns auf Ihre Anfrage.</p></div><a class="btn btn-secondary btn-lg" href="/kontakt/"><span class="btn-label">Angebot anfordern</span></a></div></div></section>
+---
+import ContactForm from './ContactForm.astro';
+import {site} from '../data/site';
+interface Props { title?: string; text?: string; leistung?: string }
+const {
+ title = 'Ihr Objekt. Unser Anspruch an Sauberkeit.',
+ text = 'Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Angebot.',
+ leistung
+} = Astro.props;
+---
+<section class="cta-band" id="anfrage" aria-labelledby="anfrage-title">
+ <div class="container">
+  <div class="cta-inner">
+   <div class="cta-copy">
+    <h2 id="anfrage-title">{title}</h2>
+    <p>{text}</p>
+    <p class="cta-phone">Lieber direkt sprechen? <a href={'tel:' + site.phoneHref}>{site.phoneDisplay}</a></p>
+   </div>
+   <div class="form-shell"><ContactForm leistung={leistung}/></div>
+  </div>
+ </div>
+</section>

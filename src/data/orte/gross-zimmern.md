@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Groß-Zimmern – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Groß-Zimmern, Klein-Zimmern & Gewerbegebiet Waldstraße
 h1: Gebäudereinigung Groß-Zimmern – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Groß-Zimmern & Klein-Zimmern. Gründliche Reinigung, persönliche Betreuung und faire Preise. Jetzt in 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Groß-Zimmern & Klein-Zimmern. Gründliche Reinigung, persönliche Betreuung und faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Groß-Zimmern und Klein-Zimmern – persönlich betreut aus Darmstadt.
 ---
 
@@ -18,9 +18,9 @@ Dabei kommt es uns auf drei Dinge an: gleichbleibende Sauberkeit, eingehaltene A
 
 **Was würde die Reinigung Ihres Gebäudes kosten?**
 
-Beantworten Sie sieben kurze Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten und bildet die Grundlage für Ihr individuelles Angebot.
+Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und bildet die Grundlage für Ihr individuelles Angebot.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Groß-Zimmern und Klein-Zimmern
 
@@ -265,15 +265,15 @@ Für Ihr individuelles Angebot berücksichtigen wir insbesondere:
 
 Sie müssen dafür nicht zunächst eine ausführliche Leistungsbeschreibung erstellen.
 
-Unser Preisformular besteht aus sieben kurzen Fragen und dauert etwa zwei Minuten. Anhand Ihrer Angaben können wir den weiteren Bedarf mit Ihnen abstimmen.
+Unser Anfrageformular ist kurz und schnell ausgefüllt. Anhand Ihrer Angaben können wir den weiteren Bedarf mit Ihnen abstimmen.
 
-[Individuelles Angebot anfragen](/apply/)
+[Individuelles Angebot anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Groß-Zimmern
 
 ### Kommen Sie auch nach Groß-Zimmern zur Objektbesichtigung?
 
-Eine Objektbesichtigung in Groß-Zimmern kann individuell vereinbart werden. Teilen Sie uns über das Preisformular oder telefonisch mit, wo sich Ihr Gebäude befindet und welche Leistungen Sie benötigen.
+Eine Objektbesichtigung in Groß-Zimmern kann individuell vereinbart werden. Teilen Sie uns über das Anfrageformular oder telefonisch mit, wo sich Ihr Gebäude befindet und welche Leistungen Sie benötigen.
 
 ### Bieten Sie Gebäudereinigung auch in Klein-Zimmern an?
 
@@ -309,7 +309,7 @@ Nein. Unser Unternehmenssitz befindet sich in der Moltkestraße 10 in Darmstadt.
 
 ### Wie bekomme ich ein Angebot für mein Gebäude?
 
-Beantworten Sie die sieben Fragen in unserem [Preisformular](/apply/) oder rufen Sie uns direkt an. Auf Grundlage Ihrer Angaben besprechen wir, welche Leistungen für Ihr Gebäude sinnvoll sind und wie eine Zusammenarbeit aussehen kann.
+Füllen Sie unser [Anfrageformular](#anfrage) aus oder rufen Sie uns direkt an. Auf Grundlage Ihrer Angaben besprechen wir, welche Leistungen für Ihr Gebäude sinnvoll sind und wie eine Zusammenarbeit aussehen kann.
 
 ## Lassen Sie uns über Ihr Gebäude sprechen
 
@@ -317,9 +317,9 @@ Sie suchen eine Reinigungsfirma in Groß-Zimmern, die gründlich arbeitet, Abspr
 
 Ob regelmäßige Büroreinigung im Gewerbegebiet, Treppenhausreinigung in Klein-Zimmern oder langfristige Betreuung Ihrer Immobilie: Wir besprechen gemeinsam, was Ihr Gebäude benötigt.
 
-**Sieben Fragen. Zwei Minuten. Der erste Schritt zu Ihrem individuellen Angebot.**
+**Name, Firma, Bedarf – fertig. Der erste Schritt zu Ihrem individuellen Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini: [0172 3103033 anrufen](tel:+491723103033)
 

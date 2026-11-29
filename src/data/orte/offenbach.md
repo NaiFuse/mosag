@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Offenbach am Main – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kaiserlei, Hafen, Innenstadt, Bieber, Bürgel & alle Stadtteile
 h1: Gebäudereinigung Offenbach – Saubere Objekte. Verlässlicher Service.
-description: "Gebäudereinigung in Offenbach: Büroreinigung, Treppenhausreinigung & Hausmeisterservice. Persönlich, gründlich und fair. Jetzt in 2 Minuten Preis anfragen."
+description: "Gebäudereinigung in Offenbach: Büroreinigung, Treppenhausreinigung & Hausmeisterservice. Persönlich, gründlich und fair. Jetzt Preis anfragen."
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Offenbach am Main und allen 21 Stadtteilen – persönlich betreut aus Darmstadt.
 ---
 
@@ -18,9 +18,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichb
 
 **Was kostet die Reinigung Ihres Objekts?**
 
-Beantworten Sie sieben kurze Fragen in rund zwei Minuten und fragen Sie Ihr individuelles Angebot an.
+Füllen Sie unser kurzes Anfrageformular aus und fragen Sie Ihr individuelles Angebot an.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder direkt anrufen: [0172 3103033](tel:+491723103033)
 
@@ -255,7 +255,7 @@ Eine Objektbesichtigung in Offenbach kann individuell vereinbart werden. Dabei l
 
 ### Was kostet eine Gebäudereinigung in Offenbach?
 
-Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen ab. Über unser [Preisformular](/apply/) können Sie mit sieben kurzen Fragen ein individuelles Angebot anfragen.
+Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen ab. Über unser [Anfrageformular](#anfrage) können Sie ein individuelles Angebot anfragen.
 
 ### Reinigen Sie auch Bürogebäude im Kaiserlei?
 
@@ -295,9 +295,9 @@ Dann lernen Sie MOSAG kennen.
 
 Ob Büro am Kaiserlei, Wohnanlage in Bieber oder Gewerbeimmobilie an der Mühlheimer Straße: Erzählen Sie uns kurz, was Sie benötigen.
 
-Sieben Fragen. Rund zwei Minuten. Ein individuelles Angebot für Ihre Immobilie.
+Kurzes Formular, persönliche Antwort. Ein individuelles Angebot für Ihre Immobilie.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt unter [0172 3103033](tel:+491723103033) an.
 

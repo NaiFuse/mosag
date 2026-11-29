@@ -1,7 +1,7 @@
 ---
 title: Beste Gebäudereinigung in Seeheim-Jugenheim – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Seeheim, Jugenheim, Malchen, Ober-Beerbach & Umgebung
 h1: Gebäudereinigung Seeheim-Jugenheim – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Seeheim-Jugenheim. Gründliche Reinigung, faire Preise und direkter Ansprechpartner. Jetzt in 2 Minuten Preis anfragen.
+description: Gebäudereinigung in Seeheim-Jugenheim. Gründliche Reinigung, faire Preise und direkter Ansprechpartner. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in allen sieben Ortslagen von Seeheim-Jugenheim – persönlich betreut aus Darmstadt.
 ---
 
@@ -16,9 +16,9 @@ Wir von MOSAG Gebäudeservice übernehmen die Reinigung und Betreuung gewerblich
 - **Persönlich erreichbar:** Sie sprechen direkt mit Geschäftsführer Mohamed El Yassini.
 - **Faire Preise:** Individuelle Angebote mit klar vereinbarten Leistungen.
 
-Schauen Sie sich an, was die Reinigung Ihres Objekts kostet. Sieben Fragen, etwa zwei Minuten.
+Schauen Sie sich an, was die Reinigung Ihres Objekts kostet. Ein kurzes Formular genügt.
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice an der Bergstraße
 
@@ -228,9 +228,9 @@ Für die Angebotserstellung berücksichtigen wir unter anderem:
 - Zugänglichkeit der Gebäudebereiche
 - Besondere Anforderungen an die Objektbetreuung
 
-Sie müssen dafür nicht erst ein langes Anfrageformular ausfüllen. Beantworten Sie einfach sieben kurze Fragen zu Ihrem Objekt. Das dauert etwa zwei Minuten und liefert uns eine Grundlage für Ihr individuelles Angebot.
+Sie müssen dafür nicht erst ein langes Anfrageformular ausfüllen. Füllen Sie einfach unser kurzes Anfrageformular aus. Das geht schnell und liefert uns eine Grundlage für Ihr individuelles Angebot.
 
-[Jetzt Preis für Ihr Objekt anfragen](/apply/)
+[Jetzt Preis für Ihr Objekt anfragen](#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Seeheim-Jugenheim
 
@@ -282,9 +282,9 @@ Sie suchen einen Gebäudeservice, bei dem Sie nicht ständig nachfragen müssen?
 
 Dann erzählen Sie uns kurz etwas über Ihr Objekt.
 
-**Sieben Fragen. Zwei Minuten. Ihr individuelles Angebot.**
+**Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="/apply/"><span class="btn-label">Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="#anfrage"><span class="btn-label">Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Lieber persönlich sprechen? Rufen Sie uns direkt unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).
 
