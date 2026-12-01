@@ -1,12 +1,14 @@
 ---
 import ContactForm from './ContactForm.astro';
 import {site} from '../data/site';
-interface Props { title?: string; text?: string; leistung?: string }
+interface Props { title?: string; text?: string | string[]; leistung?: string; submitLabel?: string }
 const {
  title = 'Ihr Objekt. Unser Anspruch an <em>Sauberkeit.</em>',
  text = 'Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Angebot.',
- leistung
+ leistung,
+ submitLabel
 } = Astro.props;
+const paragraphs = Array.isArray(text) ? text : [text];
 ---
 <section class="cta-band" id="anfrage" aria-labelledby="anfrage-title">
  <div class="container">
@@ -14,10 +16,10 @@ const {
    <div class="cta-copy">
     <p class="sec-label">Anfrage</p>
     <h2 id="anfrage-title" set:html={title}></h2>
-    <p>{text}</p>
+    {paragraphs.map(p => <p>{p}</p>)}
     <p class="cta-phone">Lieber direkt sprechen? <a href={'tel:' + site.phoneHref}>{site.phoneDisplay}</a></p>
    </div>
-   <div class="form-shell"><ContactForm leistung={leistung}/></div>
+   <div class="form-shell"><ContactForm leistung={leistung} submitLabel={submitLabel}/></div>
   </div>
  </div>
 </section>

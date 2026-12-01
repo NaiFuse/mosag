@@ -1,8 +1,8 @@
 ---
 // Einfaches Anfrageformular – überall auf der Website dasselbe (Netlify Forms: "mosag-kontakt").
 import {services} from '../data/site';
-interface Props { leistung?: string }
-const { leistung } = Astro.props;
+interface Props { leistung?: string; submitLabel?: string }
+const { leistung, submitLabel = 'Anfrage senden' } = Astro.props;
 const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug: 'sonstiges', name: 'Etwas anderes' }];
 ---
 <form class="inquiry-form" name="mosag-kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/danke/">
@@ -23,5 +23,5 @@ const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug:
  </fieldset>
  <label>Auf was sollen wir achten?<textarea name="nachricht" rows="4" maxlength="4000" placeholder="z. B. Größe des Objekts, gewünschte Zeiten, Besonderheiten …"></textarea></label>
  <label class="consent"><input type="checkbox" name="datenschutz-bestaetigt" value="ja" required/><span>Ich habe die <a href="/datenschutz/" target="_blank" rel="noopener">Datenschutzhinweise</a> zur Kenntnis genommen. *</span></label>
- <button type="submit" class="btn btn-primary"><span class="btn-label">Anfrage senden</span></button>
+ <button type="submit" class="btn btn-primary"><span class="btn-label">{submitLabel}</span></button>
 </form>

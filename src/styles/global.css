@@ -565,3 +565,21 @@ html[data-font="d"] .site-footer strong, html[data-font="d"] .site-footer a { co
 .cta-inner h2 { hyphens: manual; }
 html[data-font="e"] .section-head { display: block; }
 @media (max-width: 640px) { html[data-font="e"] .sl-name { font-size: clamp(22px, 6.6vw, 34px); } }
+
+/* Redaktionelle Leistungsseiten (pageStyle: editorial) --------------------- */
+.svc-hero .hero-tagline { font-size: clamp(20px, 2vw, 28px); color: var(--color-text); max-width: 32ch; margin-bottom: 16px; }
+.svc-hero .hero-tagline strong { font-weight: 600; }
+.svc-hero .button { margin-top: 16px; white-space: normal; max-width: 100%; text-align: left; }
+.svc-section { padding-block: clamp(56px, 7vw, 112px); }
+.svc-hero + .svc-section { padding-top: clamp(16px, 3vw, 40px); }
+.svc-section .service-article { max-width: 760px; }
+/* Story: ruhige Lesespalte mit etwas größerer Schrift */
+.svc-story .service-article { max-width: 680px; }
+.svc-story .service-article p { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.65; margin-bottom: .8em; }
+/* Fette Einzelzeilen (Pointe am Abschnittsende) als Hervorhebung */
+.svc-section .service-article p:has(> strong:only-child) { margin: 1.6em 0 0; padding: 18px 24px; border-left: 4px solid var(--color-primary); background: var(--color-surface); border-radius: 0 18px 18px 0; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.45; }
+.svc-section.section-muted .service-article table { background: var(--color-surface); }
+.svc-section .service-article ol > li > p:first-child { margin-bottom: .2em; }
+.svc-section .service-article table { display: table; width: 100%; hyphens: auto; overflow-wrap: break-word; }
+.svc-faq .service-article h3 { margin-top: 1.6em; font-size: clamp(19px, 1.6vw, 22px); }
+.svc-faq .service-article h3 + p { margin-bottom: 0; }

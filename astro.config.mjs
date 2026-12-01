@@ -41,8 +41,32 @@ function hidePlaceholders() {
   };
 }
 
+// Leistungsseiten mit `pageStyle: editorial` (src/data/articles/): jeder H2-Abschnitt wird ein eigener,
+// vollbreiter <section>-Block. Der erste ist die Story, danach abwechselnd hell/grau, FAQ eigens markiert.
+function sectionizeArticles() {
+  const el = (tagName, className, children) => ({ type: 'element', tagName, properties: { className }, children });
+  return (tree, file) => {
+    if (file.data?.astro?.frontmatter?.pageStyle !== 'editorial') return;
+    const groups = [];
+    for (const node of tree.children) {
+      if (node.type === 'element' && node.tagName === 'h2') groups.push([]);
+      if (!groups.length) groups.push([]);
+      groups[groups.length - 1].push(node);
+    }
+    const text = (n) => n.type === 'text' ? n.value : (n.children ?? []).map(text).join('');
+    tree.children = groups.map((children, i) => {
+      const cls = ['svc-section'];
+      if (i === 0) cls.push('svc-story');
+      else if (i % 2 === 1) cls.push('section-muted');
+      const h2 = children.find((n) => n.tagName === 'h2');
+      if (h2 && text(h2).startsWith('Häufig gestellte Fragen')) cls.push('svc-faq');
+      return el('section', cls, [el('div', ['container'], [el('div', ['service-article'], children)])]);
+    });
+  };
+}
+
 export default defineConfig({
   site: 'https://mosag-gebaeudeservice.de',
   output: 'static',
-  markdown: { rehypePlugins: [unlinkMissingTowns, hidePlaceholders] }
+  markdown: { rehypePlugins: [unlinkMissingTowns, hidePlaceholders, sectionizeArticles] }
 });
