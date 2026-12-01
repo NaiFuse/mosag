@@ -1,6 +1,9 @@
 ---
 h1: Hausmeisterservice Darmstadt – persönliche Betreuung für Ihr Gebäude
 description: Hausmeisterservice in Darmstadt für Gewerbe und Hausverwaltungen. Regelmäßige Objektkontrollen, persönliche Betreuung und faire Preise. Jetzt Preis anfragen.
+pageStyle: editorial
+tagline: "Verlässliche Betreuung rund um Ihre Immobilie."
+heroCta: "Jetzt unverbindlichen Preis anfragen"
 ---
 
 Ein Gebäude braucht jemanden, der sich darum kümmert. Jemanden, der regelmäßig nach dem Rechten schaut, gemeinschaftliche Bereiche pflegt und sich an getroffene Vereinbarungen hält.
@@ -11,7 +14,7 @@ Mit dem Hausmeisterservice von MOSAG Gebäudeservice in Darmstadt haben Sie eine
 
 Dabei sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini. Keine langen Kommunikationswege, kein Callcenter und keine unnötigen Umwege.
 
-Sie möchten wissen, was die Betreuung Ihres Gebäudes kostet? Füllen Sie unser kurzes [Anfrageformular](#anfrage) aus. Das geht schnell.
+Sie möchten wissen, was die Betreuung Ihres Gebäudes kostet? Füllen Sie unser kurzes [Anfrageformular](#angebot) aus. Das geht schnell.
 
 ## Was macht ein Hausmeisterservice?
 

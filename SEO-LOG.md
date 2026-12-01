@@ -79,3 +79,4 @@ Offen: Fotos der 5 Leistungen an die Alt-Texte aus dem Content-Paket anpassen (e
 
 Offen: In Netlify für das neue Formular „mosag-leistungsanfrage“ E-Mail-Benachrichtigung an Mohamed einrichten (nach dem ersten Deploy).
 Offen: Es ist noch kein Analytics/Tag Manager eingebunden – das Conversion-Event `generate_lead` wird erst gezählt, sobald GA4/GTM (mit Cookie-Einwilligung) eingebaut ist.
+| /leistungen/treppenhausreinigung/, /winterdienst/, /hausmeisterservice/ | Gleiches Layout wie die 5 neuen Leistungsseiten (zentrierter Hero, Lesespalte, hoher Kontrast, Abschnitte, Formular nach der Einleitung). Texte, Title („Beste …“), H1 und Meta unverändert (Wortvergleich vorher/nachher); neu nur der Hero-Button mit dem bestehenden Button-Text der Seite und der Link „kurzes Anfrageformular“ → `#angebot`. Schema ergänzt: WebPage + BreadcrumbList, Service mit Beschreibung; Angebotskatalog verweist jetzt bei allen 8 Leistungen per @id | 2026-12-01 | Layout / Schema |

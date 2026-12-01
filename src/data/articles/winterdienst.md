@@ -1,6 +1,9 @@
 ---
 h1: Winterdienst Darmstadt – für sichere und gepflegte Außenflächen
 description: Winterdienst in Darmstadt für Gewerbe und Hausverwaltungen. Individuelle Einsatzplanung, persönliche Betreuung und faire Preise. Jetzt unverbindlich anfragen.
+pageStyle: editorial
+tagline: "Gut vorbereitet auf die kalte Jahreszeit."
+heroCta: "Jetzt unverbindlichen Preis anfragen"
 ---
 
 Schnee auf dem Kundenparkplatz, vereiste Gehwege vor dem Bürogebäude oder ein rutschiger Eingangsbereich am frühen Morgen: Im Winter können sich die Bedingungen rund um Ihre Immobilie innerhalb weniger Stunden verändern.
@@ -11,7 +14,7 @@ MOSAG Gebäudeservice bietet Winterdienstleistungen für gewerbliche Außenfläc
 
 Gemeinsam mit Ihnen stimmen wir ab, welche Flächen betreut werden sollen und welche Anforderungen Ihr Objekt mit sich bringt. Sie haben dabei einen persönlichen Ansprechpartner, klare Vereinbarungen und faire Konditionen.
 
-Über unser [kurzes Anfrageformular](#anfrage) können Sie einen unverbindlichen Preis anfragen.
+Über unser [kurzes Anfrageformular](#angebot) können Sie einen unverbindlichen Preis anfragen.
 
 ## Warum ein zuverlässiger Winterdienst wichtig ist
 

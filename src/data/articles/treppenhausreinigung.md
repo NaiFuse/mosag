@@ -1,6 +1,9 @@
 ---
 h1: Treppenhausreinigung Darmstadt – saubere Eingänge und gepflegte Treppenhäuser
 description: Treppenhausreinigung in Darmstadt und Rhein-Main für Hausverwaltungen und Eigentümer. Gründliche Reinigung, direkter Ansprechpartner. Jetzt Preis anfragen.
+pageStyle: editorial
+tagline: "Ein gepflegter erster Eindruck für jede Immobilie."
+heroCta: "Preis für Ihre Treppenhausreinigung anfragen"
 ---
 
 Ein sauberes Treppenhaus fällt vielleicht nicht jedem auf. Ein schmutziges hingegen schon. Gerade in Mehrfamilienhäusern und Gewerbeimmobilien ist der Eingangsbereich das Erste, was Bewohner, Besucher und Geschäftspartner von einem Gebäude wahrnehmen.
@@ -11,7 +14,7 @@ MOSAG Gebäudeservice übernimmt die professionelle Treppenhausreinigung in Darm
 
 Dabei legen wir Wert auf drei Dinge: gründliche Arbeit, eingehaltene Absprachen und einen persönlichen Ansprechpartner, den Sie direkt erreichen können.
 
-Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser [kurzes Anfrageformular](#anfrage) können Sie ein unverbindliches Angebot anfragen.
+Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser [kurzes Anfrageformular](#angebot) können Sie ein unverbindliches Angebot anfragen.
 
 ## Was gehört zu einer professionellen Treppenhausreinigung?
 

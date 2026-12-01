@@ -10,6 +10,17 @@ const articles = import.meta.glob<{frontmatter:Record<string,any>;Content:any;co
 const article = articles[`../../data/articles/${service.slug}.md`];
 const fm:any = article?.frontmatter ?? {};
 const pageUrl = new URL(`/leistungen/${service.slug}/`,Astro.site).href;
+// Seiten ohne eigenes Content-Paket (z. B. Treppenhausreinigung) nutzen das Layout mit ihren bestehenden Texten
+if (fm.pageStyle === 'editorial') {
+ fm.title ??= service.seoTitle;
+ fm.lead ??= [];
+ fm.webpageName ??= `${service.name} Darmstadt | MOSAG`;
+ fm.webpageDescription ??= fm.description;
+ fm.serviceName ??= `${service.name} Darmstadt`;
+ fm.serviceType ??= service.name;
+ fm.serviceDescription ??= service.intro;
+ fm.breadcrumbName ??= service.name;
+}
 const home = new URL('/',Astro.site).href;
 // Angebotsformular direkt nach dem Hauptartikel: im redaktionellen Layout nach dem ersten (Story-)Abschnitt,
 // bei den übrigen Artikeln nach dem Einleitungstext vor der ersten H2.
@@ -30,7 +41,7 @@ const editorialSchema = fm.pageStyle === 'editorial' ? [
 <Base title={fm.title} description={fm.description} schema={editorialSchema}>
  <section class="page-hero svc-hero"><div class="container">
   <p class="eyebrow"><a href="/leistungen/">LEISTUNGEN</a> / {service.name.toUpperCase()}</p>
-  <h1 class="h1-long">{fm.h1}</h1>
+  <h1 class:list={["h1-long", {"svc-h1-long": fm.h1.length > 40}]}>{fm.h1}</h1>
   <p class="hero-tagline"><strong>{fm.tagline}</strong></p>
   {fm.lead.map((p:string)=><p>{p}</p>)}
   <a class="button button-primary" href="#angebot"><span class="btn-label">{fm.heroCta}</span> <span aria-hidden="true">↗</span></a>
