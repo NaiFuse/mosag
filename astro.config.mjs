@@ -57,7 +57,7 @@ function sectionizeArticles() {
     tree.children = groups.map((children, i) => {
       const cls = ['svc-section'];
       if (i === 0) cls.push('svc-story');
-      else if (i % 2 === 1) cls.push('section-muted');
+      else if (i % 2 === 0) cls.push('section-muted'); // Formular (grau) folgt auf die Story, danach hell zuerst
       const h2 = children.find((n) => n.tagName === 'h2');
       if (h2 && text(h2).startsWith('Häufig gestellte Fragen')) cls.push('svc-faq');
       return el('section', cls, [el('div', ['container'], [el('div', ['service-article'], children)])]);
@@ -68,5 +68,7 @@ function sectionizeArticles() {
 export default defineConfig({
   site: 'https://mosag-gebaeudeservice.de',
   output: 'static',
+  // Skripte immer als eigene Datei ausgeben: die CSP (public/_headers) erlaubt nur script-src 'self', keine Inline-Skripte
+  vite: { build: { assetsInlineLimit: 0 } },
   markdown: { rehypePlugins: [unlinkMissingTowns, hidePlaceholders, sectionizeArticles] }
 });

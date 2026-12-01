@@ -1,0 +1,77 @@
+---
+// Angebotsformular direkt nach dem Hauptartikel jeder Leistungsseite (#angebot).
+// Backend: Netlify Forms ("mosag-leistungsanfrage"). Mit JavaScript wird per fetch gesendet und die
+// Bestätigung auf derselben Seite gezeigt; ohne JavaScript führt das Formular wie bisher auf /danke/.
+// Erfolgreiche Anfragen werden als Conversion gemeldet (dataLayer-Event "generate_lead" + DOM-Event "mosag:lead"),
+// nicht der Klick auf den Button.
+import {site} from '../data/site';
+interface Props { leistung: string; quelle: string }
+const { leistung, quelle } = Astro.props;
+---
+<section class="svc-form-section" id="angebot" aria-labelledby="angebot-title">
+ <div class="container">
+  <div class="svc-form-card">
+   <h2 id="angebot-title">Was kostet die Reinigung Ihres Objekts?</h2>
+   <p class="svc-form-lead">Schicken Sie uns ein paar Informationen zu Ihrem Objekt. Wir melden uns persönlich bei Ihnen und erstellen Ihnen ein individuelles Angebot.</p>
+   <form class="svc-form" name="mosag-leistungsanfrage" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/danke/" data-service-form>
+    <input type="hidden" name="form-name" value="mosag-leistungsanfrage"/>
+    <input type="hidden" name="leistung" value={leistung}/>
+    <input type="hidden" name="quelle" value={quelle}/>
+    <p class="hidden-field"><label>Dieses Feld nicht ausfüllen <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
+    <div class="form-row">
+     <label><span>Name<span class="req" aria-hidden="true">*</span></span><input name="name" required autocomplete="name" maxlength="120"/></label>
+     <label><span>Unternehmen</span><input name="unternehmen" autocomplete="organization" maxlength="160"/></label>
+    </div>
+    <div class="form-row">
+     <label><span>E-Mail-Adresse<span class="req" aria-hidden="true">*</span></span><input type="email" name="email" required autocomplete="email" maxlength="180"/></label>
+     <label><span>Telefonnummer</span><input type="tel" name="telefon" autocomplete="tel" maxlength="40"/></label>
+    </div>
+    <div class="form-row">
+     <label><span>Standort des Objekts<span class="req" aria-hidden="true">*</span></span><input name="standort" required autocomplete="address-level2" maxlength="160"/></label>
+     <label><span>Ungefähre Fläche in m² (optional)</span><input name="flaeche" inputmode="numeric" maxlength="40"/></label>
+    </div>
+    <label><span>Was soll gereinigt werden?<span class="req" aria-hidden="true">*</span></span><textarea name="nachricht" required rows="4" maxlength="4000"></textarea></label>
+    <label class="consent"><input type="checkbox" name="datenschutz-bestaetigt" value="ja" required/><span>Ich habe die <a href="/datenschutz/" target="_blank" rel="noopener">Datenschutzhinweise</a> zur Kenntnis genommen. *</span></label>
+    <div class="svc-form-submit">
+     <button type="submit" class="btn btn-primary"><span class="btn-label">Unverbindliches Angebot anfragen</span></button>
+     <p class="svc-form-note">Kostenlos und unverbindlich. Sie sprechen direkt mit unserer Geschäftsführung.</p>
+    </div>
+    <p class="svc-form-error" role="alert" hidden>Ihre Anfrage konnte gerade nicht gesendet werden. Bitte versuchen Sie es erneut oder rufen Sie uns an: <a href={'tel:'+site.phoneHref}>{site.phoneDisplay}</a></p>
+   </form>
+   <p class="svc-form-success" role="status" tabindex="-1" hidden>Vielen Dank für Ihre Anfrage. Wir melden uns persönlich bei Ihnen.</p>
+  </div>
+ </div>
+</section>
+<script>
+ document.querySelectorAll<HTMLFormElement>('form[data-service-form]').forEach((form) => {
+  const card = form.closest('.svc-form-card')!;
+  const success = card.querySelector<HTMLElement>('.svc-form-success')!;
+  const error = form.querySelector<HTMLElement>('.svc-form-error')!;
+  const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+  form.addEventListener('submit', async (event) => {
+   event.preventDefault();
+   if (!form.reportValidity()) return;
+   error.hidden = true;
+   button.disabled = true;
+   form.setAttribute('aria-busy', 'true');
+   try {
+    const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString();
+    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    if (!res.ok) throw new Error(String(res.status));
+    const leistung = (form.elements.namedItem('leistung') as HTMLInputElement).value;
+    form.hidden = true;
+    success.hidden = false;
+    success.focus();
+    const w = window as unknown as { dataLayer?: unknown[] };
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({ event: 'generate_lead', form_name: 'mosag-leistungsanfrage', leistung });
+    document.dispatchEvent(new CustomEvent('mosag:lead', { detail: { form: 'mosag-leistungsanfrage', leistung } }));
+   } catch {
+    error.hidden = false;
+    button.disabled = false;
+   } finally {
+    form.removeAttribute('aria-busy');
+   }
+  });
+ });
+</script>
