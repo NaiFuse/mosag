@@ -583,3 +583,18 @@ html[data-font="e"] .section-head { display: block; }
 .svc-section .service-article table { display: table; width: 100%; hyphens: auto; overflow-wrap: break-word; }
 .svc-faq .service-article h3 { margin-top: 1.6em; font-size: clamp(19px, 1.6vw, 22px); }
 .svc-faq .service-article h3 + p { margin-bottom: 0; }
+
+/* Redaktionelle Leistungsseiten: zentriert, hoher Kontrast (Vorlage 2026-12-01) */
+.svc-hero .container { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.svc-hero .eyebrow { margin-bottom: 20px; }
+.svc-hero h1.h1-long { font-size: clamp(44px, 7.4vw, 112px); line-height: 1.02; max-width: 14ch; margin-inline: auto; margin-bottom: 32px; hyphens: manual; }
+.svc-hero p:not(.eyebrow) { max-width: 34ch; margin-inline: auto; color: var(--color-text); font-size: clamp(19px, 1.9vw, 27px); line-height: 1.45; }
+.svc-hero .hero-tagline { max-width: 30ch; font-size: clamp(20px, 2.1vw, 30px); }
+.svc-hero .button { margin-top: 28px; padding: 18px 32px; font-size: clamp(16px, 1.3vw, 19px); text-align: center; }
+.svc-section .service-article,
+.svc-story .service-article { max-width: 760px; margin-inline: auto; }
+.svc-section .service-article h2 { font-size: clamp(32px, 4vw, 56px); line-height: 1.1; margin-bottom: .7em; hyphens: manual; overflow-wrap: break-word; }
+.svc-section .service-article p,
+.svc-section .service-article li,
+.svc-section .service-article td { color: var(--color-text); }
+.svc-story .service-article p { margin-bottom: 1em; }
