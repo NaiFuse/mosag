@@ -479,3 +479,10 @@ form label.choice { display: inline-flex; align-items: center; gap: 8px; padding
 
 /* Unterzeile in der H1: trägt Keyword + Stadt, der Slogan bleibt die große Zeile */
 h1 .h1-sub { display: block; margin-top: .5em; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; line-height: 1.35; letter-spacing: 0; color: var(--color-secondary); }
+
+/* Originale Schrift-Optik (Initial-Commit): kräftige Inter-Headlines – vorerst nur Startseite */
+.font-original :is(h1, h2) { letter-spacing: -0.045em; }
+.font-original h1 { font-weight: 800; }
+.font-original h2 { font-weight: 760; }
+.font-original h3 { font-weight: 700; letter-spacing: -0.02em; }
+.font-original .statement { font-weight: 760; letter-spacing: -0.045em; }
