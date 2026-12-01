@@ -49,14 +49,14 @@ button, input, select, textarea { font: inherit; }
 button { cursor: pointer; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 {
-  font-weight: 550;
-  letter-spacing: -0.04em;
+  font-weight: 700;
+  letter-spacing: -0.045em;
   overflow-wrap: break-word;
   hyphens: auto;
 }
-h1 { font-size: var(--fs-h1); line-height: 1.02; }
-h2 { font-size: var(--fs-h2); line-height: 1.08; margin-bottom: 0.5em; }
-h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.03em; }
+h1 { font-size: var(--fs-h1); line-height: 1.02; font-weight: 800; }
+h2 { font-size: var(--fs-h2); line-height: 1.08; margin-bottom: 0.5em; font-weight: 760; }
+h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.02em; }
 .accent, h1 em, h2 em { color: var(--color-primary); font-style: normal; }
 .dot { color: var(--color-primary); }
 
@@ -222,7 +222,7 @@ h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.03em; }
 
 .statement {
   max-width: 22em; margin: 0 auto; text-align: center;
-  font-size: var(--fs-statement); font-weight: 500; line-height: 1.12; letter-spacing: -0.04em;
+  font-size: var(--fs-statement); font-weight: 760; line-height: 1.12; letter-spacing: -0.045em;
 }
 
 /* Service cards --------------------------------------------------------- */
@@ -468,6 +468,8 @@ form label.choice { display: inline-flex; align-items: center; gap: 8px; padding
 .service-article table { display: block; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.4em; font-size: 16px; background: var(--color-surface); border-radius: 18px; }
 .service-article th, .service-article td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--color-muted); vertical-align: top; }
 .service-article th { font-weight: 600; }
+/* Lange Button-Texte in Artikeln am Handy umbrechen statt seitlich überstehen */
+.service-article .button { white-space: normal; max-width: 100%; text-align: left; }
 .service-article tr:last-child td { border-bottom: none; }
 .service-article .button { margin: .4em 0 1.4em; }
 
@@ -480,9 +482,86 @@ form label.choice { display: inline-flex; align-items: center; gap: 8px; padding
 /* Unterzeile in der H1: trägt Keyword + Stadt, der Slogan bleibt die große Zeile */
 h1 .h1-sub { display: block; margin-top: .5em; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; line-height: 1.35; letter-spacing: 0; color: var(--color-secondary); }
 
-/* Originale Schrift-Optik (Initial-Commit): kräftige Inter-Headlines – vorerst nur Startseite */
-.font-original :is(h1, h2) { letter-spacing: -0.045em; }
-.font-original h1 { font-weight: 800; }
-.font-original h2 { font-weight: 760; }
-.font-original h3 { font-weight: 700; letter-spacing: -0.02em; }
-.font-original .statement { font-weight: 760; letter-spacing: -0.045em; }
+/* Schrift-Varianten (Test): <html data-font="a|p|e|d"> -------------------
+   a = alte Variante A (Instrument Serif)  · p = A+ (Inter + Zodiak)
+   e = Editorial (Zodiak-Headlines, Off-White, Labels, Leistungsliste)
+   d = Dark Premium (A+ + dunkle Sektionen) */
+@font-face { font-family: 'Zodiak'; src: url('/fonts/Zodiak-Variable.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Zodiak'; src: url('/fonts/Zodiak-VariableItalic.woff2') format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; }
+
+/* Nur in einzelnen Varianten sichtbar */
+.sec-label, .service-list { display: none; }
+
+/* --- a: alte Variante A ------------------------------------------------- */
+html[data-font="a"] :is(h1, h2, h3, .statement, .reason-n) { font-family: 'Inter Tight Variable', var(--font); }
+html[data-font="a"] :is(.accent, h1 em, h2 em) { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; font-size: 1.12em; letter-spacing: -0.01em; line-height: 0; color: inherit; hyphens: manual; }
+html[data-font="a"] .reason-n { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: var(--color-text); -webkit-text-stroke: 0; }
+
+/* --- gemeinsam für p, e, d: Zodiak als Akzent ---------------------------- */
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) {
+  --font-serif: 'Zodiak', Georgia, serif;
+}
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) :is(h1, h2) { letter-spacing: -0.025em; }
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) .statement { letter-spacing: -0.025em; }
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) :is(.accent, h1 em, h2 em) {
+  font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em;
+  color: inherit; hyphens: manual;
+}
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) .reason-n {
+  font-family: var(--font-serif); font-style: italic; font-weight: 300; letter-spacing: -0.03em;
+  color: var(--color-text); -webkit-text-stroke: 0;
+}
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) .article-sign { font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); }
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) .article-sign span { font-family: var(--font); font-style: normal; font-size: 16px; }
+html:is([data-font="p"], [data-font="e"], [data-font="d"]) .article-punch strong { font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.25; color: var(--color-text) !important; }
+
+/* --- e: Editorial --------------------------------------------------------- */
+html[data-font="e"] {
+  --color-bg: #F3EFE7; --color-surface: #FBF9F4; --color-muted: #E8E2D6; --color-text: #1C1A16; --color-secondary: #6E6A62;
+}
+html[data-font="e"] :is(h1, h2, .statement) { font-family: var(--font-serif); font-weight: 340; letter-spacing: -0.02em; }
+html[data-font="e"] h1 { line-height: 1; }
+html[data-font="e"] :is(h1 em, h2 em, .accent) { font-weight: 340; }
+html[data-font="e"] .statement { font-size: clamp(32px, 4.8vw, 72px); line-height: 1.08; }
+html[data-font="e"] .sec-label {
+  display: block; flex-basis: 100%; margin: 0 0 clamp(16px, 2vw, 28px); padding-top: 18px; border-top: 1px solid rgba(0,0,0,.18);
+  font-size: 13px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--color-secondary);
+}
+html[data-font="e"] .cta-inner .sec-label { color: rgba(255,255,255,.75); border-top-color: rgba(255,255,255,.35); }
+html[data-font="e"] .card-grid { display: none; }
+html[data-font="e"] .service-list { display: block; list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(0,0,0,.18); }
+html[data-font="e"] .service-list a {
+  position: relative; display: grid; grid-template-columns: 64px 1fr auto; align-items: baseline; gap: 24px;
+  padding: clamp(20px, 2.4vw, 34px) 0; border-bottom: 1px solid rgba(0,0,0,.18); color: inherit; text-decoration: none;
+}
+html[data-font="e"] .sl-n { font-size: 14px; color: var(--color-secondary); font-variant-numeric: tabular-nums; }
+html[data-font="e"] .sl-name { font-family: var(--font-serif); font-weight: 340; font-size: clamp(34px, 5.4vw, 80px); line-height: 1; letter-spacing: -0.02em; transition: transform .4s var(--ease-draw), color .3s; }
+html[data-font="e"] .sl-teaser { max-width: 26ch; text-align: right; font-size: 16px; color: var(--color-secondary); }
+html[data-font="e"] .sl-photo {
+  position: absolute; right: 30%; top: 50%; width: clamp(180px, 18vw, 280px); height: auto; aspect-ratio: 4 / 3; border-radius: 14px;
+  transform: translateY(-50%) rotate(-3deg) scale(.92); opacity: 0; pointer-events: none; transition: opacity .3s, transform .4s var(--ease-draw); z-index: 1;
+}
+html[data-font="e"] .service-list a:hover .sl-name, html[data-font="e"] .service-list a:focus-visible .sl-name { transform: translateX(12px); font-style: italic; }
+html[data-font="e"] .service-list a:hover .sl-photo, html[data-font="e"] .service-list a:focus-visible .sl-photo { opacity: 1; transform: translateY(-50%) rotate(-3deg) scale(1); }
+@media (max-width: 640px) {
+  html[data-font="e"] .service-list a { grid-template-columns: 36px 1fr; gap: 12px; }
+  html[data-font="e"] .sl-teaser, html[data-font="e"] .sl-photo { display: none; }
+}
+
+/* --- d: Dark Premium ------------------------------------------------------ */
+html[data-font="d"] { --ink: #0D1524; }
+html[data-font="d"] .section-muted { background: var(--ink); color: #fff; }
+html[data-font="d"] .section-muted .reason-n { color: #8FB0FF; }
+html[data-font="d"] .section-muted .reason p { color: rgba(255,255,255,.62); }
+html[data-font="d"] .section-muted :is(.reasons, .reason) { border-color: rgba(255,255,255,.14); }
+html[data-font="d"] .cta-inner { background: var(--ink); }
+html[data-font="d"] .cta-inner h2 em { color: #8FB0FF; }
+html[data-font="d"] .cta-phone a { color: #8FB0FF; }
+html[data-font="d"] .site-footer { background: var(--ink); color: rgba(255,255,255,.6); border-top: 0; }
+html[data-font="d"] .site-footer strong, html[data-font="d"] .site-footer a { color: #fff; }
+
+/* Akzente in Hero- und CTA-Überschrift: auf dunklem/blauem Grund weiß lassen */
+.hero h1 em, .cta-inner h2 em { color: inherit; }
+.cta-inner h2 { hyphens: manual; }
+html[data-font="e"] .section-head { display: block; }
+@media (max-width: 640px) { html[data-font="e"] .sl-name { font-size: clamp(22px, 6.6vw, 34px); } }

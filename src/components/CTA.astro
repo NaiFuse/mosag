@@ -3,7 +3,7 @@ import ContactForm from './ContactForm.astro';
 import {site} from '../data/site';
 interface Props { title?: string; text?: string; leistung?: string }
 const {
- title = 'Ihr Objekt. Unser Anspruch an Sauberkeit.',
+ title = 'Ihr Objekt. Unser Anspruch an <em>Sauberkeit.</em>',
  text = 'Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Angebot.',
  leistung
 } = Astro.props;
@@ -12,7 +12,8 @@ const {
  <div class="container">
   <div class="cta-inner">
    <div class="cta-copy">
-    <h2 id="anfrage-title">{title}</h2>
+    <p class="sec-label">Anfrage</p>
+    <h2 id="anfrage-title" set:html={title}></h2>
     <p>{text}</p>
     <p class="cta-phone">Lieber direkt sprechen? <a href={'tel:' + site.phoneHref}>{site.phoneDisplay}</a></p>
    </div>

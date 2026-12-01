@@ -14,14 +14,14 @@ const reasons = [
  { n: '03', title: 'Direkt erreichbar', text: '„Da muss ich erst den Kollegen fragen.“ hören Sie bei uns nicht. Sie sprechen direkt mit der Geschäftsführung.' }
 ];
 ---
-<Base bodyClass="font-original" title="Beste Gebäudereinigung in Darmstadt – Unterhaltsreinigung, Treppenhausreinigung, Fensterreinigung, Winterdienst & Hausmeisterservice in Ihrer Nähe" description="Gebäudereinigung in Darmstadt für Unternehmen und Hausverwaltungen: Büro-, Treppenhaus- und Fensterreinigung, Winterdienst & Hausmeisterservice. Jetzt unverbindlich anfragen.">
+<Base title="Beste Gebäudereinigung in Darmstadt – Unterhaltsreinigung, Treppenhausreinigung, Fensterreinigung, Winterdienst & Hausmeisterservice in Ihrer Nähe" description="Gebäudereinigung in Darmstadt für Unternehmen und Hausverwaltungen: Büro-, Treppenhaus- und Fensterreinigung, Winterdienst & Hausmeisterservice. Jetzt unverbindlich anfragen.">
 
  <!-- Hero -->
  <section class="hero" aria-labelledby="hero-title">
     <Photo photo={photos.hero} class="hero-media" eager dark />
     <div class="container hero-content">
      <p class="hero-kicker">Gebäudeservice aus {site.zipCity.replace(/^\d+\s/,'')} · {site.region}</p>
-     <h1 id="hero-title">Gebäudeservice in Darmstadt</h1>
+     <h1 id="hero-title">Gebäudeservice in <em>Darmstadt</em></h1>
      <div class="hero-bottom">
       <p class="hero-lead">Zuverlässige Gebäudereinigung und Gebäudeservice für Unternehmen, Hausverwaltungen und Gewerbeimmobilien – persönlich betreut.</p>
       <div class="btn-group">
@@ -43,6 +43,7 @@ const reasons = [
  <section class="section section-tight-top" id="leistungen" aria-labelledby="leistungen-title">
   <div class="container">
    <div class="section-head">
+    <p class="sec-label">01 — Leistungen</p>
     <h2 id="leistungen-title"><span class="accent">Was</span> machen wir?</h2>
    </div>
    <div class="card-grid">
@@ -54,6 +55,16 @@ const reasons = [
      </a>
     ))}
    </div>
+   <ol class="service-list">
+    {homeServices.map((s,i)=>(
+     <li><a href={'/leistungen/'+s.slug+'/'}>
+      <span class="sl-n">0{i+1}</span>
+      <span class="sl-name">{s.name}</span>
+      <span class="sl-teaser">{s.teaser}</span>
+      <Photo photo={photos[s.slug]} class="sl-photo" />
+     </a></li>
+    ))}
+   </ol>
    <p class="more-link-wrap"><a class="text-link" href="/leistungen/">Alle Leistungen ansehen <span aria-hidden="true">→</span></a></p>
   </div>
  </section>
@@ -62,6 +73,7 @@ const reasons = [
  <section class="section section-muted" aria-labelledby="warum-title">
   <div class="container">
    <div class="section-head">
+    <p class="sec-label">02 — Warum wir</p>
     <h2 id="warum-title"><span class="accent">Warum</span> wir?</h2>
    </div>
    <ol class="reasons">
@@ -81,6 +93,7 @@ const reasons = [
  <section class="section" aria-labelledby="region-title">
   <div class="container">
    <div class="section-head">
+    <p class="sec-label">03 — Einsatzgebiet</p>
     <h2 id="region-title">Gebäudereinigung in Darmstadt <span class="accent">und Umgebung</span></h2>
    </div>
    <div class="service-article">
@@ -93,5 +106,5 @@ const reasons = [
  </section>
 
  <!-- Anfrage -->
- <CTA title="Wie viel kostet mich das?" text="Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Preis für Ihr Objekt."/>
+ <CTA title="Wie viel <em>kostet</em> mich das?" text="Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Preis für Ihr Objekt."/>
 </Base>
