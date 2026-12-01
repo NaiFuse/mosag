@@ -17,7 +17,7 @@ Wir unterstützen Unternehmen, Hausverwaltungen, Gewerbeimmobilien und öffentli
 
 Sie bekommen eine sorgfältige Reinigung, klare Absprachen und einen persönlichen Ansprechpartner, der sich um Ihr Anliegen kümmert.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -267,7 +267,7 @@ Deshalb erstellen wir individuelle Angebote statt pauschaler Preisversprechen.
 
 Über unser kurzes Anfrageformular können Sie uns die wichtigsten Informationen zu Ihrem Objekt mitteilen. Das geht schnell.
 
-[Jetzt individuelles Preisangebot anfragen](#anfrage)
+[Jetzt individuelles Preisangebot anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Griesheim
 
@@ -325,7 +325,7 @@ Persönlich, unkompliziert und mit klaren Absprachen.
 
 Kurzes Formular, persönliche Antwort. Ein individuelles Angebot für Ihre Immobilie.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit Mohamed El Yassini: [+49 172 3103033](tel:+491723103033)
 

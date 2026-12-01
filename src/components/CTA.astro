@@ -1,25 +1,17 @@
 ---
-import ContactForm from './ContactForm.astro';
-import {site} from '../data/site';
-interface Props { title?: string; text?: string | string[]; leistung?: string; submitLabel?: string }
-const {
- title = 'Ihr Objekt. Unser Anspruch an <em>Sauberkeit.</em>',
- text = 'Sagen Sie uns kurz, was Sie brauchen – wir melden uns persönlich mit einem unverbindlichen Angebot.',
- leistung,
- submitLabel
-} = Astro.props;
-const paragraphs = Array.isArray(text) ? text : [text];
+// Einheitlicher CTA-Kasten: Überschrift, Text und Button zur Kontaktseite (dort steht das einzige Formular).
+// Auf Leistungsseiten wird die Leistung mitgegeben und im Formular vorausgewählt.
+interface Props { leistung?: string; id?: string }
+const { leistung, id } = Astro.props;
+const href = leistung ? `/kontakt/?leistung=${leistung}#anfrage` : '/kontakt/#anfrage';
+const headingId = `${id ?? 'cta'}-title`;
 ---
-<section class="cta-band" id="anfrage" aria-labelledby="anfrage-title">
+<section class="cta-box-section" id={id} aria-labelledby={headingId}>
  <div class="container">
-  <div class="cta-inner">
-   <div class="cta-copy">
-    <p class="sec-label">Anfrage</p>
-    <h2 id="anfrage-title" set:html={title}></h2>
-    {paragraphs.map(p => <p>{p}</p>)}
-    <p class="cta-phone">Lieber direkt sprechen? <a href={'tel:' + site.phoneHref}>{site.phoneDisplay}</a></p>
-   </div>
-   <div class="form-shell"><ContactForm leistung={leistung} submitLabel={submitLabel}/></div>
+  <div class="cta-box">
+   <h2 id={headingId}>Lassen Sie uns <em>persönlich</em> sprechen.</h2>
+   <p>Sagen Sie uns, wie wir Sie erreichen können. Wir melden uns bei Ihnen und besprechen gemeinsam, was Sie brauchen und was die Reinigung kostet.</p>
+   <a class="btn btn-primary cta-box-button" href={href}><span class="btn-label">Kontakt aufnehmen</span></a>
   </div>
  </div>
 </section>

@@ -1,7 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
-import ServiceContactForm from '../../components/ServiceContactForm.astro';
 import {services} from '../../data/site';
 export function getStaticPaths(){return services.map(service=>({params:{slug:service.slug},props:{service}}));}
 const {service}=Astro.props;
@@ -22,7 +21,7 @@ if (fm.pageStyle === 'editorial') {
  fm.breadcrumbName ??= service.name;
 }
 const home = new URL('/',Astro.site).href;
-// Angebotsformular direkt nach dem Hauptartikel: im redaktionellen Layout nach dem ersten (Story-)Abschnitt,
+// CTA-Kasten direkt nach dem Hauptartikel: im redaktionellen Layout nach dem ersten (Story-)Abschnitt,
 // bei den übrigen Artikeln nach dem Einleitungstext vor der ersten H2.
 const html = article ? await article.compiledContent() : '';
 const cut = fm.pageStyle === 'editorial' ? html.indexOf('</section>') + '</section>'.length : html.indexOf('<h2');
@@ -44,21 +43,21 @@ const editorialSchema = fm.pageStyle === 'editorial' ? [
   <h1 class:list={["h1-long", {"svc-h1-long": fm.h1.length > 40}]}>{fm.h1}</h1>
   <p class="hero-tagline"><strong>{fm.tagline}</strong></p>
   {fm.lead.map((p:string)=><p>{p}</p>)}
-  <a class="button button-primary" href="#angebot"><span class="btn-label">{fm.heroCta}</span> <span aria-hidden="true">↗</span></a>
+  <a class="button button-primary" href={`/kontakt/?leistung=${service.slug}#anfrage`}><span class="btn-label">{fm.heroCta}</span> <span aria-hidden="true">↗</span></a>
  </div></section>
  <Fragment set:html={mainArticle}/>
- <ServiceContactForm leistung={service.name} quelle={pageUrl}/>
+ <CTA leistung={service.slug} id="angebot"/>
  <Fragment set:html={restArticle}/>
- <CTA leistung={service.slug} title={fm.finalTitle} text={fm.finalText} submitLabel={fm.finalCta}/>
+ <CTA leistung={service.slug}/>
 </Base>
 ) : article ? (
 <Base title={service.seoTitle} description={article.frontmatter.description ?? service.intro} schema={[{'@type':'Service','@id':new URL(`/leistungen/${service.slug}/#service`,Astro.site).href,name:service.name,serviceType:service.name,url:new URL(`/leistungen/${service.slug}/`,Astro.site).href,areaServed:{'@type':'Place',name:'Darmstadt und Rhein-Main-Gebiet'}}]}>
  <section class="page-hero"><div class="container"><p class="eyebrow"><a href="/leistungen/">LEISTUNGEN</a> / {service.name.toUpperCase()}</p><h1 class="h1-long">{article.frontmatter.h1 ?? service.name}</h1><p>{service.teaser}</p></div></section>
  <section class="section"><div class="container"><article class="service-article"><Fragment set:html={mainArticle}/></article></div></section>
- <ServiceContactForm leistung={service.name} quelle={pageUrl}/>
+ <CTA leistung={service.slug} id="angebot"/>
  {restArticle && <section class="section svc-after-form"><div class="container"><article class="service-article"><Fragment set:html={restArticle}/></article></div></section>}
  <CTA leistung={service.slug}/>
 </Base>
 ) : (
-<Base title={service.seoTitle} description={service.intro} schema={[{'@type':'Service','@id':new URL(`/leistungen/${service.slug}/#service`,Astro.site).href,name:service.name,serviceType:service.name,url:new URL(`/leistungen/${service.slug}/`,Astro.site).href,areaServed:{'@type':'Place',name:'Darmstadt und Rhein-Main-Gebiet'}}]}><section class="page-hero"><div class="container"><p class="eyebrow"><a href="/leistungen/">LEISTUNGEN</a> / {service.name.toUpperCase()}</p><h1>{service.name}<span class="dot">.</span></h1><p>{service.teaser}</p></div></section><section class="section"><div class="container detail-grid"><div><p class="eyebrow">UNSER LEISTUNGSBEREICH</p><h2>Auf Ihre Anforderungen abgestimmt.</h2><p class="detail-lead">{service.intro}</p><p>Wir besprechen den konkreten Umfang, die gewünschten Intervalle und die Besonderheiten Ihres Objekts individuell mit Ihnen.</p><a class="button button-primary" href="#angebot"><span class="btn-label">Unverbindlich anfragen</span> <span aria-hidden="true">↗</span></a></div><aside class="detail-panel"><span class="detail-symbol" aria-hidden="true">{service.icon}</span><h3>Mögliche Leistungsbestandteile</h3><ul>{service.items.map(item=><li>{item}</li>)}</ul><p class="fineprint">Der konkrete Leistungsumfang ergibt sich aus dem individuell vereinbarten Angebot.</p></aside></div></section><ServiceContactForm leistung={service.name} quelle={pageUrl}/><CTA leistung={service.slug}/></Base>
+<Base title={service.seoTitle} description={service.intro} schema={[{'@type':'Service','@id':new URL(`/leistungen/${service.slug}/#service`,Astro.site).href,name:service.name,serviceType:service.name,url:new URL(`/leistungen/${service.slug}/`,Astro.site).href,areaServed:{'@type':'Place',name:'Darmstadt und Rhein-Main-Gebiet'}}]}><section class="page-hero"><div class="container"><p class="eyebrow"><a href="/leistungen/">LEISTUNGEN</a> / {service.name.toUpperCase()}</p><h1>{service.name}<span class="dot">.</span></h1><p>{service.teaser}</p></div></section><section class="section"><div class="container detail-grid"><div><p class="eyebrow">UNSER LEISTUNGSBEREICH</p><h2>Auf Ihre Anforderungen abgestimmt.</h2><p class="detail-lead">{service.intro}</p><p>Wir besprechen den konkreten Umfang, die gewünschten Intervalle und die Besonderheiten Ihres Objekts individuell mit Ihnen.</p><a class="button button-primary" href={`/kontakt/?leistung=${service.slug}#anfrage`}><span class="btn-label">Unverbindlich anfragen</span> <span aria-hidden="true">↗</span></a></div><aside class="detail-panel"><span class="detail-symbol" aria-hidden="true">{service.icon}</span><h3>Mögliche Leistungsbestandteile</h3><ul>{service.items.map(item=><li>{item}</li>)}</ul><p class="fineprint">Der konkrete Leistungsumfang ergibt sich aus dem individuell vereinbarten Angebot.</p></aside></div></section><CTA leistung={service.slug} id="angebot"/><CTA leistung={service.slug}/></Base>
 )}

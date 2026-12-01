@@ -1,27 +1,80 @@
 ---
-// Einfaches Anfrageformular – überall auf der Website dasselbe (Netlify Forms: "mosag-kontakt").
-import {services} from '../data/site';
-interface Props { leistung?: string; submitLabel?: string }
-const { leistung, submitLabel = 'Anfrage senden' } = Astro.props;
+// Einziges Anfrageformular der Website (auf /kontakt/). Backend: Netlify Forms "mosag-kontakt".
+// Mit JavaScript: Versand per fetch, Bestätigung auf derselben Seite, Conversion-Event nur bei Erfolg
+// (dataLayer "generate_lead" + DOM-Event "mosag:lead"). Ohne JavaScript: normaler Versand, dann /danke/.
+// ?leistung=<slug> in der URL wählt die Leistung vor; "quelle" enthält die Seite, von der der Besucher kam.
+import {services, site} from '../data/site';
 const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug: 'sonstiges', name: 'Etwas anderes' }];
 ---
-<form class="inquiry-form" name="mosag-kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/danke/">
+<form class="inquiry-form" name="mosag-kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/danke/" data-contact-form>
  <input type="hidden" name="form-name" value="mosag-kontakt"/>
+ <input type="hidden" name="quelle" value=""/>
  <p class="hidden-field"><label>Dieses Feld nicht ausfüllen <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
  <div class="form-row">
-  <label>Name *<input name="name" required autocomplete="name" maxlength="120"/></label>
-  <label>Firma *<input name="firma" required autocomplete="organization" maxlength="160"/></label>
+  <label><span>Name<span class="req" aria-hidden="true">*</span></span><input name="name" required autocomplete="name" maxlength="120"/></label>
+  <label><span>Unternehmen</span><input name="unternehmen" autocomplete="organization" maxlength="160"/></label>
  </div>
- <label>E-Mail *<input type="email" name="email" required autocomplete="email" maxlength="180"/></label>
+ <div class="form-row">
+  <label><span>E-Mail-Adresse<span class="req" aria-hidden="true">*</span></span><input type="email" name="email" required autocomplete="email" maxlength="180"/></label>
+  <label><span>Telefonnummer</span><input type="tel" name="telefon" autocomplete="tel" maxlength="40"/></label>
+ </div>
+ <div class="form-row">
+  <label><span>Standort des Objekts<span class="req" aria-hidden="true">*</span></span><input name="standort" required autocomplete="address-level2" maxlength="160"/></label>
+  <label><span>Ungefähre Fläche in m² (optional)</span><input name="flaeche" inputmode="numeric" maxlength="40"/></label>
+ </div>
  <fieldset class="choices">
-  <legend>Was genau brauchen Sie? <span class="optional">Mehrfachauswahl möglich</span></legend>
+  <legend>Welche Leistung interessiert Sie? <span class="optional">Mehrfachauswahl möglich</span></legend>
   <div class="choice-grid">
    {options.map(o => (
-    <label class="choice"><input type="checkbox" name="leistungen" value={o.name} checked={o.slug === leistung}/><span>{o.name}</span></label>
+    <label class="choice"><input type="checkbox" name="leistungen" value={o.name} data-slug={o.slug}/><span>{o.name}</span></label>
    ))}
   </div>
  </fieldset>
- <label>Auf was sollen wir achten?<textarea name="nachricht" rows="4" maxlength="4000" placeholder="z. B. Größe des Objekts, gewünschte Zeiten, Besonderheiten …"></textarea></label>
+ <label><span>Was soll gereinigt werden?<span class="req" aria-hidden="true">*</span></span><textarea name="nachricht" required rows="4" maxlength="4000"></textarea></label>
  <label class="consent"><input type="checkbox" name="datenschutz-bestaetigt" value="ja" required/><span>Ich habe die <a href="/datenschutz/" target="_blank" rel="noopener">Datenschutzhinweise</a> zur Kenntnis genommen. *</span></label>
- <button type="submit" class="btn btn-primary"><span class="btn-label">{submitLabel}</span></button>
+ <div class="form-submit">
+  <button type="submit" class="btn btn-primary"><span class="btn-label">Unverbindliches Angebot anfragen</span></button>
+  <p class="form-note">Kostenlos und unverbindlich. Sie sprechen direkt mit unserer Geschäftsführung.</p>
+ </div>
+ <p class="form-error" role="alert" hidden>Ihre Anfrage konnte gerade nicht gesendet werden. Bitte versuchen Sie es erneut oder rufen Sie uns an: <a href={'tel:'+site.phoneHref}>{site.phoneDisplay}</a></p>
 </form>
+<p class="form-success" role="status" tabindex="-1" hidden>Vielen Dank für Ihre Anfrage. Wir melden uns persönlich bei Ihnen.</p>
+<script>
+ document.querySelectorAll<HTMLFormElement>('form[data-contact-form]').forEach((form) => {
+  const success = form.nextElementSibling as HTMLElement;
+  const error = form.querySelector<HTMLElement>('.form-error')!;
+  const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+  // Vorauswahl der Leistung und Herkunftsseite
+  const params = new URLSearchParams(location.search);
+  const slug = params.get('leistung');
+  const pre = slug ? form.querySelector<HTMLInputElement>(`input[name=leistungen][data-slug="${CSS.escape(slug)}"]`) : null;
+  if (pre) pre.checked = true;
+  const ref = document.referrer && new URL(document.referrer).origin === location.origin ? document.referrer : '';
+  (form.elements.namedItem('quelle') as HTMLInputElement).value = ref || (slug ? `${location.origin}/leistungen/${slug}/` : '');
+  form.addEventListener('submit', async (event) => {
+   event.preventDefault();
+   if (!form.reportValidity()) return;
+   error.hidden = true;
+   button.disabled = true;
+   form.setAttribute('aria-busy', 'true');
+   try {
+    const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString();
+    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    if (!res.ok) throw new Error(String(res.status));
+    const leistungen = [...form.querySelectorAll<HTMLInputElement>('input[name=leistungen]:checked')].map((i) => i.value);
+    form.hidden = true;
+    success.hidden = false;
+    success.focus();
+    const w = window as unknown as { dataLayer?: unknown[] };
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({ event: 'generate_lead', form_name: 'mosag-kontakt', leistungen: leistungen.join(', ') });
+    document.dispatchEvent(new CustomEvent('mosag:lead', { detail: { form: 'mosag-kontakt', leistungen } }));
+   } catch {
+    error.hidden = false;
+    button.disabled = false;
+   } finally {
+    form.removeAttribute('aria-busy');
+   }
+  });
+ });
+</script>

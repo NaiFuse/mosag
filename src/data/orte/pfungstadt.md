@@ -16,7 +16,7 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 - Klare Absprachen und faire Preise.
 - Nur rund acht Kilometer Luftlinie von Pfungstadt entfernt.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -235,7 +235,7 @@ Deshalb erstellen wir individuelle Angebote, statt Ihnen einen pauschalen Preis 
 
 Das geht schnell.
 
-[Jetzt individuelle Reinigungskosten anfragen.](#anfrage)
+[Jetzt individuelle Reinigungskosten anfragen.](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Pfungstadt
 
@@ -277,7 +277,7 @@ Nein. Unser Unternehmensstandort befindet sich in der Moltkestraße 10 in Darmst
 
 ### Wie erreiche ich MOSAG persönlich?
 
-Unter der Telefonnummer [+49 172 3103033](tel:+491723103033) erreichen Sie Ihren direkten Ansprechpartner Mohamed El Yassini. Alternativ können Sie uns über das [Kontaktformular](/kontakt/) oder unser [Anfrageformular](#anfrage) eine Anfrage senden.
+Unter der Telefonnummer [+49 172 3103033](tel:+491723103033) erreichen Sie Ihren direkten Ansprechpartner Mohamed El Yassini. Alternativ können Sie uns über das [Kontaktformular](/kontakt/) oder unser [Anfrageformular](/kontakt/#anfrage) eine Anfrage senden.
 
 Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Seeheim-Jugenheim](/einsatzgebiet/seeheim-jugenheim/), [Gebäudereinigung Griesheim](/einsatzgebiet/griesheim/) und [Gebäudereinigung Mühltal](/einsatzgebiet/muehltal/).
 
@@ -291,6 +291,6 @@ Ob Büro in der Robert-Bosch-Straße, Mehrfamilienhaus in Hahn oder Geschäft in
 
 **Name, Firma, Bedarf – fertig. Ein Angebot für Ihr Gebäude.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit Mohamed El Yassini: [+49 172 3103033](tel:+491723103033).

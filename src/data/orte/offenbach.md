@@ -20,7 +20,7 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichb
 
 Füllen Sie unser kurzes Anfrageformular aus und fragen Sie Ihr individuelles Angebot an.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder direkt anrufen: [0172 3103033](tel:+491723103033)
 
@@ -255,7 +255,7 @@ Eine Objektbesichtigung in Offenbach kann individuell vereinbart werden. Dabei l
 
 ### Was kostet eine Gebäudereinigung in Offenbach?
 
-Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen ab. Über unser [Anfrageformular](#anfrage) können Sie ein individuelles Angebot anfragen.
+Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen ab. Über unser [Anfrageformular](/kontakt/#anfrage) können Sie ein individuelles Angebot anfragen.
 
 ### Reinigen Sie auch Bürogebäude im Kaiserlei?
 
@@ -297,7 +297,7 @@ Ob Büro am Kaiserlei, Wohnanlage in Bieber oder Gewerbeimmobilie an der Mühlhe
 
 Kurzes Formular, persönliche Antwort. Ein individuelles Angebot für Ihre Immobilie.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt unter [0172 3103033](tel:+491723103033) an.
 

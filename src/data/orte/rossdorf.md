@@ -15,7 +15,7 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Unser Anspruch ist bei jed
 
 **Finden Sie heraus, was die Reinigung Ihres Objekts kostet. Füllen Sie unser kurzes Anfrageformular aus – das geht schnell.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Roßdorf und Gundernhausen
 
@@ -237,7 +237,7 @@ Deshalb erstellen wir individuelle Angebote, statt einen pauschalen Preis für u
 
 Über unser Anfrageformular teilen Sie uns kurz mit, was Sie brauchen. Das geht schnell und liefert uns eine erste Grundlage für Ihr individuelles Angebot.
 
-[Jetzt Reinigungskosten anfragen](#anfrage)
+[Jetzt Reinigungskosten anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Roßdorf
 
@@ -291,6 +291,6 @@ Füllen Sie unser kurzes Anfrageformular aus oder sprechen Sie direkt mit unsere
 
 **Gründlich. Persönlich. Aus Ihrer Region.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 [Direkt Kontakt aufnehmen](/kontakt/) | [0172 3103033](tel:+491723103033)

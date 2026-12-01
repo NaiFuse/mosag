@@ -18,7 +18,7 @@ Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callc
 - Klare Absprachen und faire Preise
 - Individuelle Leistungen für Ihr Objekt
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -250,7 +250,7 @@ Ja, entsprechende Anfragen nehmen wir gerne entgegen. Welche Treppenhäuser, Ein
 
 ### Was kostet eine Gebäudereinigung in Frankfurt?
 
-Der Preis richtet sich nach der Größe, Nutzung und Beschaffenheit Ihrer Immobilie sowie dem gewünschten Leistungsumfang und den Reinigungsintervallen. Über unser [Anfrageformular](#anfrage) können Sie eine individuelle Anfrage stellen.
+Der Preis richtet sich nach der Größe, Nutzung und Beschaffenheit Ihrer Immobilie sowie dem gewünschten Leistungsumfang und den Reinigungsintervallen. Über unser [Anfrageformular](/kontakt/#anfrage) können Sie eine individuelle Anfrage stellen.
 
 ### Können Hausverwaltungen mehrere Immobilien betreuen lassen?
 
@@ -284,7 +284,7 @@ Unser Anfrageformular ist kurz und schnell ausgefüllt. So erfahren wir, welche 
 
 **Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).
 

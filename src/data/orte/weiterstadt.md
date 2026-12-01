@@ -18,7 +18,7 @@ Was uns wichtig ist? Dass Sie sich auf unsere Arbeit verlassen können, Absprach
 
 Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Objekts kosten könnte.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Weiterstadt und alle Stadtteile
 
@@ -303,6 +303,6 @@ Ob Büro in Riedbahn, Ladenfläche in der Innenstadt oder Mehrfamilienhaus in Br
 
 **Sie kümmern sich um Ihr Geschäft. Wir kümmern uns um die vereinbarte Reinigung Ihres Gebäudes.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).

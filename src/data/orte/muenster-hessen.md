@@ -18,7 +18,7 @@ Was Sie bei uns erwartet? Gründliche Reinigung, persönliche Betreuung und klar
 - Individuell vereinbarte Leistungen
 - Faire Preise und klare Kommunikation
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -250,7 +250,7 @@ Deshalb erstellen wir individuelle Angebote.
 
 Sie müssen dafür nicht erst ein umfangreiches Leistungsverzeichnis vorbereiten. Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und gibt uns einen ersten Überblick über Ihr Objekt.
 
-[Individuelles Angebot anfragen](#anfrage)
+[Individuelles Angebot anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Münster
 
@@ -268,7 +268,7 @@ Eine Objektbesichtigung in Münster kann individuell vereinbart werden. Sie hilf
 
 ### Was kostet eine regelmäßige Büroreinigung in Münster?
 
-Der Preis richtet sich nach der Größe Ihrer Büroräume, den zu reinigenden Bereichen und den gewünschten Intervallen. Über unser [Anfrageformular](#anfrage) können Sie ein individuelles Angebot anfragen.
+Der Preis richtet sich nach der Größe Ihrer Büroräume, den zu reinigenden Bereichen und den gewünschten Intervallen. Über unser [Anfrageformular](/kontakt/#anfrage) können Sie ein individuelles Angebot anfragen.
 
 ### Betreuen Sie mehrere Immobilien einer Hausverwaltung?
 
@@ -304,7 +304,7 @@ Ob Münster, Altheim oder Breitefeld – wir klären gemeinsam, welche Leistunge
 
 **Name, Firma, Bedarf – fertig. Eine individuelle Preisanfrage.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) an.
 

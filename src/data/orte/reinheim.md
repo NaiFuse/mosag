@@ -18,7 +18,7 @@ Was uns wichtig ist?
 
 Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Gebäudes kostet.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Reinheim und alle Stadtteile
 
@@ -250,7 +250,7 @@ Damit Sie nicht lange nach einer passenden Lösung suchen müssen, haben wir uns
 
 Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und liefert uns die Grundlage für die weitere Abstimmung Ihres individuellen Angebots.
 
-[Jetzt Preis für Ihr Gebäude anfragen](#anfrage)
+[Jetzt Preis für Ihr Gebäude anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Reinheim
 
@@ -292,7 +292,7 @@ Nein. Unser Unternehmenssitz befindet sich in der Moltkestraße 10 in Darmstadt,
 
 ### Wie erreiche ich meinen Ansprechpartner bei MOSAG?
 
-Sie können Geschäftsführer Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) kontaktieren. Alternativ erreichen Sie uns über unsere [Kontaktseite](/kontakt/) oder das [Formular zur Preisanfrage](#anfrage).
+Sie können Geschäftsführer Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) kontaktieren. Alternativ erreichen Sie uns über unsere [Kontaktseite](/kontakt/) oder das [Formular zur Preisanfrage](/kontakt/#anfrage).
 
 ## Finden Sie heraus, was die Reinigung Ihres Gebäudes in Reinheim kostet
 
@@ -306,7 +306,7 @@ Sie füllen unser kurzes Anfrageformular aus. Wir erhalten einen ersten Eindruck
 
 **Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Lieber persönlich sprechen? Rufen Sie uns direkt unter [+49 172 3103033](tel:+491723103033) an.
 

@@ -14,7 +14,7 @@ MOSAG Gebäudeservice übernimmt die professionelle Treppenhausreinigung in Darm
 
 Dabei legen wir Wert auf drei Dinge: gründliche Arbeit, eingehaltene Absprachen und einen persönlichen Ansprechpartner, den Sie direkt erreichen können.
 
-Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser [kurzes Anfrageformular](#angebot) können Sie ein unverbindliches Angebot anfragen.
+Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser [kurzes Anfrageformular](/kontakt/?leistung=treppenhausreinigung#anfrage) können Sie ein unverbindliches Angebot anfragen.
 
 ## Was gehört zu einer professionellen Treppenhausreinigung?
 
@@ -306,7 +306,7 @@ Mit MOSAG haben Sie einen persönlichen Ansprechpartner aus Darmstadt, mit dem S
 
 Teilen Sie uns mit, welches Objekt Sie betreuen und welche Reinigung Sie benötigen. Wir melden uns anschließend mit einem unverbindlichen Preis bei Ihnen zurück.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Preis für Ihre Treppenhausreinigung anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/?leistung=treppenhausreinigung#anfrage"><span class="btn-label">Preis für Ihre Treppenhausreinigung anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. Unverbindlich.
 

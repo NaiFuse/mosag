@@ -14,7 +14,7 @@ MOSAG Gebäudeservice bietet Winterdienstleistungen für gewerbliche Außenfläc
 
 Gemeinsam mit Ihnen stimmen wir ab, welche Flächen betreut werden sollen und welche Anforderungen Ihr Objekt mit sich bringt. Sie haben dabei einen persönlichen Ansprechpartner, klare Vereinbarungen und faire Konditionen.
 
-Über unser [kurzes Anfrageformular](#angebot) können Sie einen unverbindlichen Preis anfragen.
+Über unser [kurzes Anfrageformular](/kontakt/?leistung=winterdienst#anfrage) können Sie einen unverbindlichen Preis anfragen.
 
 ## Warum ein zuverlässiger Winterdienst wichtig ist
 
@@ -373,7 +373,7 @@ Teilen Sie uns mit, welche Außenflächen betreut werden sollen und welche Anfor
 
 Unser Anfrageformular ist kurz und schnell ausgefüllt. Anschließend melden wir uns persönlich mit einem unverbindlichen Preis bei Ihnen.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/?leistung=winterdienst#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber direkt mit uns sprechen? Rufen Sie uns unter [+49 172 3103033](tel:+491723103033) an.
 

@@ -13,7 +13,7 @@ Bei uns sprechen Sie direkt mit dem Geschäftsführer, erhalten ein individuelle
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -226,7 +226,7 @@ Eine pauschale Preisangabe würde diesen unterschiedlichen Anforderungen nicht g
 
 Deshalb haben wir die Preisanfrage möglichst einfach gestaltet. Sie füllen unser kurzes Anfrageformular aus. Das geht schnell und liefert uns erste Informationen für die Angebotserstellung.
 
-[Jetzt individuelles Angebot anfragen](#anfrage)
+[Jetzt individuelles Angebot anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Groß-Umstadt
 
@@ -268,7 +268,7 @@ Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer und Inhaber von MO
 
 ### Wie bekomme ich ein Angebot für meine Immobilie?
 
-Nutzen Sie unser kurzes [Anfrageformular](#anfrage) oder kontaktieren Sie uns telefonisch. Auf Grundlage Ihrer Angaben stimmen wir die weiteren Schritte und den gewünschten Leistungsumfang mit Ihnen ab.
+Nutzen Sie unser kurzes [Anfrageformular](/kontakt/#anfrage) oder kontaktieren Sie uns telefonisch. Auf Grundlage Ihrer Angaben stimmen wir die weiteren Schritte und den gewünschten Leistungsumfang mit Ihnen ab.
 
 ## Lassen Sie uns über Ihr Objekt in Groß-Umstadt sprechen
 
@@ -280,6 +280,6 @@ Keine komplizierten Anfragen. Keine anonymen Ansprechpartner. Stattdessen persö
 
 **Schauen Sie sich an, wie viel es kostet, Ihr Objekt reinigen zu lassen.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit uns: [0172 3103033 anrufen](tel:+491723103033) | [Kontakt aufnehmen](/kontakt/)

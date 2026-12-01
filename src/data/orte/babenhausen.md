@@ -17,7 +17,7 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichb
 
 Füllen Sie unser kurzes Anfrageformular aus.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt individuelles Angebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihre Reinigungsfirma für Babenhausen und Umgebung
 
@@ -234,7 +234,7 @@ MOSAG hat seinen Unternehmensstandort ausschließlich in Darmstadt. Termine und 
 
 ### Was kostet eine Gebäudereinigung in Babenhausen?
 
-Die Kosten richten sich nach der Größe Ihres Objekts, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen. Über unser [Anfrageformular](#anfrage) können Sie ein individuelles Angebot anfragen.
+Die Kosten richten sich nach der Größe Ihres Objekts, den zu reinigenden Flächen, dem Leistungsumfang und den gewünschten Reinigungsintervallen. Über unser [Anfrageformular](/kontakt/#anfrage) können Sie ein individuelles Angebot anfragen.
 
 ### Kommen Sie auch nach Babenhausen zur Objektbesichtigung?
 
@@ -284,6 +284,6 @@ Füllen Sie unser kurzes Anfrageformular aus und fragen Sie ein individuelles An
 
 **Gründlich. Persönlich. Verlässlich.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt an: [+49 172 3103033](tel:+491723103033) oder nutzen Sie unser [Kontaktformular](/kontakt/).

@@ -20,7 +20,7 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichb
 
 Füllen Sie unser kurzes Anfrageformular aus und fragen Sie Ihr individuelles Angebot an.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Mörfelden und Walldorf
 
@@ -236,7 +236,7 @@ Deshalb erstellen wir individuelle Angebote, statt einen pauschalen Preis für s
 
 Um eine Preisanfrage zu stellen, müssen Sie lediglich unser kurzes Formular ausfüllen. Das geht schnell.
 
-[Individuelles Angebot für Ihr Objekt anfragen](#anfrage)
+[Individuelles Angebot für Ihr Objekt anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Mörfelden-Walldorf
 
@@ -278,7 +278,7 @@ Nein. Unser Unternehmensstandort befindet sich in der Moltkestraße 10 in Darmst
 
 ### Wie erhalte ich ein Angebot für meine Gebäudereinigung?
 
-Über unser [Anfrageformular](#anfrage) teilen Sie uns kurz mit, was Sie brauchen. Alternativ können Sie Mohamed El Yassini direkt telefonisch kontaktieren und Ihre Anforderungen persönlich besprechen.
+Über unser [Anfrageformular](/kontakt/#anfrage) teilen Sie uns kurz mit, was Sie brauchen. Alternativ können Sie Mohamed El Yassini direkt telefonisch kontaktieren und Ihre Anforderungen persönlich besprechen.
 
 ## Fragen Sie jetzt den Preis für Ihre Gebäudereinigung in Mörfelden-Walldorf an
 
@@ -288,7 +288,7 @@ Ob Gewerbeimmobilie in Mörfelden Ost, Bürogebäude in Walldorf Nord oder Mehrf
 
 **Name, Firma, Bedarf – fertig. Ihre individuelle Preisanfrage.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

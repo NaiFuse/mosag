@@ -19,7 +19,7 @@ Was Sie von uns erwarten können?
 
 Finden Sie mit wenigen Angaben heraus, was die Reinigung Ihres Objekts kosten könnte. Die Anfrage geht schnell.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihre Reinigungsfirma für Dieburg und Umgebung
 
@@ -206,7 +206,7 @@ Deshalb erhalten Sie von MOSAG ein individuelles Angebot statt eines allgemeinen
 
 Über unser Anfrageformular können Sie uns die wichtigsten Informationen zu Ihrem Objekt mitteilen. Das geht schnell.
 
-[Individuelles Angebot anfragen](#anfrage)
+[Individuelles Angebot anfragen](/kontakt/#anfrage)
 
 ## Ihr Gebäudeservice aus der direkten Umgebung von Dieburg
 
@@ -271,7 +271,7 @@ Sie können eine Sonderreinigung nach einer Veranstaltung oder einem anderen bes
 
 ### Was kostet eine regelmäßige Gebäudereinigung in Dieburg?
 
-Die Kosten richten sich nach der Größe des Objekts, der Reinigungshäufigkeit und den vereinbarten Leistungen. Über unser [Anfrageformular](#anfrage) können Sie uns die wichtigsten Informationen übermitteln, damit ein individuelles Angebot erstellt werden kann.
+Die Kosten richten sich nach der Größe des Objekts, der Reinigungshäufigkeit und den vereinbarten Leistungen. Über unser [Anfrageformular](/kontakt/#anfrage) können Sie uns die wichtigsten Informationen übermitteln, damit ein individuelles Angebot erstellt werden kann.
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
@@ -285,7 +285,7 @@ Dann sprechen Sie mit uns.
 
 Füllen Sie unser kurzes Anfrageformular aus und fragen Sie Ihr individuelles Angebot an. Das geht schnell.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

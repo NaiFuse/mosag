@@ -16,7 +16,7 @@ Unser Unternehmensstandort liegt nur rund 10 Kilometer Luftlinie von Messel entf
 - **Verlässliche Absprachen:** Was wir vereinbaren, halten wir ein.
 - **Faire Preise:** Ein individuelles Angebot passend zu Ihrem Gebäude.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -223,7 +223,7 @@ Damit Sie nicht lange auf der Suche nach einer passenden Lösung sein müssen, h
 
 Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und liefert uns die Grundlage für die weitere Angebotserstellung.
 
-[Jetzt Preis für Ihr Gebäude anfragen](#anfrage)
+[Jetzt Preis für Ihr Gebäude anfragen](/kontakt/#anfrage)
 
 ## Rund 10 Kilometer von Ihrem Objekt in Messel entfernt
 
@@ -286,7 +286,7 @@ Nein. MOSAG hat seinen Unternehmensstandort in der Moltkestraße 10 in Darmstadt
 
 ### Wie erhalte ich ein Angebot für meine Gebäudereinigung?
 
-Füllen Sie unser [Anfrageformular](#anfrage) aus oder rufen Sie uns direkt an. Anhand Ihrer Angaben besprechen wir die Anforderungen und erstellen ein individuelles Angebot für die vereinbarten Leistungen.
+Füllen Sie unser [Anfrageformular](/kontakt/#anfrage) aus oder rufen Sie uns direkt an. Anhand Ihrer Angaben besprechen wir die Anforderungen und erstellen ein individuelles Angebot für die vereinbarten Leistungen.
 
 ## Was würde die Reinigung Ihres Gebäudes in Messel kosten?
 
@@ -298,7 +298,7 @@ Füllen Sie unser kurzes Anfrageformular aus und finden Sie heraus, welches Ange
 
 **Name, Firma, Bedarf – fertig. Individuelles Angebot.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungskosten anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

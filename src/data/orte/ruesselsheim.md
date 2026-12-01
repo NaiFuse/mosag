@@ -18,7 +18,7 @@ Unser Unternehmenssitz befindet sich im rund 22 Kilometer entfernten Darmstadt. 
 
 **Schauen Sie sich an, wie viel es kostet, Ihr Objekt reinigen zu lassen.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Rüsselsheim am Main
 
@@ -259,7 +259,7 @@ Deshalb erstellen wir individuelle Angebote, statt einen pauschalen Preis für u
 
 Sie müssen dafür kein langes Formular ausfüllen. Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
-[Jetzt individuelles Angebot anfragen](#anfrage)
+[Jetzt individuelles Angebot anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Rüsselsheim
 
@@ -301,7 +301,7 @@ Die gewünschten Reinigungszeiten können Sie bei Ihrer Anfrage angeben. Ob dies
 
 ### Wie erhalte ich ein Angebot für meine Immobilie in Rüsselsheim?
 
-Nutzen Sie unser kurzes [Anfrageformular](#anfrage) oder rufen Sie Mohamed El Yassini direkt an. Anhand Ihrer Angaben besprechen wir die möglichen Leistungen und erstellen ein individuelles Angebot.
+Nutzen Sie unser kurzes [Anfrageformular](/kontakt/#anfrage) oder rufen Sie Mohamed El Yassini direkt an. Anhand Ihrer Angaben besprechen wir die möglichen Leistungen und erstellen ein individuelles Angebot.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Groß-Gerau](/einsatzgebiet/gross-gerau/), [Gebäudereinigung Mainz](/einsatzgebiet/mainz/) und [Gebäudereinigung Mörfelden-Walldorf](/einsatzgebiet/moerfelden-walldorf/).
 
@@ -315,6 +315,6 @@ Keine unnötigen Umwege. Keine unklaren Absprachen. Ein persönlicher Ansprechpa
 
 Kurzes Formular, persönliche Antwort. Individuell auf Ihre Immobilie abgestimmt.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns direkt an: [+49 172 3103033](tel:+491723103033)

@@ -20,7 +20,7 @@ Dabei kommt es uns auf drei Dinge an: gleichbleibende Sauberkeit, eingehaltene A
 
 Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und bildet die Grundlage für Ihr individuelles Angebot.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Groß-Zimmern und Klein-Zimmern
 
@@ -267,7 +267,7 @@ Sie müssen dafür nicht zunächst eine ausführliche Leistungsbeschreibung erst
 
 Unser Anfrageformular ist kurz und schnell ausgefüllt. Anhand Ihrer Angaben können wir den weiteren Bedarf mit Ihnen abstimmen.
 
-[Individuelles Angebot anfragen](#anfrage)
+[Individuelles Angebot anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Groß-Zimmern
 
@@ -309,7 +309,7 @@ Nein. Unser Unternehmenssitz befindet sich in der Moltkestraße 10 in Darmstadt.
 
 ### Wie bekomme ich ein Angebot für mein Gebäude?
 
-Füllen Sie unser [Anfrageformular](#anfrage) aus oder rufen Sie uns direkt an. Auf Grundlage Ihrer Angaben besprechen wir, welche Leistungen für Ihr Gebäude sinnvoll sind und wie eine Zusammenarbeit aussehen kann.
+Füllen Sie unser [Anfrageformular](/kontakt/#anfrage) aus oder rufen Sie uns direkt an. Auf Grundlage Ihrer Angaben besprechen wir, welche Leistungen für Ihr Gebäude sinnvoll sind und wie eine Zusammenarbeit aussehen kann.
 
 ## Lassen Sie uns über Ihr Gebäude sprechen
 
@@ -319,7 +319,7 @@ Ob regelmäßige Büroreinigung im Gewerbegebiet, Treppenhausreinigung in Klein-
 
 **Name, Firma, Bedarf – fertig. Der erste Schritt zu Ihrem individuellen Angebot.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini: [0172 3103033 anrufen](tel:+491723103033)
 

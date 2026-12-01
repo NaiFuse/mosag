@@ -17,7 +17,7 @@ Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callc
 
 Sie möchten wissen, was die Reinigung Ihrer Immobilie kostet? Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Reinigungspreis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Reinigungspreis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Gebäudeservice für Langen und seine Stadtteile
 
@@ -243,7 +243,7 @@ Für eine genaue Anfahrt zu unserem Standort können Sie Google Maps verwenden.
 
 Sie möchten nicht nach Darmstadt kommen? Das ist für eine erste Anfrage nicht notwendig.
 
-Über unser [Onlineformular](#anfrage) können Sie uns die wichtigsten Informationen zu Ihrem Objekt direkt übermitteln. Ob eine bestimmte Adresse in Langen betreut werden kann und ob eine Besichtigung vor Ort sinnvoll ist, klären wir individuell.
+Über unser [Onlineformular](/kontakt/#anfrage) können Sie uns die wichtigsten Informationen zu Ihrem Objekt direkt übermitteln. Ob eine bestimmte Adresse in Langen betreut werden kann und ob eine Besichtigung vor Ort sinnvoll ist, klären wir individuell.
 
 Auch wenn sich Ihr Objekt außerhalb von Langen befindet, können Sie uns ansprechen. MOSAG ist ebenfalls für Anfragen aus dem Rhein-Main-Gebiet offen. Informationen zu benachbarten Einsatzorten finden Sie beispielsweise auf unseren Seiten für [Dreieich](/einsatzgebiet/dreieich/), [Erzhausen](/einsatzgebiet/erzhausen/) und [Mörfelden-Walldorf](/einsatzgebiet/moerfelden-walldorf/).
 
@@ -259,7 +259,7 @@ Eine Objektbesichtigung in Langen kann individuell vereinbart werden. Besonders 
 
 ### Was kostet eine Gebäudereinigung in Langen?
 
-Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Bereichen, dem gewünschten Reinigungsintervall und den vereinbarten Leistungen ab. Eine pauschale Preisangabe wäre deshalb wenig aussagekräftig. Über unser [Anfrageformular](#anfrage) teilen Sie uns kurz mit, was Sie brauchen. Auf dieser Grundlage können wir Ihre Anfrage individuell prüfen.
+Die Kosten hängen unter anderem von der Objektgröße, den zu reinigenden Bereichen, dem gewünschten Reinigungsintervall und den vereinbarten Leistungen ab. Eine pauschale Preisangabe wäre deshalb wenig aussagekräftig. Über unser [Anfrageformular](/kontakt/#anfrage) teilen Sie uns kurz mit, was Sie brauchen. Auf dieser Grundlage können wir Ihre Anfrage individuell prüfen.
 
 ### Übernehmen Sie Büroreinigung im Gewerbegebiet Neurott?
 
@@ -307,7 +307,7 @@ Sie müssen keine komplizierte Leistungsbeschreibung vorbereiten. Die wichtigste
 
 Vom Gewerbegebiet Neurott bis zum Wohngebäude in Oberlinden: Wir besprechen mit Ihnen, welcher Service zu Ihrer Immobilie passt.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie sprechen lieber direkt mit uns?
 

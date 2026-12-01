@@ -18,7 +18,7 @@ Bei uns sprechen Sie direkt mit dem Geschäftsführer. Wir halten uns an Absprac
 - Individuelle Leistungen und faire Preise
 - Regionaler Gebäudeservice aus Darmstadt
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -243,7 +243,7 @@ Dafür füllen Sie unser kurzes Anfrageformular aus. Das geht schnell und liefer
 
 Der konkrete Leistungsumfang und die Konditionen werden anschließend individuell im Angebot festgehalten.
 
-[Jetzt individuellen Preis anfragen](#anfrage)
+[Jetzt individuellen Preis anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Groß-Gerau
 
@@ -297,6 +297,6 @@ Sie füllen unser kurzes Anfrageformular aus. Schon ist Ihre Preisanfrage gestel
 
 **Ihr Gebäude verdient eine Reinigung, auf die Sie sich verlassen können.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen? Rufen Sie uns unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).

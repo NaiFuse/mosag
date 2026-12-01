@@ -13,7 +13,7 @@ Bei uns sprechen Sie direkt mit dem Geschäftsführer Mohamed El Yassini. Keine 
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis für Ihr Objekt anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Kurzes Formular, persönliche Antwort. 
 
@@ -233,7 +233,7 @@ Damit Sie nicht erst ein langes Anfrageformular ausfüllen müssen, haben wir un
 
 Sie füllen unser kurzes Anfrageformular aus. Das geht schnell und liefert uns eine erste Grundlage für Ihr individuelles Angebot.
 
-[Preis für Ihre Gebäudereinigung anfragen](#anfrage)
+[Preis für Ihre Gebäudereinigung anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Mühltal
 
@@ -287,7 +287,7 @@ Wir besprechen gemeinsam, wie eine passende Betreuung aussehen kann.
 
 **Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

@@ -14,7 +14,7 @@ Mit dem Hausmeisterservice von MOSAG Gebäudeservice in Darmstadt haben Sie eine
 
 Dabei sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini. Keine langen Kommunikationswege, kein Callcenter und keine unnötigen Umwege.
 
-Sie möchten wissen, was die Betreuung Ihres Gebäudes kostet? Füllen Sie unser kurzes [Anfrageformular](#angebot) aus. Das geht schnell.
+Sie möchten wissen, was die Betreuung Ihres Gebäudes kostet? Füllen Sie unser kurzes [Anfrageformular](/kontakt/?leistung=hausmeisterservice#anfrage) aus. Das geht schnell.
 
 ## Was macht ein Hausmeisterservice?
 
@@ -311,7 +311,7 @@ Dann möchten wir gerne erfahren, was Ihr Objekt benötigt.
 
 Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell. Anschließend melden wir uns mit einem unverbindlichen Preis bei Ihnen.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/?leistung=hausmeisterservice#anfrage"><span class="btn-label">Jetzt unverbindlichen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Natürlich können Sie uns auch [direkt anrufen](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/) erreichen.
 

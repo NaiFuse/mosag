@@ -15,7 +15,7 @@ Von unserem Standort in Darmstadt sind es nur rund acht Kilometer Luftlinie bis 
 
 Bei uns sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen gemeinsam, was Ihr Objekt benötigt, und erstellen Ihnen ein individuelles Angebot.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt ein Preisangebot anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt ein Preisangebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice für Ober-Ramstadt und seine Stadtteile
 
@@ -213,7 +213,7 @@ Deshalb haben wir die Preisanfrage möglichst einfach gestaltet.
 
 Anhand Ihrer Angaben können wir Ihren Bedarf besser einschätzen und die Grundlage für ein individuelles Angebot schaffen.
 
-[Jetzt Preis für Ihre Gebäudereinigung anfragen](#anfrage)
+[Jetzt Preis für Ihre Gebäudereinigung anfragen](/kontakt/#anfrage)
 
 ## Ihr Gebäudeservice aus der direkten Umgebung
 
@@ -294,7 +294,7 @@ Sie füllen unser kurzes Anfrageformular aus. Mehr braucht es für Ihre Preisanf
 
 **Schauen Sie sich an, was es kostet, Ihr Objekt reinigen zu lassen.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber direkt mit uns sprechen?
 

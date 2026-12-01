@@ -18,7 +18,7 @@ Wir von MOSAG Gebäudeservice übernehmen die Reinigung und Betreuung gewerblich
 
 Schauen Sie sich an, was die Reinigung Ihres Objekts kostet. Ein kurzes Formular genügt.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Individuellen Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Ihr Gebäudeservice an der Bergstraße
 
@@ -230,7 +230,7 @@ Für die Angebotserstellung berücksichtigen wir unter anderem:
 
 Sie müssen dafür nicht erst ein langes Anfrageformular ausfüllen. Füllen Sie einfach unser kurzes Anfrageformular aus. Das geht schnell und liefert uns eine Grundlage für Ihr individuelles Angebot.
 
-[Jetzt Preis für Ihr Objekt anfragen](#anfrage)
+[Jetzt Preis für Ihr Objekt anfragen](/kontakt/#anfrage)
 
 ## Häufig gestellte Fragen zur Gebäudereinigung in Seeheim-Jugenheim
 
@@ -284,7 +284,7 @@ Dann erzählen Sie uns kurz etwas über Ihr Objekt.
 
 **Name, Firma, Bedarf – fertig. Ihr individuelles Angebot.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Preis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Lieber persönlich sprechen? Rufen Sie uns direkt unter [+49 172 3103033](tel:+491723103033) an oder nutzen Sie unser [Kontaktformular](/kontakt/).
 

@@ -19,7 +19,7 @@ Unser Unternehmenssitz liegt in der Moltkestraße 10 in Darmstadt, ungefähr 9 K
 - **Faire Konditionen:** Sie erhalten ein Angebot passend zu Ihrem Objekt.
 - **Schnelle Preisanfrage:** Sie füllen unser kurzes Anfrageformular aus.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 ## Gebäudereinigung in Erzhausen – warum MOSAG gut zu Ihrem Objekt passt
 
@@ -330,7 +330,7 @@ Die Reinigungsintervalle stimmen wir individuell mit Ihnen ab. Entscheidend sind
 
 ### Wie kann ich für meine Immobilie in Erzhausen ein Angebot anfordern?
 
-Am einfachsten über unser kurzes [Anfrageformular](#anfrage). Alternativ erreichen Sie uns telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Wir klären Ihren Bedarf und die Möglichkeiten der Betreuung.
+Am einfachsten über unser kurzes [Anfrageformular](/kontakt/#anfrage). Alternativ erreichen Sie uns telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Wir klären Ihren Bedarf und die Möglichkeiten der Betreuung.
 
 Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Langen](/einsatzgebiet/langen/), [Gebäudereinigung Mörfelden-Walldorf](/einsatzgebiet/moerfelden-walldorf/) und [Gebäudereinigung Messel](/einsatzgebiet/messel/).
 
@@ -349,7 +349,7 @@ Bei MOSAG müssen Sie sich nicht erst durch lange Leistungslisten arbeiten oder 
 3. Sie senden Ihre Anfrage ab.
 4. Wir klären den Bedarf und die mögliche Betreuung Ihres Standorts.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Sie möchten lieber persönlich sprechen?
 

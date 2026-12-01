@@ -19,7 +19,7 @@ Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Cal
 
 Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser kurzes Anfrageformular teilen Sie uns mit, was Sie brauchen. Das geht schnell.
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 [Direkt Kontakt aufnehmen](/kontakt/)
 
@@ -275,7 +275,7 @@ Wenn Sie von der Burg Hayn oder vom Bahnhof Dreieich-Buchschlag aus starten, las
 
 Sie müssen allerdings nicht nach Darmstadt fahren, um eine Reinigung für Ihr Objekt in Dreieich anzufragen.
 
-Über das [Anfrageformular](#anfrage) können Sie uns die wichtigsten Informationen direkt übermitteln. Eine mögliche Objektbesichtigung und die Betreuung Ihrer konkreten Adresse stimmen wir anschließend individuell ab.
+Über das [Anfrageformular](/kontakt/#anfrage) können Sie uns die wichtigsten Informationen direkt übermitteln. Eine mögliche Objektbesichtigung und die Betreuung Ihrer konkreten Adresse stimmen wir anschließend individuell ab.
 
 Weitere Informationen zu unserem regionalen Einsatzgebiet finden Sie auf unserer [Einsatzgebietsseite](/einsatzgebiet/). Auch für benachbarte Orte wie [Langen](/einsatzgebiet/langen/), [Erzhausen](/einsatzgebiet/erzhausen/) und [Messel](/einsatzgebiet/messel/) können Sie Reinigungsleistungen anfragen.
 
@@ -319,7 +319,7 @@ Ihr Ansprechpartner ist Geschäftsführer Mohamed El Yassini. Bei Fragen zu Ihre
 
 ### Wie kann ich ein Angebot für mein Gebäude in Dreieich anfordern?
 
-Am einfachsten über unser [Online-Anfrageformular](#anfrage). Dort teilen Sie uns kurz mit, was Sie brauchen. Das geht schnell. Alternativ erreichen Sie MOSAG telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Auf dieser Grundlage können wir die nächsten Schritte und den individuellen Leistungsumfang besprechen.
+Am einfachsten über unser [Online-Anfrageformular](/kontakt/#anfrage). Dort teilen Sie uns kurz mit, was Sie brauchen. Das geht schnell. Alternativ erreichen Sie MOSAG telefonisch unter [+49 172 3103033](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/). Auf dieser Grundlage können wir die nächsten Schritte und den individuellen Leistungsumfang besprechen.
 
 ## Jetzt Reinigungspreis für Ihr Objekt in Dreieich anfragen
 
@@ -335,7 +335,7 @@ Und dafür müssen Sie nicht erst einen langen Fragebogen ausfüllen.
 
 **Name, Firma, Bedarf. Fertig.**
 
-<a class="button button-primary" href="#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
+<a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Reinigungspreis anfragen</span> <span aria-hidden="true">↗</span></a>
 
 Oder rufen Sie direkt an: **[+49 172 3103033](tel:+491723103033)**
 
