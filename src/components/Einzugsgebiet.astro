@@ -1,8 +1,8 @@
 ---
 /**
  * Einzugsgebiet – zwei Varianten:
- *  - "full" (Startseite): redaktioneller Zweispalter, links Intro + CTA, rechts Ortsverzeichnis.
- *  - "compact" (Leistungsseiten): kurzer Streifen mit 2–4 Ortslinks vor dem FAQ.
+ *  - "full" (Startseite): Zweispalter, links Überschrift + CTA, rechts Ortsverzeichnis.
+ *  - "compact" (Leistungsseiten): kurzer Streifen (Überschrift + 2–4 Ortslinks) vor dem FAQ.
  * Verlinkt nur Orte mit eigener Ortsseite (src/data/orte/<slug>.md) und immer auf die
  * allgemeinen Ortsseiten /einsatzgebiet/<slug>/ – es gibt keine leistungsspezifischen Ortsseiten.
  */
@@ -27,10 +27,7 @@ const arrow = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18
 {variant === 'compact' ? (
 <section class:list={['region-compact', {'section-muted': muted}]} aria-labelledby="region-compact-title">
  <div class="container"><div class="region-compact-inner">
-  <div class="region-compact-text">
-   <h2 id="region-compact-title">Für Sie in Darmstadt und Umgebung unterwegs.</h2>
-   <p>Von unserem Standort in Darmstadt aus betreuen wir Unternehmen, Hausverwaltungen und Eigentümer im Rhein-Main-Gebiet.</p>
-  </div>
+  <h2 id="region-compact-title">Für Sie in Darmstadt und Umgebung unterwegs.</h2>
   <div class="region-compact-links">
    <ul class="region-links">
     {list.map(t=><li><a href={`/einsatzgebiet/${t.slug}/`}>{t.name}<Fragment set:html={arrow}/></a></li>)}
@@ -44,9 +41,6 @@ const arrow = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18
  <div class="container region-grid">
   <div class="region-intro">
    <h2 id="region-title"><span class="accent">Wo</span> sind wir?</h2>
-   <p class="region-lead">Aus Darmstadt. Für die ganze Region.</p>
-   <p>Unser Büro liegt in der Moltkestraße in Darmstadt. Von hier aus betreuen wir Unternehmen, Hausverwaltungen und Eigentümer im gesamten Rhein-Main-Gebiet.</p>
-   <p>Sie haben ein Objekt in der Nähe? Dann lassen Sie uns persönlich sprechen.</p>
    <a class="button button-primary" href={ctaHref}><span class="btn-label">Kontakt aufnehmen</span> <span aria-hidden="true">↗</span></a>
   </div>
   <div class="region-dir">
