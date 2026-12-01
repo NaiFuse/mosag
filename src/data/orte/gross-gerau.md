@@ -140,6 +140,10 @@ Bei einer Sonderreinigung betrachten wir die konkrete Situation Ihres Objekts. N
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Groß-Gerau
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Groß-Gerau sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudeservice für Groß-Gerau und seine Stadtteile
 
 Unser Standort in Darmstadt liegt rund 13 Kilometer Luftlinie von Groß-Gerau entfernt. Anfragen aus der Kernstadt und allen vier weiteren Stadtteilen prüfen wir individuell.

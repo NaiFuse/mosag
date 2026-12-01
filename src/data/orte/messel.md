@@ -139,6 +139,10 @@ Bei einer Objektbesichtigung klären wir, welche Arbeiten notwendig sind. Anschl
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Messel
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Messel sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Unser Einsatzgebiet in Messel und Umgebung
 
 ### Gebäudereinigung im Messeler Ortskern

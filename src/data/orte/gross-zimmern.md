@@ -151,6 +151,10 @@ Für solche Situationen bieten wir individuell abgestimmte Sonderreinigungen an.
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Groß-Zimmern
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Groß-Zimmern sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum MOSAG für Ihr Objekt die richtige Wahl sein kann
 
 Eine gute Reinigungsfirma erkennen Sie nicht nur an einem sauberen Gebäude unmittelbar nach der ersten Reinigung. Entscheidend ist, wie Ihr Gebäude langfristig gepflegt wird und wie die Zusammenarbeit im Alltag funktioniert.

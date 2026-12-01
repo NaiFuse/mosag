@@ -193,6 +193,10 @@ Für solche Situationen bieten wir eine Sonderreinigung an. Bei Bedarf besichtig
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Griesheim
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Griesheim sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudereinigung für Unternehmen und Hausverwaltungen in Griesheim
 
 Jede Immobilie stellt andere Anforderungen. Die folgenden typischen Situationen zeigen, wie unterschiedlich der Bedarf in Griesheim sein kann.

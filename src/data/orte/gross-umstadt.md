@@ -116,6 +116,10 @@ Bei einer individuellen Objektbesichtigung klären wir, welche Arbeiten erforder
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Groß-Umstadt
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Groß-Umstadt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum Unternehmen und Hausverwaltungen MOSAG wählen können
 
 Eine gute Gebäudereinigung erkennen Sie nicht daran, wie sauber Ihr Gebäude nach dem ersten Termin aussieht. Entscheidend ist, wie es nach Wochen und Monaten regelmäßiger Betreuung aussieht.

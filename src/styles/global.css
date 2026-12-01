@@ -102,7 +102,11 @@ h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.02em; }
 .footer-info a, .footer-legal a { background-size: 0 1px; }
 .footer-info a:hover, .footer-legal a:hover, .footer-info a:focus-visible, .footer-legal a:focus-visible { background-size: 100% 1px; }
 /* Arrows nudge in their direction */
-.card-link [aria-hidden="true"], .service-arrow {
+.card-link [aria-hidden="true"], /* Startseite: kurze Firmengeschichte unter dem Statement */
+.intro-story { max-width: 54ch; margin: clamp(28px, 3vw, 44px) auto 0; text-align: center; color: var(--color-secondary); }
+.intro-story a { display: inline-block; color: var(--color-primary); font-weight: 600; text-underline-offset: 3px; }
+
+.service-arrow {
   display: inline-block; transition: transform .3s var(--ease-draw);
 }
 .service-card:hover .card-link [aria-hidden="true"] { transform: translateX(4px); }
@@ -487,11 +491,59 @@ form label.choice { display: inline-flex; align-items: center; gap: 8px; padding
 .service-article tr:last-child td { border-bottom: none; }
 .service-article .button { margin: .4em 0 1.4em; }
 
-/* Ortsliste auf /einsatzgebiet/ ---------------------------------------- */
-.town-list { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
-.town-list li { background: var(--color-surface); border-radius: 18px; padding: 14px 18px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-.town-list a { color: var(--color-primary); font-weight: 600; text-underline-offset: 3px; }
-.town-list small { color: var(--color-secondary); white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* Einzugsgebiet (Komponente Einzugsgebiet.astro) + Ortsverzeichnis ------ */
+/* Gemeinsame Verzeichniszeile: dünne Trennlinie, ganze Zeile klickbar, blauer Pfeil */
+.dir-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(23, 23, 23, .12); }
+.dir-list li { border-bottom: 1px solid rgba(23, 23, 23, .12); break-inside: avoid; }
+.dir-list li > a, .dir-list li > span { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding: 12px 0; color: var(--color-text); font-weight: 500; text-decoration: none; }
+.dir-list li > a { transition: color .2s; }
+.dir-list svg { flex: none; color: var(--color-primary); transition: transform .2s var(--ease-draw); }
+.dir-list li > a:hover { color: var(--color-primary); }
+.dir-list li > a:hover svg { transform: translate(2px, -2px); }
+.region-all { display: inline-block; margin-top: 22px; color: var(--color-primary); font-weight: 600; text-decoration: none; text-underline-offset: 3px; }
+.region-all:hover { text-decoration: underline; }
+
+/* Variante "full" (Startseite) */
+.region-grid { display: grid; grid-template-columns: 55fr 45fr; gap: clamp(40px, 6vw, 112px); align-items: start; }
+.region-intro h2 { margin-bottom: .6em; }
+.region-intro p:not(.eyebrow) { max-width: 46ch; color: var(--color-secondary); }
+.region-intro .button { margin-top: 12px; }
+.region-dir h3 { font-size: clamp(19px, 1.5vw, 22px); letter-spacing: -0.01em; margin-bottom: 14px; }
+
+/* Variante "compact" (Leistungsseiten, vor dem FAQ) */
+.region-compact { padding-top: clamp(40px, 5vw, 72px); }
+.region-compact-inner { display: grid; grid-template-columns: 55fr 45fr; gap: 20px clamp(32px, 5vw, 80px); align-items: end; padding-bottom: clamp(32px, 4vw, 56px); border-bottom: 1px solid rgba(23, 23, 23, .12); }
+.region-compact h2 { font-size: clamp(24px, 2.4vw, 34px); line-height: 1.15; letter-spacing: -0.03em; margin-bottom: .45em; hyphens: manual; }
+.region-compact-text p { margin: 0; max-width: 52ch; color: var(--color-secondary); }
+.region-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px; }
+.region-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--color-text); font-weight: 500; text-decoration: none; transition: color .2s; }
+.region-links svg { color: var(--color-primary); width: 16px; height: 16px; transition: transform .2s var(--ease-draw); }
+.region-links a:hover { color: var(--color-primary); }
+.region-links a:hover svg { transform: translate(2px, -2px); }
+.region-compact .region-all { margin-top: 8px; }
+.region-compact + .svc-faq { padding-top: clamp(40px, 5vw, 72px); }
+
+/* Ortsverzeichnis /einsatzgebiet/ */
+.area-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(40px, 4.5vw, 64px) clamp(28px, 3.5vw, 56px); margin-top: clamp(28px, 3vw, 44px); }
+.area-group h3 { font-size: clamp(17px, 1.3vw, 19px); letter-spacing: -0.01em; margin-bottom: 10px; color: var(--color-text); }
+.area-group .dir-list { border-top-color: rgba(23, 23, 23, .28); }
+.area-group.wide { grid-column: 1 / -1; }
+.area-group.wide .dir-list { columns: 3; column-gap: clamp(28px, 3.5vw, 56px); }
+
+@media (max-width: 960px) {
+  .region-grid, .region-compact-inner { grid-template-columns: 1fr; }
+  .region-grid { gap: 40px; }
+  .area-groups { grid-template-columns: 1fr; }
+  .area-group.wide .dir-list { columns: 1; }
+}
+@media (min-width: 641px) and (max-width: 960px) {
+  .area-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .area-group.wide .dir-list { columns: 2; }
+}
+@media (max-width: 640px) {
+  .region-intro .button { width: 100%; }
+  .dir-list li > a, .dir-list li > span { min-height: 48px; padding: 10px 0; }
+}
 
 /* Unterzeile in der H1: trägt Keyword + Stadt, der Slogan bleibt die große Zeile */
 h1 .h1-sub { display: block; margin-top: .5em; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; line-height: 1.35; letter-spacing: 0; color: var(--color-secondary); }

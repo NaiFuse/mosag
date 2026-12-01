@@ -140,6 +140,10 @@ Eine Objektbesichtigung kann dabei helfen, den tatsächlichen Aufwand besser ein
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Münster
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Münster sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum sich MOSAG für Ihr Objekt in Münster lohnt
 
 Eine gute Gebäudereinigung erkennen Sie nicht nur daran, wie sauber Ihr Gebäude nach dem ersten Termin ist. Entscheidend ist, wie es bei den folgenden Reinigungsterminen aussieht.

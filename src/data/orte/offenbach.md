@@ -136,6 +136,10 @@ Bei einer Sonderreinigung besprechen wir Ihre Anforderungen individuell. Auf Gru
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Offenbach
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Offenbach sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum MOSAG für Ihr Objekt in Offenbach die richtige Wahl ist
 
 Eine gute Gebäudereinigung erkennen Sie nicht nur daran, wie sauber Ihr Objekt nach dem ersten Termin ist. Entscheidend ist, wie zufrieden Sie auch bei den darauffolgenden Reinigungen sind.

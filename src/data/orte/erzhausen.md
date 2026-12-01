@@ -168,6 +168,10 @@ Auf dieser Grundlage erstellen wir ein passendes Angebot.
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Erzhausen
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Erzhausen sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 [Alle Möglichkeiten besprechen](/kontakt/)
 
 ## Gebäudeservice in Erzhausen – vom Ortskern bis Am Ohlenberg

@@ -167,6 +167,10 @@ Bei Bedarf besichtigen wir Ihre Immobilie und erstellen ein Angebot auf Grundlag
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Rüsselsheim
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Rüsselsheim sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum MOSAG Gebäudeservice?
 
 ### Mal gründlich, mal halbherzig? Gibt's bei uns nicht.

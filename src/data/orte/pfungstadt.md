@@ -139,6 +139,10 @@ Bei einer Sonderreinigung besprechen wir den konkreten Bedarf, vereinbaren gegeb
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Pfungstadt
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Pfungstadt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudereinigung in Pfungstadt und seinen Stadtteilen
 
 Nicht jedes Gebäude in Pfungstadt stellt dieselben Anforderungen. Die Lage, die Nutzung und die Umgebung einer Immobilie beeinflussen, welche Reinigungsleistungen sinnvoll sind.

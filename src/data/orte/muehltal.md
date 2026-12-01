@@ -149,6 +149,10 @@ Nach einer Objektbesichtigung besprechen wir mit Ihnen, welche Arbeiten erforder
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Mühltal
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Mühltal sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Was MOSAG von anderen Reinigungsfirmen unterscheidet
 
 Eine gute Gebäudereinigung erkennen Sie nicht nur daran, wie sauber Ihr Gebäude nach dem ersten Termin ist. Entscheidend ist, ob die Qualität auch bei den folgenden Terminen stimmt.

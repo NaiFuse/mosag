@@ -132,6 +132,10 @@ Sie erhalten ein Angebot, das sich am tatsächlichen Reinigungsbedarf orientiert
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Mörfelden-Walldorf
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Mörfelden-Walldorf sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Für welche Immobilien in Mörfelden-Walldorf eignet sich unser Gebäudeservice?
 
 Die Anforderungen eines Logistikunternehmens unterscheiden sich von denen einer Hausverwaltung oder eines Einzelhandelsgeschäfts. Deshalb betrachten wir jedes Objekt individuell.

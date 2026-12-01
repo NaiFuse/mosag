@@ -134,6 +134,10 @@ Bei einer Sonderreinigung betrachten wir die individuelle Situation Ihres Objekt
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Roßdorf
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Roßdorf sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum MOSAG für Ihr Objekt in Roßdorf?
 
 Eine gute Reinigungsfirma zeichnet sich nicht allein dadurch aus, dass ein Gebäude nach dem ersten Einsatz sauber ist. Entscheidend ist, wie zuverlässig die Zusammenarbeit auf Dauer funktioniert.

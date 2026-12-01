@@ -144,6 +144,10 @@ Bei einer Sonderreinigung betrachten wir die konkrete Situation Ihres Objekts. N
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Hanau
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Hanau sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Für welche Gebäude in Hanau ist MOSAG geeignet?
 
 Jedes Gebäude bringt andere Anforderungen mit sich. Die folgenden typischen Situationen zeigen, wie unterschiedlich der Bedarf an Gebäudeservices in Hanau sein kann.

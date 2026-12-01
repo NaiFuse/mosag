@@ -147,6 +147,10 @@ Bei Bedarf vereinbaren wir eine individuelle Objektbesichtigung und erstellen ei
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Babenhausen
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Babenhausen sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen
 
 Jede Immobilie stellt andere Anforderungen. Die folgenden typischen Situationen zeigen, wie sich unsere Leistungen in Babenhausen einsetzen lassen.

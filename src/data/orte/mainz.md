@@ -122,6 +122,10 @@ Bei besonderen Reinigungsanforderungen besichtigen wir Ihr Objekt nach individue
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Mainz
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Mainz sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudereinigung in allen 15 Mainzer Stadtteilen anfragen
 
 Von der Innenstadt bis zu den äußeren Stadtteilen können Sie Ihre Immobilie bei MOSAG zur Betreuung anfragen. Ob Ihre konkrete Adresse in unserem Einsatzgebiet liegt, klären wir gemeinsam.

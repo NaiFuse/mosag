@@ -185,6 +185,10 @@ Auch im Umfeld von Veranstaltungen wie dem Hayner Burgfest oder den Burgfestspie
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Dreieich
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Dreieich sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudereinigung in den fünf Stadtteilen von Dreieich
 
 ### Sprendlingen – Büros, Gewerbe und Geschäftsflächen

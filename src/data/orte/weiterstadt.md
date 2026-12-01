@@ -189,6 +189,10 @@ Nach einer individuellen Objektbesichtigung erstellen wir ein Angebot für den b
 
 [Mehr zur Sonderreinigung erfahren](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Weiterstadt
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Weiterstadt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudereinigung für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen
 
 Je nachdem, wie Sie Ihre Immobilie nutzen, unterscheiden sich Ihre Anforderungen an einen Gebäudeservice.

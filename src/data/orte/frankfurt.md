@@ -131,6 +131,10 @@ Nach individueller Objektbesichtigung stimmen wir die notwendigen Arbeiten ab un
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Frankfurt
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Frankfurt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## In welchen Frankfurter Stadtteilen ist MOSAG tätig?
 
 Unser Einsatzgebiet umfasst Frankfurt am Main nach individueller Abstimmung. Dabei berücksichtigen wir die Lage, Zugänglichkeit und Anforderungen Ihres Objekts.

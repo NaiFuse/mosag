@@ -178,6 +178,10 @@ Für Sonderreinigungen betrachten wir die Anforderungen Ihres Objekts individuel
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Ober-Ramstadt
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Ober-Ramstadt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Für welche Objekte eignet sich unser Gebäudeservice?
 
 Jede Immobilie stellt andere Anforderungen. Die folgenden typischen Situationen zeigen, wie sich unsere Leistungen einsetzen lassen.

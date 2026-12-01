@@ -1,0 +1,61 @@
+---
+/**
+ * Einzugsgebiet – zwei Varianten:
+ *  - "full" (Startseite): redaktioneller Zweispalter, links Intro + CTA, rechts Ortsverzeichnis.
+ *  - "compact" (Leistungsseiten): kurzer Streifen mit 2–4 Ortslinks vor dem FAQ.
+ * Verlinkt nur Orte mit eigener Ortsseite (src/data/orte/<slug>.md) und immer auf die
+ * allgemeinen Ortsseiten /einsatzgebiet/<slug>/ – es gibt keine leistungsspezifischen Ortsseiten.
+ */
+import {towns} from '../data/site';
+
+interface Props {
+ variant?: 'full' | 'compact';
+ heading?: string;
+ /** Slugs der anzuzeigenden Orte; Standard: die 8 nächstgelegenen Orte mit eigener Seite */
+ slugs?: string[];
+ ctaHref?: string;
+ /** compact: grauer Hintergrund (an den folgenden Abschnitt angleichen) */
+ muted?: boolean;
+}
+const {variant = 'full', heading = 'Gebäudereinigung in Ihrer Nähe', slugs, ctaHref = '/kontakt/#anfrage', muted = false} = Astro.props;
+
+const existing = Object.keys(import.meta.glob('../data/orte/*.md')).map(p=>p.split('/').pop()!.replace(/\.md$/,''));
+const withPage = towns.filter(t=>existing.includes(t.slug));
+const list = slugs ? slugs.map(s=>withPage.find(t=>t.slug===s)).filter((t): t is typeof towns[number] => !!t) : withPage.slice(0,8);
+const arrow = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+---
+{variant === 'compact' ? (
+<section class:list={['region-compact', {'section-muted': muted}]} aria-labelledby="region-compact-title">
+ <div class="container"><div class="region-compact-inner">
+  <div class="region-compact-text">
+   <h2 id="region-compact-title">Für Sie in Darmstadt und Umgebung unterwegs.</h2>
+   <p>Von unserem Standort in Darmstadt aus betreuen wir Unternehmen, Hausverwaltungen und Eigentümer im Rhein-Main-Gebiet.</p>
+  </div>
+  <div class="region-compact-links">
+   <ul class="region-links">
+    {list.map(t=><li><a href={`/einsatzgebiet/${t.slug}/`}>{t.name}<Fragment set:html={arrow}/></a></li>)}
+   </ul>
+   <a class="region-all" href="/einsatzgebiet/">Alle Einsatzgebiete ansehen <span aria-hidden="true">→</span></a>
+  </div>
+ </div></div>
+</section>
+) : (
+<section class="section region" aria-labelledby="region-title">
+ <div class="container region-grid">
+  <div class="region-intro">
+   <p class="eyebrow">UNSER EINZUGSGEBIET</p>
+   <h2 id="region-title">Aus Darmstadt. <span class="accent">Für die ganze Region.</span></h2>
+   <p>Unser Büro liegt in der Moltkestraße in Darmstadt. Von hier aus betreuen wir Unternehmen, Hausverwaltungen und Eigentümer im gesamten Rhein-Main-Gebiet.</p>
+   <p>Sie haben ein Objekt in der Nähe? Dann lassen Sie uns persönlich sprechen.</p>
+   <a class="button button-primary" href={ctaHref}><span class="btn-label">Kontakt aufnehmen</span> <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="region-dir">
+   <h3>{heading}</h3>
+   <ul class="dir-list">
+    {list.map(t=><li><a href={`/einsatzgebiet/${t.slug}/`}><span>{t.name}</span><Fragment set:html={arrow}/></a></li>)}
+   </ul>
+   <a class="region-all" href="/einsatzgebiet/">Alle Einsatzgebiete ansehen <span aria-hidden="true">→</span></a>
+  </div>
+ </div>
+</section>
+)}

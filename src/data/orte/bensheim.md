@@ -119,6 +119,10 @@ Gerade in einer Stadt wie Bensheim, in der Veranstaltungen wie das Bergsträßer
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Bensheim
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Bensheim sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Warum MOSAG für Ihr Objekt in Bensheim?
 
 Eine Reinigungsfirma zu finden, ist nicht schwer. Entscheidend ist, ob die Zusammenarbeit auch nach mehreren Wochen noch funktioniert.

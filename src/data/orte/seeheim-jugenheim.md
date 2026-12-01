@@ -136,6 +136,10 @@ Sie erhalten ein Angebot, das auf den konkreten Anlass und den vereinbarten Leis
 
 [Mehr zur Sonderreinigung](/leistungen/sonderreinigung/)
 
+### Baureinigung und Praxisreinigung in Seeheim-Jugenheim
+
+Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Seeheim-Jugenheim sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
+
 ## Gebäudereinigung in Seeheim-Jugenheim und seinen sieben Ortslagen
 
 Unser Einsatzgebiet berücksichtigt sowohl die größeren Ortsteile entlang der Bergstraße als auch die kleineren Ortslagen Richtung Odenwald. Ob wir Ihre konkrete Adresse betreuen können, stimmen wir persönlich mit Ihnen ab.

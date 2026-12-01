@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
+import Einzugsgebiet from '../../components/Einzugsgebiet.astro';
 import {services} from '../../data/site';
 export function getStaticPaths(){return services.map(service=>({params:{slug:service.slug},props:{service}}));}
 const {service}=Astro.props;
@@ -26,6 +27,23 @@ const home = new URL('/',Astro.site).href;
 const html = article ? await article.compiledContent() : '';
 const cut = fm.pageStyle === 'editorial' ? html.indexOf('</section>') + '</section>'.length : html.indexOf('<h2');
 const [mainArticle, restArticle] = cut > 0 ? [html.slice(0,cut), html.slice(cut)] : [html, ''];
+// Einzugsgebiet (kompakt) direkt vor dem FAQ. Orte, die der Artikel schon im Text verlinkt, werden nicht
+// wiederholt; Links führen immer auf die allgemeinen Ortsseiten (keine leistungsspezifischen Ortsseiten).
+const regionTowns: Record<string,string[]> = {
+ unterhaltsreinigung: ['muehltal','pfungstadt','rossdorf'],
+ baureinigung: ['muehltal','pfungstadt','rossdorf'],
+ praxisreinigung: ['griesheim','pfungstadt','ober-ramstadt'],
+ treppenhausreinigung: ['weiterstadt','griesheim','pfungstadt','muehltal'],
+ fensterreinigung: ['griesheim','muehltal','ober-ramstadt'],
+ winterdienst: ['weiterstadt','griesheim','rossdorf','ober-ramstadt'],
+ hausmeisterservice: ['weiterstadt','griesheim','muehltal','rossdorf'],
+ sonderreinigung: ['weiterstadt','griesheim','muehltal']
+};
+const linkedInText = new Set([...html.matchAll(/href="\/einsatzgebiet\/([a-z0-9-]+)\/"/g)].map(m=>m[1]));
+const regionSlugs = (regionTowns[service.slug] ?? []).filter(t=>!linkedInText.has(t));
+const faqAt = restArticle.search(/<section class="svc-section[^"]*svc-faq/);
+const [beforeFaq, fromFaq] = faqAt >= 0 ? [restArticle.slice(0,faqAt), restArticle.slice(faqAt)] : [restArticle, ''];
+const faqMuted = /^<section class="[^"]*section-muted/.test(fromFaq);
 // Redaktionelles Layout (Texte aus seo/content/leistungen/): WebPage + Service + BreadcrumbList
 const editorialSchema = fm.pageStyle === 'editorial' ? [
  {'@type':'WebPage','@id':pageUrl+'#webpage',url:pageUrl,name:fm.webpageName,description:fm.webpageDescription,inLanguage:'de-DE',mainEntity:{'@id':pageUrl+'#service'},breadcrumb:{'@id':pageUrl+'#breadcrumb'}},
@@ -47,7 +65,9 @@ const editorialSchema = fm.pageStyle === 'editorial' ? [
  </div></section>
  <Fragment set:html={mainArticle}/>
  <CTA leistung={service.slug} id="angebot"/>
- <Fragment set:html={restArticle}/>
+ <Fragment set:html={beforeFaq}/>
+ <Einzugsgebiet variant="compact" slugs={regionSlugs} muted={faqMuted}/>
+ <Fragment set:html={fromFaq}/>
  <CTA leistung={service.slug}/>
 </Base>
 ) : article ? (
