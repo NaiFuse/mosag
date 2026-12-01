@@ -115,7 +115,7 @@ Unser Grundsatz: Was wir vereinbaren, halten wir ein.
 
 Nicht jedes Gebäude benötigt dieselben Leistungen. Ein Büro hat andere Anforderungen als ein Treppenhaus, ein Geschäft oder eine größere Gewerbeimmobilie.
 
-MOSAG bietet Ihnen sechs Leistungsbereiche, die wir passend zu Ihrem Objekt zusammenstellen können.
+MOSAG bietet Ihnen unter anderem diese sechs Leistungsbereiche, die wir passend zu Ihrem Objekt zusammenstellen können.
 
 ### Unterhaltsreinigung Langen – saubere Büros und Arbeitsbereiche
 
