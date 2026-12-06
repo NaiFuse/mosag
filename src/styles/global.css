@@ -204,7 +204,7 @@ h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.02em; }
   padding-block: clamp(40px, 6vw, 88px);
 }
 .hero-kicker { font-size: 18px; font-weight: 500; margin: 0; opacity: .9; }
-.hero h1 { margin: 0; max-width: 12ch; }
+.hero h1 { margin: 0; max-width: 17ch; }
 .hero-bottom { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 48px; }
 .hero-bottom .btn-group { margin-right: clamp(0px, 8vw, 140px); }
 @media (max-width: 960px) { .hero-bottom .btn-group { margin-right: 0; } }
@@ -254,7 +254,7 @@ h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.02em; }
 .service-card { overflow: hidden; }
 .service-card:hover .card-photo { transform: scale(1.015); }
 .service-grid .card-photo { margin-bottom: 6px; }
-.service-card h3, .service-card h2 { font-size: var(--fs-h3); margin: 10px 10px 0; }
+.service-card h3, .service-card h2 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; margin: 10px 10px 0; }
 .service-card p { margin: 0 10px; color: var(--color-secondary); }
 .card-link { margin: auto 10px 0; padding-top: 8px; color: var(--color-primary); font-weight: 600; }
 /* Leistungsübersicht (Unterseite) */
@@ -466,6 +466,7 @@ form label.choice { display: inline-flex; align-items: center; gap: 8px; padding
 .hero-media.photo-placeholder { padding-top: calc(var(--header-h) + 24px); }
 .stat-value { font-size: clamp(36px, 3.2vw, 48px); overflow-wrap: normal; hyphens: none; }
 .hero h1 { hyphens: none; }
+@media (max-width: 640px) { .hero h1 { font-size: 10.4vw; } }
 @media (max-width: 960px) { .hero-media .photo-note { display: none; } }
 
 /* Ausführliche Leistungsseiten (src/data/articles/*.md) ----------------- */
