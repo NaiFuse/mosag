@@ -26,7 +26,7 @@ export type PhotoSlot = { src?: string; srcset?: string; alt: string; note: stri
 export const photos: Record<string, PhotoSlot> = {
  hero: {
   src: '/images/hero-hochzeitsturm-himmel-1280.jpg',
-  srcset: '/images/hero-hochzeitsturm-himmel-1280.jpg 1280w, /images/hero-hochzeitsturm-himmel.jpg 2560w',
+  srcset: '/images/hero-hochzeitsturm-himmel-1280.jpg 1280w, /images/hero-hochzeitsturm-himmel-1920.jpg 1920w',
   alt: 'Hochzeitsturm (Fünffingerturm) auf der Mathildenhöhe in Darmstadt vor blauem Himmel',
   note: 'Hero – Hochzeitsturm Darmstadt',
   credit: 'Foto: Tilman2007 · CC BY-SA 4.0 · Himmel erweitert',
