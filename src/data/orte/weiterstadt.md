@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Weiterstadt – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Riedbahn, Braunshardt, Gräfenhausen & Schneppenhausen
-h1: Gebäudereinigung Weiterstadt – direkt aus Ihrer Nachbarschaft
+title: Bester Reinigungsdienst in Weiterstadt – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Riedbahn, Braunshardt, Gräfenhausen & Schneppenhausen
+h1: Reinigungsdienst in Weiterstadt – direkt aus Ihrer Nachbarschaft
 description: Gebäudereinigung in Weiterstadt für Büros, Gewerbe und Hausverwaltungen. Persönlicher Service, faire Preise. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Weiterstadt – persönlich betreut aus Darmstadt.
 ---

@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Babenhausen (Hessen) – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Kaisergärten, Hergershausen, Langstadt & alle Stadtteile
-h1: Gebäudereinigung Babenhausen – gründlich, persönlich und zuverlässig
+title: Bester Reinigungsdienst in Babenhausen (Hessen) – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Kaisergärten, Hergershausen, Langstadt & alle Stadtteile
+h1: Reinigungsdienst in Babenhausen – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Babenhausen und allen Stadtteilen. Gründliche Reinigung, direkter Ansprechpartner und faire Preise. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64832 Babenhausen (Hessen), Landkreis Darmstadt-Dieburg – persönlich betreut aus Darmstadt.
 ---

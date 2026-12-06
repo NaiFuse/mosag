@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Reinheim – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Ueberau, Spachbrücken, Georgenhausen & Zeilhard
-h1: Gebäudereinigung Reinheim – gründlich, zuverlässig und persönlich
+title: Bester Reinigungsdienst in Reinheim – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Ueberau, Spachbrücken, Georgenhausen & Zeilhard
+h1: Reinigungsdienst in Reinheim – gründlich, zuverlässig und persönlich
 description: Gebäudereinigung in Reinheim und allen Stadtteilen. Konstant gründlich, persönlich und zu fairen Preisen. Jetzt Preis bei MOSAG anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64354 Reinheim und allen Stadtteilen – persönlich betreut aus Darmstadt.
 ---

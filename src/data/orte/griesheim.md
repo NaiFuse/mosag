@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Griesheim bei Darmstadt – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Nordring, Am Kirschberg, Euler-Flugfeld & Innenstadt
-h1: Gebäudereinigung Griesheim – Ihr Gebäudeservice aus der Nachbarschaft
+title: Bester Reinigungsdienst in Griesheim bei Darmstadt – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Nordring, Am Kirschberg, Euler-Flugfeld & Innenstadt
+h1: Reinigungsdienst in Griesheim – Ihr Gebäudeservice aus der Nachbarschaft
 description: Gebäudereinigung in Griesheim für Firmen und Hausverwaltungen. Persönlich erreichbar, gründlich und fair. Jetzt ein Preisangebot anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64347 Griesheim (Landkreis Darmstadt-Dieburg) – persönlich betreut aus dem benachbarten Darmstadt.
 ---

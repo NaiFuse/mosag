@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Frankfurt am Main – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Bankenviertel, Westend, Sachsenhausen, Niederrad & alle Stadtteile
-h1: Gebäudereinigung Frankfurt – zuverlässig, gründlich und persönlich
+title: Bester Reinigungsdienst in Frankfurt am Main – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Bankenviertel, Westend, Sachsenhausen, Niederrad & alle Stadtteile
+h1: Reinigungsdienst in Frankfurt – zuverlässig, gründlich und persönlich
 description: Gebäudereinigung in Frankfurt für Büros, Hausverwaltungen und Gewerbe. Direkt mit dem Geschäftsführer sprechen. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Frankfurt am Main – persönlich betreut aus Darmstadt.
 ---

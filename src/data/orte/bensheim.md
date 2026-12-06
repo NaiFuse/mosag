@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Bensheim – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Auerbach, Stubenwald & alle Stadtteile
-h1: Gebäudereinigung Bensheim – gründlich, persönlich, zuverlässig
+title: Bester Reinigungsdienst in Bensheim – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Auerbach, Stubenwald & alle Stadtteile
+h1: Reinigungsdienst in Bensheim – gründlich, persönlich, zuverlässig
 description: Gebäudereinigung in Bensheim für Büros, Gewerbe & Hausverwaltungen. Gründlich, persönlich & fair. Jetzt Preis bei MOSAG anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64625 Bensheim an der Bergstraße – persönlich betreut aus Darmstadt.
 ---

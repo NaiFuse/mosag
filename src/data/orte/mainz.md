@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Mainz – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Altstadt, Neustadt, Hechtsheim, Gonsenheim & alle 15 Stadtteile
-h1: Gebäudereinigung Mainz – gründlich, zuverlässig und persönlich
+title: Bester Reinigungsdienst in Mainz – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Altstadt, Neustadt, Hechtsheim, Gonsenheim & alle 15 Stadtteile
+h1: Reinigungsdienst in Mainz – gründlich, zuverlässig und persönlich
 description: Gebäudereinigung in Mainz für Büros, Gewerbe und Hausverwaltungen. Konstant gründlich, persönlicher Kontakt, faire Preise. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in der Landeshauptstadt Mainz und allen 15 Stadtteilen – persönlich betreut aus Darmstadt.
 ---

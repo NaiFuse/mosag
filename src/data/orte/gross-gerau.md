@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Groß-Gerau – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Dornberg, Dornheim, Berkach & Wallerstädten
-h1: Gebäudereinigung Groß-Gerau – Gründlich. Persönlich. Verlässlich.
+title: Bester Reinigungsdienst in Groß-Gerau – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Dornberg, Dornheim, Berkach & Wallerstädten
+h1: Reinigungsdienst in Groß-Gerau – Gründlich. Persönlich. Verlässlich.
 description: Gründliche Gebäudereinigung in Groß-Gerau, Dornheim, Dornberg, Berkach und Wallerstädten. Persönlicher Service. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in der Kreisstadt Groß-Gerau und allen Stadtteilen – persönlich betreut aus Darmstadt.
 ---

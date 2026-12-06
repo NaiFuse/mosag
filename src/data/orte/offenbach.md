@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Offenbach am Main – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kaiserlei, Hafen, Innenstadt, Bieber, Bürgel & alle Stadtteile
-h1: Gebäudereinigung Offenbach – Saubere Objekte. Verlässlicher Service.
+title: Bester Reinigungsdienst in Offenbach am Main – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kaiserlei, Hafen, Innenstadt, Bieber, Bürgel & alle Stadtteile
+h1: Reinigungsdienst in Offenbach – Saubere Objekte. Verlässlicher Service.
 description: "Gebäudereinigung in Offenbach: Büroreinigung, Treppenhausreinigung & Hausmeisterservice. Persönlich, gründlich und fair. Jetzt Preis anfragen."
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Offenbach am Main und allen 21 Stadtteilen – persönlich betreut aus Darmstadt.
 ---

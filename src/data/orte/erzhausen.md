@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Erzhausen – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Am Ohlenberg, Bahnstraße & Ortskern
-h1: Gebäudereinigung Erzhausen – gründlich, persönlich und zuverlässig
+title: Bester Reinigungsdienst in Erzhausen – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Am Ohlenberg, Bahnstraße & Ortskern
+h1: Reinigungsdienst in Erzhausen – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Erzhausen gesucht? MOSAG reinigt Büros, Treppenhäuser & Gewerbeimmobilien. Direkt zum Geschäftsführer. Preis in 2 Min. anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64390 Erzhausen – persönlich betreut aus Darmstadt.
 ---

@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Wiesbaden – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Biebrich, Schierstein, Erbenheim & alle Stadtteile
-h1: Gebäudereinigung Wiesbaden – gründlich, persönlich und zuverlässig
+title: Bester Reinigungsdienst in Wiesbaden – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Biebrich, Schierstein, Erbenheim & alle Stadtteile
+h1: Reinigungsdienst in Wiesbaden – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Wiesbaden für Büros, Gewerbe und Hausverwaltungen. Persönlich, gründlich, direkt erreichbar. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in der Landeshauptstadt Wiesbaden – persönlich betreut aus Darmstadt.
 ---

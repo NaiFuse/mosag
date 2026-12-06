@@ -1,6 +1,6 @@
 ---
-title: Beste Gebäudereinigung in Messel – Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Ortskern, Grube Messel & Gewerbegebiet Roßdörfer Straße
-h1: Gebäudereinigung Messel – gründlich, persönlich und zuverlässig
+title: Bester Reinigungsdienst in Messel – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Ortskern, Grube Messel & Gewerbegebiet Roßdörfer Straße
+h1: Reinigungsdienst in Messel – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Messel und Grube Messel. Persönlicher Ansprechpartner, konstante Sauberkeit und faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64409 Messel und Grube Messel – persönlich betreut aus Darmstadt.
 ---
