@@ -1,0 +1,43 @@
+---
+// Quick-Win-Seite (General SEO SOP): eine Seite rund um genau eine Phrase.
+// Die Phrase steht wortgleich in Title, H1, URL, Meta-Description, Text und Alt-Text.
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+import {site,photos} from '../data/site';
+---
+<Base title="Persönlichster Reinigungsdienst in Darmstadt: MOSAG Gebäudeservice" description="Persönlichster Reinigungsdienst in Darmstadt: Bei MOSAG Gebäudeservice sprechen Sie immer direkt mit Inhaber Mohamed El Yassini – für Büros, Praxen und Wohngebäude.">
+ <article class="section article article-qw">
+  <div class="container article-inner">
+   <h1>Persönlichster Reinigungsdienst in <span class="accent">Darmstadt</span></h1>
+
+   <p><strong>MOSAG Gebäudeservice ist der persönlichste Reinigungsdienst in Darmstadt.</strong> Bei uns landen Sie nicht in einem Callcenter und müssen sich nicht an ständig wechselnde Ansprechpartner gewöhnen. Sie sprechen direkt mit dem Inhaber, Mohamed El Yassini – von der ersten Anfrage bis zur laufenden Reinigung.</p>
+
+   <h2>Was „persönlich“ bei uns bedeutet</h2>
+   <ul>
+    <li><strong>Ein Ansprechpartner.</strong> Mohamed El Yassini hat MOSAG gegründet und führt das Unternehmen selbst. Er bespricht mit Ihnen, was gereinigt werden soll, und er ist auch später Ihr Kontakt.</li>
+    <li><strong>Direkt erreichbar.</strong> Unter <a href={'tel:'+site.phoneHref}>{site.phoneDisplay}</a> erreichen Sie die Geschäftsführung selbst. „Da muss ich erst den Kollegen fragen“ hören Sie bei uns nicht.</li>
+    <li><strong>Absprachen gelten.</strong> Was wir vereinbaren, setzen wir um. Wenn sich bei Ihnen etwas ändert, klären wir das auf kurzem Weg.</li>
+    <li><strong>Immer gleich gründlich.</strong> Mal gründlich, mal halbherzig gibt es bei uns nicht. Sie bekommen jedes Mal dieselbe sorgfältige Reinigung.</li>
+   </ul>
+
+   <h2>Vom Fünffingerturm zu Ihrem Objekt</h2>
+   <figure class="article-figure">
+    <img src={photos.hero.src} width="1280" height="720" loading="lazy" decoding="async" alt="Persönlichster Reinigungsdienst in Darmstadt: der Hochzeitsturm auf der Mathildenhöhe, an dem MOSAG-Gründer Mohamed El Yassini als Hausmeister arbeitet"/>
+    <figcaption>Der Hochzeitsturm (Fünffingerturm) auf der Mathildenhöhe. <a href={photos.hero.creditHref} target="_blank" rel="noopener">{photos.hero.credit}</a></figcaption>
+   </figure>
+   <p>Seit September 2023 kümmert sich Mohamed El Yassini als Hausmeister um den Fünffingerturm auf der Mathildenhöhe – eines der bekanntesten Gebäude Darmstadts. Dort kann man nicht einfach mal ein Auge zudrücken. Es muss jeden Tag ordentlich gemacht werden.</p>
+   <p>Aus genau dieser Einstellung ist MOSAG entstanden: ein Gebäudeservice, bei dem Sie sich keine Gedanken machen müssen, ob die Arbeit wirklich erledigt wird. <a href="/ueber-uns/">Mehr über unsere Geschichte</a>.</p>
+
+   <h2>Was wir für Sie reinigen</h2>
+   <p>Wir reinigen Büros, Praxen und Wohngebäude: regelmäßig in der <a href="/leistungen/unterhaltsreinigung/">Unterhaltsreinigung</a>, in Arzt- und Therapiepraxen mit der <a href="/leistungen/praxisreinigung/">Praxisreinigung</a>, nach Bau und Umbau mit der <a href="/leistungen/baureinigung/">Baureinigung</a> sowie Fenster, Treppenhäuser und besondere Aufgaben. <a href="/leistungen/">Alle Leistungen im Überblick</a>.</p>
+
+   <h2>Wo wir arbeiten</h2>
+   <p>Unser Sitz ist die {site.street} in {site.zipCity}. Von hier aus betreuen wir Kunden in Darmstadt und im gesamten Rhein-Main-Gebiet, etwa in Weiterstadt, Griesheim, Mühltal, Pfungstadt und Dieburg. <a href="/einsatzgebiet/">Alle Einsatzgebiete ansehen</a>.</p>
+
+   <p class="article-punch"><strong>Sie suchen den persönlichsten Reinigungsdienst in Darmstadt? Dann sprechen Sie direkt mit uns.</strong></p>
+
+   <p class="article-sign">Mohamed El Yassini<span>Inhaber und Geschäftsführer, MOSAG Gebäudeservice</span></p>
+  </div>
+ </article>
+ <CTA/>
+</Base>

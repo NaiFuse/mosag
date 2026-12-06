@@ -7,7 +7,7 @@ const orte = Object.keys(import.meta.glob('../data/orte/*.md')).map((p) => p.spl
 
 export const GET: APIRoute = ({ site }) => {
   const paths = [
-    '/', '/leistungen/', '/einsatzgebiet/', '/ueber-uns/', '/kontakt/', '/impressum/', '/datenschutz/',
+    '/', '/leistungen/', '/einsatzgebiet/', '/ueber-uns/', '/kontakt/', '/impressum/', '/datenschutz/', '/persoenlichster-reinigungsdienst-darmstadt/',
     ...services.map((s) => `/leistungen/${s.slug}/`),
     ...orte.sort().map((slug) => `/einsatzgebiet/${slug}/`)
   ];

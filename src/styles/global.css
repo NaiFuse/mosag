@@ -381,6 +381,15 @@ form .btn { justify-self: start; }
 .article p { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.7; color: #3D3D3D; margin: 0 0 1em; }
 .article p strong { color: var(--color-text); font-weight: 600; }
 .article-punch { margin-top: 1.6em !important; }
+.article ul { margin: 0 0 1.4em; padding-left: 1.2em; }
+.article li { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.7; color: #3D3D3D; margin-bottom: .5em; }
+.article li strong { color: var(--color-text); font-weight: 600; }
+.article-qw h1 { font-size: clamp(34px, 5vw, 72px); hyphens: manual; }
+.article-qw h2 { hyphens: manual; }
+.article-figure { margin: 0 0 1.4em; }
+.article-figure img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.article-figure figcaption { margin-top: 10px; font-size: 14px; color: var(--color-secondary); }
+.article-figure figcaption a { color: inherit; }
 .article-punch strong { font-size: clamp(22px, 2.2vw, 30px); line-height: 1.35; color: var(--color-primary) !important; }
 .article-sign { margin-top: clamp(40px, 5vw, 64px) !important; padding-top: 24px; border-top: 1px solid rgba(0,0,0,.12); color: var(--color-text) !important; font-weight: 600; display: grid; }
 .article-sign span { font-weight: 400; color: var(--color-secondary); font-size: .9em; }
