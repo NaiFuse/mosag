@@ -707,6 +707,9 @@ body:has(.contact-page) .site-header.is-scrolled { background: rgba(40, 100, 255
 body:has(.contact-page) .brand-dark { display: none; }
 body:has(.contact-page) .brand-light { display: block; }
 body:has(.contact-page) .header-cta { background: #fff; color: var(--color-primary); }
+body:has(.contact-page) .site-footer { background: var(--color-primary); border-top-color: rgba(255,255,255,.25); color: rgba(255,255,255,.8); }
+body:has(.contact-page) .site-footer strong, body:has(.contact-page) .footer-info > * + *::before { color: #fff; }
+body:has(.contact-page) .site-footer a:hover, body:has(.contact-page) .site-footer a:focus-visible { color: #fff; }
 .contact-page { padding-block: clamp(32px, 5vw, 80px) clamp(64px, 8vw, 128px); }
 .contact-stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 760px) minmax(0, 1fr); align-items: start; gap: clamp(24px, 3vw, 48px); }
 .contact-form { grid-column: 2; box-shadow: 0 30px 80px rgba(8, 20, 60, .18); }
