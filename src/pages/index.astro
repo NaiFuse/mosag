@@ -6,6 +6,12 @@ import Einzugsgebiet from '../components/Einzugsgebiet.astro';
 import {services,site,photos} from '../data/site';
 // Startseite zeigt nur diese 5 Leistungen (Kundenwunsch 2026-12-01); alle übrigen nur unter /leistungen/
 const homeServices = ['baureinigung','praxisreinigung','fensterreinigung','unterhaltsreinigung','sonderreinigung'].map(slug=>services.find(s=>s.slug===slug)!);
+// Eigene MOSAG-Fotos nur für die Leistungskarten auf der Startseite (Kundenwunsch 2026-12-09)
+const homePhotos: Record<string, typeof photos[string]> = {
+ ...photos,
+ praxisreinigung: { src: '/images/leistungen/praxisreinigung-mosag-home.webp', alt: 'MOSAG-Team desinfiziert Empfangstheke und Ultraschallgerät in einer Arztpraxis', note: 'Praxisreinigung' },
+ unterhaltsreinigung: { src: '/images/leistungen/unterhaltsreinigung-mosag-home.webp', alt: 'MOSAG-Team saugt Boden und wischt Fensterbank in einem Gewerbegebäude', note: 'Unterhaltsreinigung' }
+};
 
 const reasons = [
  { n: '01', title: 'Direkt vor Ort', text: 'Wir sind in Ihrer Nähe und betreuen Unternehmen im gesamten Rhein-Main-Gebiet.' },
@@ -48,7 +54,7 @@ const reasons = [
    <div class="card-grid">
     {homeServices.map(s=>(
      <a class="service-card" href={'/leistungen/'+s.slug+'/'}>
-      <Photo photo={photos[s.slug]} class="card-photo" />
+      <Photo photo={homePhotos[s.slug]} class="card-photo" />
       <h2>{s.name}</h2>
       <span class="card-link">Mehr erfahren <span aria-hidden="true">→</span></span>
      </a>
@@ -60,7 +66,7 @@ const reasons = [
       <span class="sl-n">0{i+1}</span>
       <span class="sl-name">{s.name}</span>
       <span class="sl-teaser">{s.teaser}</span>
-      <Photo photo={photos[s.slug]} class="sl-photo" />
+      <Photo photo={homePhotos[s.slug]} class="sl-photo" />
      </a></li>
     ))}
    </ol>
