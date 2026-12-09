@@ -208,6 +208,8 @@ h3 { font-size: var(--fs-h3); line-height: 1.1; letter-spacing: -0.02em; }
 .hero-bottom { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 48px; }
 .hero-bottom .btn-group { margin-right: clamp(0px, 8vw, 140px); }
 @media (max-width: 960px) { .hero-bottom .btn-group { margin-right: 0; } }
+@media (min-width: 961px) { .hero-bottom { flex-wrap: nowrap; } .hero-bottom .btn-group { flex-shrink: 0; } }
+.hero-cta { text-align: center; line-height: 1.25; }
 .hero-cta { min-height: clamp(64px, 5.6vw, 84px); padding: 20px clamp(36px, 4vw, 60px); font-size: clamp(19px, 1.7vw, 25px); border-radius: 24px; }
 .hero-credit { margin: 10px auto 0; text-align: right; font-size: 11px; line-height: 1.4; color: var(--color-secondary); opacity: .7; }
 .hero-credit a { text-decoration: none; }
