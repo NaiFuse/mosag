@@ -1,0 +1,234 @@
+---
+// Eigenes Einwilligungs-Banner (kein Drittanbieter, lädt nichts von außen).
+// Kategorien: notwendig (immer), statistik (Google Tag Manager + Google Analytics 4), extern (Google Maps).
+// Die Auswahl liegt im localStorage ("mosag-consent"). Ändert sich die Liste der Dienste, CONSENT_VERSION
+// erhöhen: dann wird erneut gefragt.
+//
+// Für andere Skripte:  window.mosagConsent.get('statistik' | 'extern')  → true/false
+//                      window.mosagConsent.open()                        → Einstellungen öffnen
+//                      document.addEventListener('mosag:consent', e => e.detail.statistik …)
+// Jedes Element mit data-consent-open öffnet die Einstellungen (z. B. Link im Footer).
+//
+// Google Tag Manager wird NUR nach Einwilligung in "statistik" geladen, und nur wenn site.gtmId gesetzt ist.
+// Dazu muss die CSP in vercel.json googletagmanager.com / google-analytics.com erlauben.
+import {site} from '../data/site';
+---
+<div class="cc-backdrop" data-cc hidden data-gtm-id={site.gtmId}>
+ <div class="cc-box" role="dialog" aria-modal="true" aria-labelledby="cc-title" aria-describedby="cc-text">
+  <button type="button" class="cc-close" data-cc-action="reject" aria-label="Schließen und ablehnen">×</button>
+
+  <div class="cc-view" data-cc-view="main">
+   <h2 id="cc-title" class="cc-title">Wir nutzen Cookies und andere Technologien.</h2>
+   <p id="cc-text" class="cc-text">Diese Seite nutzt einwilligungsbedürftige Cookies und Technologien von Drittunternehmen zur Integration bestimmter Funktionen. Wenn Sie hier einwilligen, werden diese Funktionen aktiviert. Nach der Einwilligung verarbeiten wir und die betroffenen Drittunternehmen Ihre personenbezogenen Daten für verschiedene Zwecke. Sie können Ihre Einwilligung jederzeit widerrufen oder Ihre Cookie-Einstellungen anpassen. Detaillierte Informationen zu Zweck, Rechtsgrundlagen und Drittunternehmen können Sie unserer unten verlinkten Datenschutzerklärung entnehmen.</p>
+   <div class="cc-actions">
+    <button type="button" class="btn cc-btn" data-cc-action="accept">Alles akzeptieren</button>
+    <button type="button" class="btn cc-btn" data-cc-action="reject">Ablehnen</button>
+   </div>
+  </div>
+
+  <div class="cc-view" data-cc-view="settings" hidden>
+   <h2 class="cc-title">Cookie-Einstellungen</h2>
+   <p class="cc-text">Wählen Sie, welche Dienste wir verwenden dürfen. Ihre Auswahl können Sie jederzeit über „Cookie-Einstellungen“ unten auf jeder Seite ändern.</p>
+   <div class="cc-groups">
+    <div class="cc-group">
+     <label class="cc-switch"><input type="checkbox" checked disabled/><span class="cc-slider" aria-hidden="true"></span><span class="cc-group-name">Notwendig</span><span class="cc-always">immer aktiv</span></label>
+     <p>Speichert Ihre Auswahl in diesem Fenster. Die Website und das Anfrageformular funktionieren ohne weitere Cookies.</p>
+    </div>
+    <div class="cc-group">
+     <label class="cc-switch"><input type="checkbox" name="statistik"/><span class="cc-slider" aria-hidden="true"></span><span class="cc-group-name">Auswertung und Statistik</span></label>
+     <p>Google Tag Manager, Google Analytics 4. Hilft uns zu verstehen, wie Besucher die Website nutzen. Anbieter: Google Ireland Limited.</p>
+    </div>
+    <div class="cc-group">
+     <label class="cc-switch"><input type="checkbox" name="extern"/><span class="cc-slider" aria-hidden="true"></span><span class="cc-group-name">Sonstige</span></label>
+     <p>Google Maps. Zeigt Karten direkt auf der Website an. Anbieter: Google Ireland Limited.</p>
+    </div>
+   </div>
+   <div class="cc-actions">
+    <button type="button" class="btn cc-btn" data-cc-action="save">Auswahl speichern</button>
+    <button type="button" class="btn cc-btn" data-cc-action="accept">Alles akzeptieren</button>
+   </div>
+  </div>
+
+  <div class="cc-footer">
+   <nav class="cc-links" aria-label="Rechtliches">
+    <a href="/impressum/">Impressum</a>
+    <a href="/datenschutz/">Datenschutz</a>
+    <button type="button" class="cc-link-btn" data-cc-action="settings">Einstellungen</button>
+   </nav>
+  </div>
+ </div>
+</div>
+
+<script>
+ type Consent = { v: number; statistik: boolean; extern: boolean; ts: string };
+ const CONSENT_VERSION = 1;
+ const KEY = 'mosag-consent';
+ const root = document.querySelector<HTMLElement>('[data-cc]')!;
+ const box = root.querySelector<HTMLElement>('.cc-box')!;
+ const views = { main: root.querySelector<HTMLElement>('[data-cc-view=main]')!, settings: root.querySelector<HTMLElement>('[data-cc-view=settings]')! };
+ const inputs = { statistik: root.querySelector<HTMLInputElement>('input[name=statistik]')!, extern: root.querySelector<HTMLInputElement>('input[name=extern]')! };
+ const gtmId = root.dataset.gtmId || '';
+ let lastFocus: Element | null = null;
+
+ const read = (): Consent | null => {
+  try {
+   const c = JSON.parse(localStorage.getItem(KEY) || 'null');
+   return c && c.v === CONSENT_VERSION ? c : null;
+  } catch { return null; }
+ };
+ let current = read();
+
+ // Google Tag Manager erst nach Einwilligung laden (Consent Mode v2: nur Analyse, keine Werbung)
+ const w = window as unknown as { dataLayer: unknown[]; gtag?: (...a: unknown[]) => void; mosagConsent?: unknown };
+ let gtmLoaded = false;
+ function loadGtm() {
+  if (gtmLoaded || !/^GTM-[A-Z0-9]+$/.test(gtmId)) return;
+  gtmLoaded = true;
+  w.dataLayer = w.dataLayer || [];
+  w.gtag = function () { w.dataLayer.push(arguments); };
+  w.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+  document.head.appendChild(s);
+ }
+
+ // Analytics-Cookies beim Widerruf entfernen
+ function clearAnalyticsCookies() {
+  const host = location.hostname;
+  const domains = ['', host, '.' + host, '.' + host.split('.').slice(-2).join('.')];
+  document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => /^(_ga|_gid|_gat)/.test(n)).forEach((n) => {
+   domains.forEach((d) => { document.cookie = `${n}=; Max-Age=0; path=/${d ? '; domain=' + d : ''}`; });
+  });
+ }
+
+ function apply(c: Consent) {
+  if (c.statistik) loadGtm();
+  document.dispatchEvent(new CustomEvent('mosag:consent', { detail: { statistik: c.statistik, extern: c.extern } }));
+ }
+
+ function save(statistik: boolean, extern: boolean) {
+  const revoked = !!current?.statistik && !statistik;
+  current = { v: CONSENT_VERSION, statistik, extern, ts: new Date().toISOString() };
+  try { localStorage.setItem(KEY, JSON.stringify(current)); } catch { /* privater Modus: Auswahl gilt nur für diese Seite */ }
+  close();
+  if (revoked) { clearAnalyticsCookies(); location.reload(); return; }
+  apply(current);
+ }
+
+ function show(view: 'main' | 'settings') {
+  views.main.hidden = view !== 'main';
+  views.settings.hidden = view !== 'settings';
+  if (view === 'settings') {
+   inputs.statistik.checked = !!current?.statistik;
+   inputs.extern.checked = !!current?.extern;
+  }
+ }
+
+ function open(view: 'main' | 'settings' = 'main') {
+  if (root.hidden) lastFocus = document.activeElement;
+  show(view);
+  root.hidden = false;
+  (box.querySelector<HTMLElement>(view === 'main' ? '[data-cc-view=main] .cc-btn' : '[data-cc-view=settings] input:not([disabled])'))?.focus();
+ }
+
+ function close() {
+  root.hidden = true;
+  if (lastFocus instanceof HTMLElement) lastFocus.focus();
+  lastFocus = null;
+ }
+
+ root.addEventListener('click', (e) => {
+  const action = (e.target as HTMLElement).closest<HTMLElement>('[data-cc-action]')?.dataset.ccAction;
+  if (action === 'accept') save(true, true);
+  else if (action === 'reject') save(false, false);
+  else if (action === 'save') save(inputs.statistik.checked, inputs.extern.checked);
+  else if (action === 'settings') open('settings');
+ });
+
+ // Fokus im Dialog halten
+ root.addEventListener('keydown', (e) => {
+  if (e.key !== 'Tab') return;
+  const items = [...box.querySelectorAll<HTMLElement>('button, a[href], input:not([disabled])')].filter((el) => el.offsetParent !== null);
+  if (!items.length) return;
+  const first = items[0], last = items[items.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+ });
+
+ document.addEventListener('click', (e) => {
+  const trigger = (e.target as HTMLElement).closest('[data-consent-open]');
+  if (trigger) { e.preventDefault(); open('settings'); }
+ });
+
+ w.mosagConsent = {
+  get: (cat: 'statistik' | 'extern') => !!current?.[cat],
+  open: () => open('settings'),
+ };
+
+ if (current) apply(current);
+ // Auf Impressum und Datenschutz nicht automatisch öffnen, damit beide ohne Entscheidung lesbar bleiben
+ else if (!/^\/(impressum|datenschutz)\/?$/.test(location.pathname)) open('main');
+</script>
+
+<style>
+ .cc-backdrop[hidden] { display: none; }
+ .cc-backdrop {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 16px;
+  background: rgba(8, 10, 14, .45);
+ }
+ .cc-box {
+  position: relative;
+  width: min(100%, 760px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  padding: clamp(28px, 4vw, 44px) clamp(22px, 4vw, 44px) 22px;
+  background: #F2F6FF;
+  color: var(--color-text);
+  border-radius: 24px;
+  box-shadow: 0 24px 64px rgba(8, 10, 14, .25);
+ }
+ .cc-close {
+  position: absolute; top: 14px; right: 16px;
+  width: 40px; height: 40px;
+  border: 0; border-radius: 50%;
+  background: transparent; color: var(--color-text);
+  font: 600 28px/1 var(--font);
+  cursor: pointer;
+ }
+ .cc-close:hover { background: rgba(40, 100, 255, .1); }
+ .cc-title { margin: 0 40px 16px 0; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; letter-spacing: -.01em; }
+ .cc-text { margin: 0; font-size: 16px; line-height: 1.6; color: #333; }
+ .cc-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 24px; margin: 28px 0 22px; }
+ /* Beide Entscheidungen gleich gewichtet */
+ .cc-btn { min-width: 220px; background: var(--color-primary); color: #fff; text-transform: uppercase; letter-spacing: .04em; font-weight: 700; }
+ .cc-btn:hover { background: var(--color-primary-hover); }
+ .cc-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+ .cc-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; font-size: 14px; }
+ .cc-links > * + *::before { content: '|'; margin: 0 12px; color: #9DB4E8; text-decoration: none; display: inline-block; }
+ .cc-links a, .cc-link-btn { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
+ .cc-link-btn { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
+ .cc-groups { display: grid; gap: 14px; margin-top: 22px; }
+ .cc-group { padding: 16px 18px; background: #fff; border-radius: 16px; }
+ .cc-group p { margin: 8px 0 0 58px; font-size: 14px; line-height: 1.5; color: #555; }
+ .cc-switch { display: flex; align-items: center; gap: 14px; cursor: pointer; font-weight: 600; }
+ .cc-switch input { position: absolute; opacity: 0; width: 44px; height: 26px; margin: 0; cursor: pointer; }
+ .cc-slider { position: relative; flex: none; width: 44px; height: 26px; border-radius: 13px; background: #C9CED8; transition: background .2s; }
+ .cc-slider::after { content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform .2s; }
+ .cc-switch input:checked + .cc-slider { background: var(--color-primary); }
+ .cc-switch input:checked + .cc-slider::after { transform: translateX(18px); }
+ .cc-switch input:disabled + .cc-slider { opacity: .55; }
+ .cc-switch input:focus-visible + .cc-slider { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+ .cc-always { margin-left: auto; font-size: 13px; font-weight: 500; color: var(--color-secondary); }
+ @media (max-width: 560px) {
+  .cc-backdrop { align-items: flex-end; padding: 0; }
+  .cc-box { border-radius: 24px 24px 0 0; max-height: 92dvh; }
+  .cc-btn { width: 100%; min-width: 0; }
+  .cc-actions { gap: 10px; }
+  .cc-group p { margin-left: 0; }
+ }
+ @media (prefers-reduced-motion: reduce) { .cc-slider, .cc-slider::after { transition: none; } }
+</style>

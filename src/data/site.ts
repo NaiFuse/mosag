@@ -3,7 +3,9 @@ export const site = {
  owner: 'Mohamed El Yassini', contactName: 'M. El Yassini',
  phoneDisplay: '+49 172 3103033', phoneHref: '+491723103033',
  email: 'm.elyassini@gmx.net', street: 'Moltkestraße 10', zipCity: '64295 Darmstadt',
- region: 'Rhein-Main-Gebiet', domain: 'mosag-gebaeudeservice.de'
+ region: 'Rhein-Main-Gebiet', domain: 'mosag-gebaeudeservice.de',
+ // Google-Tag-Manager-Container (z. B. 'GTM-ABC1234'). Leer = kein GTM. Wird nur nach Einwilligung geladen (CookieConsent.astro).
+ gtmId: ''
 };
 export const services = [
  {slug:'unterhaltsreinigung',name:'Unterhaltsreinigung',seoTitle:'Beste Unterhaltsreinigung in Darmstadt – Büroreinigung, Sanitärreinigung & Reinigung von Gemeinschaftsflächen für Unternehmen in Ihrer Nähe',icon:'✦',teaser:'Saubere Arbeitswelten, die im Alltag überzeugen.',intro:'Regelmäßige Reinigung von Büro-, Geschäfts- und Gemeinschaftsflächen – abgestimmt auf Nutzungszeiten und Anforderungen.',items:['Büro- und Arbeitsbereiche','Sanitär- und Gemeinschaftsflächen','Laufende Pflege stark frequentierter Bereiche']},
