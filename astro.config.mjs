@@ -68,7 +68,7 @@ function sectionizeArticles() {
 export default defineConfig({
   site: 'https://mosag-gebaeudeservice.de',
   output: 'static',
-  // Skripte immer als eigene Datei ausgeben: die CSP (public/_headers) erlaubt nur script-src 'self', keine Inline-Skripte
+  // Skripte immer als eigene Datei ausgeben: die CSP (vercel.json) erlaubt nur script-src 'self', keine Inline-Skripte
   vite: { build: { assetsInlineLimit: 0 } },
   markdown: { rehypePlugins: [unlinkMissingTowns, hidePlaceholders, sectionizeArticles] }
 });

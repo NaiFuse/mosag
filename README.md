@@ -28,17 +28,22 @@ Den **Inhalt** dieses entpackten Ordners in das private Repository `mosag-websit
 Zentral in `src/data/site.ts` ändern. Die Leistungsseiten werden aus dieser Datei erzeugt.
 
 ## Kontaktformular – wichtig
-Das Formular nutzt HTML-Attribute für **Netlify Forms**. Es versendet **lokal und auf anderen Hostern nicht automatisch E-Mails**. Für den echten Betrieb:
-1. Vor Veröffentlichung Netlify als Hosting-Anbieter bewusst auswählen und Datenschutzfolgen prüfen. (Cloudflare Pages unterstützt Netlify Forms nicht.)
-2. In Netlify eine neue Site mit dem privaten GitHub-Repository verbinden, Build command `npm run build`, Publish directory `dist`.
-3. Forms-Erkennung aktivieren/prüfen; einen Build auslösen.
-4. Im Netlify-Dashboard E-Mail-Benachrichtigungen für `m.elyassini@gmx.net` einrichten.
-5. Mit echten Testnachrichten Versand, Spam-Schutz, Datenschutz und Zustellbarkeit testen.
-6. Netlify-Tarif-/Nutzungslimits beachten. Bei anderer Hostingwahl Formularverarbeitung ersetzen.
+Gehostet wird bei **Vercel**. Das Formular `mosag-kontakt` (`src/components/ContactForm.astro`) schickt an die Vercel-Funktion `api/kontakt.js`. Sie prüft die Pflichtfelder und den Honeypot und versendet die Anfrage per **SMTP über das eigene Postfach** als E-Mail (Antworten gehen per Reply-To direkt an den Absender). Es gibt keinen Drittanbieter-Formulardienst, und Einsendungen werden nirgends gespeichert außer im Postfach.
 
-Es gibt ein Formular: `mosag-kontakt` (`src/components/ContactForm.astro`). Es steckt im CTA-Block am Ende jeder Seite (`#anfrage`) und auf `/kontakt/`. Felder: Name, Firma, E-Mail, Leistungen (Mehrfachauswahl), „Auf was sollen wir achten?“. Nach dem Absenden geht es auf `/danke/`. Der frühere Fragen-Flow `/apply/` ist entfernt und leitet per `public/_redirects` auf `/kontakt/#anfrage` weiter.
+Einrichtung in Vercel → Project → Settings → Environment Variables (Production), danach neu deployen:
 
-Die Formular-Dankeseite ist kein Nachweis, dass eine E-Mail erfolgreich zugestellt wurde. Bei Netlify Forms werden Einsendungen im Dashboard gespeichert und können Benachrichtigungen auslösen.
+| Variable | Beispiel |
+|---|---|
+| `SMTP_HOST` | Server des Mailanbieters, z. B. `mail.gmx.net` |
+| `SMTP_PORT` | `587` (STARTTLS) oder `465` (SSL) |
+| `SMTP_USER` | Login des Postfachs |
+| `SMTP_PASS` | Passwort bzw. App-Passwort |
+| `MAIL_TO` | Empfänger der Anfragen |
+| `MAIL_FROM` | optional, Absenderadresse (Standard: `SMTP_USER`; muss beim Anbieter erlaubt sein) |
+
+Danach mit einer echten Testanfrage prüfen (auch Spam-Ordner). Fehlen die Variablen, zeigt das Formular die Fehlermeldung mit Telefonnummer.
+
+Das Formular steckt im CTA-Block am Ende jeder Seite (`#anfrage`) und auf `/kontakt/`. Mit JavaScript erscheint die Bestätigung auf der Seite, ohne JavaScript geht es nach dem Versand auf `/danke/`. Der frühere Fragen-Flow `/apply/` leitet per `vercel.json` auf `/kontakt/#anfrage` weiter.
 
 ## Domain
 Die gewünschte Domain ist `mosag-gebaeudeservice.de`. Die Verfügbarkeit wurde **nicht** geprüft. Canonical URL und robots.txt sind darauf vorbereitet. Vor tatsächlichem Start prüfen.
@@ -50,4 +55,4 @@ Die gewünschte Domain ist `mosag-gebaeudeservice.de`. Die Verfügbarkeit wurde 
 Metatitel und -beschreibungen sind hinterlegt. Sitemap kann vor Veröffentlichung per Astro-Sitemap-Integration ergänzt werden; aktuell ist noch keine Sitemap eingebunden.
 
 ## Sicherheit
-Siehe `SECURITY.md`. Sicherheitsheader in `public/_headers` gelten bei unterstützten Hostern wie Netlify und Cloudflare Pages; ihre tatsächliche Auslieferung muss geprüft werden.
+Siehe `SECURITY.md`. Sicherheitsheader (inkl. CSP) und Weiterleitungen stehen in `vercel.json`. Wenn Google Tag Manager/Analytics eingebunden werden, muss die CSP um deren Domains erweitert werden.

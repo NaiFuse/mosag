@@ -1,13 +1,12 @@
 ---
-// Einziges Anfrageformular der Website (auf /kontakt/). Backend: Netlify Forms "mosag-kontakt".
+// Einziges Anfrageformular der Website (auf /kontakt/). Backend: Vercel-Funktion api/kontakt.js (Versand per SMTP).
 // Mit JavaScript: Versand per fetch, Bestätigung auf derselben Seite, Conversion-Event nur bei Erfolg
 // (dataLayer "generate_lead" + DOM-Event "mosag:lead"). Ohne JavaScript: normaler Versand, dann /danke/.
 // ?leistung=<slug> in der URL wählt die Leistung vor; "quelle" enthält die Seite, von der der Besucher kam.
 import {services, site} from '../data/site';
 const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug: 'sonstiges', name: 'Etwas anderes' }];
 ---
-<form class="inquiry-form" name="mosag-kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/danke/" data-contact-form>
- <input type="hidden" name="form-name" value="mosag-kontakt"/>
+<form class="inquiry-form" name="mosag-kontakt" method="POST" action="/api/kontakt" data-contact-form>
  <input type="hidden" name="quelle" value=""/>
  <p class="hidden-field"><label>Dieses Feld nicht ausfüllen <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
  <div class="form-row">
@@ -59,7 +58,7 @@ const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug:
    form.setAttribute('aria-busy', 'true');
    try {
     const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString();
-    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    const res = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' }, body });
     if (!res.ok) throw new Error(String(res.status));
     const leistungen = [...form.querySelectorAll<HTMLInputElement>('input[name=leistungen]:checked')].map((i) => i.value);
     form.hidden = true;
