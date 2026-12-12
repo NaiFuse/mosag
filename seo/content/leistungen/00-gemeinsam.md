@@ -25,7 +25,7 @@ Gilt übergreifend für alle fünf Dienstleistungsseiten. Mit der bereits vorhan
   "url": "BASE_URL/",
   "description": "Inhabergeführter Gebäudeservice aus Darmstadt für Unternehmen, Hausverwaltungen und Gewerbeimmobilien im Rhein-Main-Gebiet.",
   "telephone": "+491723103033",
-  "email": "m.elyassini@gmx.net",
+  "email": "info@mosag-gebaeudeservice.de",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Moltkestraße 10",

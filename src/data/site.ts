@@ -2,7 +2,7 @@ export const site = {
  name: 'MOSAG', fullName: "Mo's Sauberer Authentischer Gebäudeservice",
  owner: 'Mohamed El Yassini', contactName: 'M. El Yassini',
  phoneDisplay: '+49 172 3103033', phoneHref: '+491723103033',
- email: 'm.elyassini@gmx.net', street: 'Moltkestraße 10', zipCity: '64295 Darmstadt',
+ email: 'info@mosag-gebaeudeservice.de', street: 'Moltkestraße 10', zipCity: '64295 Darmstadt',
  region: 'Rhein-Main-Gebiet', domain: 'mosag-gebaeudeservice.de',
  // Google-Tag-Manager-Container (z. B. 'GTM-ABC1234'). Leer = kein GTM. Wird nur nach Einwilligung geladen (CookieConsent.astro).
  gtmId: ''

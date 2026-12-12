@@ -140,3 +140,4 @@ Offen: In Vercel die SMTP-Umgebungsvariablen (siehe README) setzen und eine echt
 
 Offen: GTM-Container-ID in `src/data/site.ts` (`gtmId`) eintragen und CSP in `vercel.json` für googletagmanager.com/google-analytics.com erweitern. Google Maps später nur nach Einwilligung „extern“ laden (`window.mosagConsent.get('extern')`).
 | / | Hero-Einleitung: Zusatz „– persönlich betreut vom Geschäftsführer“ entfernt, endet jetzt mit „… Einrichtungen im gesamten Rhein-Main-Gebiet.“ | 2026-12-12 | Nutzerentscheidung |
+| alle Seiten | E-Mail-Adresse seitenweit auf info@mosag-gebaeudeservice.de umgestellt (vorher m.elyassini@gmx.net): Footer, Kontaktseite, LocalBusiness-Schema. Gleiche Adresse wie im geprüften Impressum | 2026-12-12 | NAP-Konsistenz |
