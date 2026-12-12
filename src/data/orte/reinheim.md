@@ -169,6 +169,10 @@ Bei einer Sonderreinigung besprechen wir den konkreten Anlass, besichtigen das O
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Reinheim sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Reinheim
+
+Für Büros mit festen Reinigungskräften bieten wir in Reinheim eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Warum MOSAG Gebäudeservice für Ihre Immobilie in Reinheim?
 
 Die beste Reinigungsfirma für Ihr Gebäude ist nicht zwangsläufig die größte oder günstigste. Entscheidend ist, dass Sie sich auf die vereinbarte Leistung verlassen können.

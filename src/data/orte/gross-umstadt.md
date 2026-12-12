@@ -120,6 +120,10 @@ Bei einer individuellen Objektbesichtigung klären wir, welche Arbeiten erforder
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Groß-Umstadt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Groß-Umstadt
+
+Für Büros mit festen Reinigungskräften bieten wir in Groß-Umstadt eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Warum Unternehmen und Hausverwaltungen MOSAG wählen können
 
 Eine gute Gebäudereinigung erkennen Sie nicht daran, wie sauber Ihr Gebäude nach dem ersten Termin aussieht. Entscheidend ist, wie es nach Wochen und Monaten regelmäßiger Betreuung aussieht.

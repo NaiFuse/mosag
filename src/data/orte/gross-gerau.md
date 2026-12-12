@@ -144,6 +144,10 @@ Bei einer Sonderreinigung betrachten wir die konkrete Situation Ihres Objekts. N
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Groß-Gerau sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Groß-Gerau
+
+Für Büros mit festen Reinigungskräften bieten wir in Groß-Gerau eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Gebäudeservice für Groß-Gerau und seine Stadtteile
 
 Unser Standort in Darmstadt liegt rund 13 Kilometer Luftlinie von Groß-Gerau entfernt. Anfragen aus der Kernstadt und allen vier weiteren Stadtteilen prüfen wir individuell.

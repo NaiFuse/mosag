@@ -155,6 +155,10 @@ Für solche Situationen bieten wir individuell abgestimmte Sonderreinigungen an.
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Groß-Zimmern sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Groß-Zimmern
+
+Für Büros mit festen Reinigungskräften bieten wir in Groß-Zimmern eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Warum MOSAG für Ihr Objekt die richtige Wahl sein kann
 
 Eine gute Reinigungsfirma erkennen Sie nicht nur an einem sauberen Gebäude unmittelbar nach der ersten Reinigung. Entscheidend ist, wie Ihr Gebäude langfristig gepflegt wird und wie die Zusammenarbeit im Alltag funktioniert.

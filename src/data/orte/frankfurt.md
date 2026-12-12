@@ -135,6 +135,10 @@ Nach individueller Objektbesichtigung stimmen wir die notwendigen Arbeiten ab un
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Frankfurt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Frankfurt
+
+Für Büros mit festen Reinigungskräften bieten wir in Frankfurt eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## In welchen Frankfurter Stadtteilen ist MOSAG tätig?
 
 Unser Einsatzgebiet umfasst Frankfurt am Main nach individueller Abstimmung. Dabei berücksichtigen wir die Lage, Zugänglichkeit und Anforderungen Ihres Objekts.

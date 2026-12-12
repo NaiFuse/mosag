@@ -193,6 +193,10 @@ Nach einer individuellen Objektbesichtigung erstellen wir ein Angebot für den b
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Weiterstadt sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Weiterstadt
+
+Für Büros mit festen Reinigungskräften bieten wir in Weiterstadt eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Gebäudereinigung für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen
 
 Je nachdem, wie Sie Ihre Immobilie nutzen, unterscheiden sich Ihre Anforderungen an einen Gebäudeservice.

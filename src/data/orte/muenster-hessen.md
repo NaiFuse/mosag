@@ -144,6 +144,10 @@ Eine Objektbesichtigung kann dabei helfen, den tatsächlichen Aufwand besser ein
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Münster sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Münster
+
+Für Büros mit festen Reinigungskräften bieten wir in Münster eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Warum sich MOSAG für Ihr Objekt in Münster lohnt
 
 Eine gute Gebäudereinigung erkennen Sie nicht nur daran, wie sauber Ihr Gebäude nach dem ersten Termin ist. Entscheidend ist, wie es bei den folgenden Reinigungsterminen aussieht.

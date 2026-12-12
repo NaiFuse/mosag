@@ -126,6 +126,10 @@ Bei besonderen Reinigungsanforderungen besichtigen wir Ihr Objekt nach individue
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Mainz sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Mainz
+
+Für Büros mit festen Reinigungskräften bieten wir in Mainz eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Gebäudereinigung in allen 15 Mainzer Stadtteilen anfragen
 
 Von der Innenstadt bis zu den äußeren Stadtteilen können Sie Ihre Immobilie bei MOSAG zur Betreuung anfragen. Ob Ihre konkrete Adresse in unserem Einsatzgebiet liegt, klären wir gemeinsam.

@@ -153,6 +153,10 @@ Nach einer Objektbesichtigung besprechen wir mit Ihnen, welche Arbeiten erforder
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Mühltal sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Mühltal
+
+Für Büros mit festen Reinigungskräften bieten wir in Mühltal eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Was MOSAG von anderen Reinigungsfirmen unterscheidet
 
 Eine gute Gebäudereinigung erkennen Sie nicht nur daran, wie sauber Ihr Gebäude nach dem ersten Termin ist. Entscheidend ist, ob die Qualität auch bei den folgenden Terminen stimmt.

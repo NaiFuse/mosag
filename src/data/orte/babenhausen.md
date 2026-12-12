@@ -151,6 +151,10 @@ Bei Bedarf vereinbaren wir eine individuelle Objektbesichtigung und erstellen ei
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Babenhausen sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Babenhausen
+
+Für Büros mit festen Reinigungskräften bieten wir in Babenhausen eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen
 
 Jede Immobilie stellt andere Anforderungen. Die folgenden typischen Situationen zeigen, wie sich unsere Leistungen in Babenhausen einsetzen lassen.

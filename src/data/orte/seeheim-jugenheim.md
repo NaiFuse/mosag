@@ -140,6 +140,10 @@ Sie erhalten ein Angebot, das auf den konkreten Anlass und den vereinbarten Leis
 
 Nach Neubau, Umbau oder Renovierung übernehmen wir die [Baureinigung](/leistungen/baureinigung/), damit Ihre Räume in Seeheim-Jugenheim sauber übergeben und bezogen werden können. Für Arzt-, Zahnarzt- und Therapiepraxen bieten wir eine regelmäßige [Praxisreinigung](/leistungen/praxisreinigung/) an – abgestimmt auf Ihre Sprechzeiten und Hygienevorgaben.
 
+### Büro-, Gastronomie-, Industrie- und Umzugsreinigung in Seeheim-Jugenheim
+
+Für Büros mit festen Reinigungskräften bieten wir in Seeheim-Jugenheim eine eigene [Büroreinigung](/leistungen/bueroreinigung/) an, auf Wunsch auch außerhalb Ihrer Bürozeiten. Restaurants, Cafés und Kantinen reinigen wir mit unserer [Gastronomiereinigung](/leistungen/gastronomiereinigung/) nach Betriebsschluss, Produktions- und Lagerhallen mit unserer [Industriereinigung](/leistungen/industriereinigung/). Steht ein Auszug oder Mieterwechsel an, übernehmen wir die [Umzugsreinigung](/leistungen/umzugsreinigung/) passend zur Schlüsselübergabe.
+
 ## Gebäudereinigung in Seeheim-Jugenheim und seinen sieben Ortslagen
 
 Unser Einsatzgebiet berücksichtigt sowohl die größeren Ortsteile entlang der Bergstraße als auch die kleineren Ortslagen Richtung Odenwald. Ob wir Ihre konkrete Adresse betreuen können, stimmen wir persönlich mit Ihnen ab.
