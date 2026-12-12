@@ -1,4 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';import {site,services,photos} from '../data/site';
+// Impressum-Text rechtlich geprüft (Stand 2026-12-12) – Wortlaut nicht ändern. Bildnachweise darunter sind Lizenzpflicht (CC BY / CC BY-SA).
 ---
-<Base title="Impressum" description="Impressum von MOSAG Gebäudeservice, Geschäftsführer Mohamed El Yassini, Moltkestraße 10, 64295 Darmstadt."><section class="page-hero compact"><div class="container"><p class="eyebrow">RECHTLICHES</p><h1>Impressum</h1></div></section><section class="section"><div class="container legal"><h2>Angaben gemäß § 5 DDG</h2><p><strong>MOSAG Gebäudeservice</strong><br/>Geschäftsführer: {site.owner}<br/>{site.street}<br/>{site.zipCity}<br/>Deutschland</p><h2>Kontakt</h2><p>Telefon: <a href={'tel:'+site.phoneHref}>{site.phoneDisplay}</a><br/>E-Mail: <a href={'mailto:'+site.email}>{site.email}</a></p><h2 id="bildnachweise">Bildnachweise</h2><ul>{[photos.hero, ...services.map(s=>photos[s.slug])].filter(p=>p.src && p.credit).map(p=><li>{p.note}: <a href={p.creditHref} target="_blank" rel="noopener">{p.credit.replace(/^Foto: /,'')}</a> (Wikimedia Commons)</li>)}</ul></div></section></Base>
+<Base title="Impressum" description="Impressum von MOSAG Gebäudeservice, Geschäftsführer Mohamed El Yassini, Moltkestraße 10, 64295 Darmstadt."><section class="page-hero compact"><div class="container"><p class="eyebrow">RECHTLICHES</p><h1>Impressum</h1></div></section><section class="section"><div class="container legal">
+<p>Mohamed El Yassini<br/>Geschäftsführer<br/>Moltkestraße 10<br/>64295 Darmstadt</p>
+<h2>Kontakt</h2>
+<p>Telefon: <a href={'tel:'+site.phoneHref}>+49 172 3103033</a><br/>E-Mail: <a href="mailto:info@mosag-gebaeudeservice.de">info@mosag-gebaeudeservice.de</a></p>
+<h2>Redaktionell verantwortlich</h2>
+<p>Geschäftsführer: Mohamed El Yassini</p>
+<h2>Verbraucher&shy;streit&shy;beilegung/Universal&shy;schlichtungs&shy;stelle</h2>
+<p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h2 id="bildnachweise">Bildnachweise</h2><ul>{[photos.hero, ...services.map(s=>photos[s.slug])].filter(p=>p.src && p.credit).map(p=><li>{p.note}: <a href={p.creditHref} target="_blank" rel="noopener">{p.credit.replace(/^Foto: /,'')}</a> (Wikimedia Commons)</li>)}</ul>
+</div></section></Base>
