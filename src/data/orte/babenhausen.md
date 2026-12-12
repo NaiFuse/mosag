@@ -123,7 +123,7 @@ Schnee, Frost und Glätte können den Zugang zu Wohn- und Gewerbeimmobilien ersc
 
 Für Ihren Winterdienst stimmen wir die betreffenden Flächen und die saisonale Einsatzplanung mit Ihnen ab. Eine Dokumentation der Einsätze kann ebenfalls vereinbart werden.
 
-Welche Räum- und Streupflichten für Ihr Grundstück gelten, sollte anhand der örtlichen Vorschriften geprüft werden. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihr Grundstück gelten, sollte anhand der örtlichen Vorschriften geprüft werden.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

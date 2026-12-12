@@ -56,8 +56,6 @@ Deshalb gehören Handläufe und vereinbarte Kontaktflächen bei MOSAG zum Leistu
 
 Welche weiteren Flächen berücksichtigt werden sollen, halten wir gemeinsam im Angebot fest.
 
-[BESTÄTIGEN: Reinigung von Briefkastenanlagen, Aufzügen, Fensterbänken, Lichtschaltern, Haustürverglasungen und Kellergängen als mögliche Zusatzleistungen.]
-
 ## Treppenhausreinigung für Hausverwaltungen und Eigentümer
 
 Nicht jedes Gebäude stellt dieselben Anforderungen an eine Reinigungsfirma. Ein Mehrfamilienhaus mit wenigen Wohneinheiten wird anders genutzt als ein Bürogebäude mit regelmäßigem Besucherverkehr.
@@ -141,15 +139,13 @@ Deshalb ist ein individuelles Angebot aussagekräftiger als ein pauschaler Preis
 | Art der Oberflächen            | Unterschiedliche Materialien erfordern unterschiedliche Pflege |
 | Verschmutzungsgrad             | Stärker beanspruchte Gebäude können mehr Aufwand verursachen   |
 
-[BESTÄTIGEN: typische monatliche Kosten für die wöchentliche Treppenhausreinigung eines kleinen, mittleren und größeren Mehrfamilienhauses.]
-
 Wichtig beim Preisvergleich: Achten Sie nicht ausschließlich auf den monatlichen Gesamtbetrag. Zwei Angebote können auf den ersten Blick ähnlich aussehen, obwohl sie unterschiedliche Leistungen enthalten.
 
 Vergleichen Sie deshalb immer den konkreten Leistungsumfang und die Anzahl der vorgesehenen Reinigungstermine.
 
 ### Können die Kosten der Treppenhausreinigung über die Nebenkosten abgerechnet werden?
 
-Kosten für die regelmäßige Reinigung gemeinschaftlich genutzter Gebäudeflächen können unter bestimmten Voraussetzungen zu den umlagefähigen Betriebskosten gehören. Maßgeblich sind unter anderem die mietvertraglichen Vereinbarungen und die geltenden gesetzlichen Regelungen. [RECHTLICH PRÜFEN]
+Kosten für die regelmäßige Reinigung gemeinschaftlich genutzter Gebäudeflächen können unter bestimmten Voraussetzungen zu den umlagefähigen Betriebskosten gehören. Maßgeblich sind unter anderem die mietvertraglichen Vereinbarungen und die geltenden gesetzlichen Regelungen.
 
 Für Hausverwaltungen empfiehlt es sich daher, auf einen nachvollziehbaren Leistungsumfang und eine transparente Kostenaufstellung zu achten.
 
@@ -278,7 +274,7 @@ Für viele Mehrfamilienhäuser ist eine wöchentliche Reinigung ein sinnvoller A
 
 ### Ist die Treppenhausreinigung in den Nebenkosten enthalten?
 
-Unter bestimmten Voraussetzungen können die Kosten der regelmäßigen Treppenhausreinigung über die Betriebskosten auf Mieter umgelegt werden. Ob das im Einzelfall möglich ist, hängt insbesondere von den vertraglichen und gesetzlichen Rahmenbedingungen ab. [RECHTLICH PRÜFEN]
+Unter bestimmten Voraussetzungen können die Kosten der regelmäßigen Treppenhausreinigung über die Betriebskosten auf Mieter umgelegt werden. Ob das im Einzelfall möglich ist, hängt insbesondere von den vertraglichen und gesetzlichen Rahmenbedingungen ab.
 
 ### Übernimmt MOSAG die Treppenhausreinigung für Hausverwaltungen mit mehreren Objekten?
 

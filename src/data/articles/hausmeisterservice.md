@@ -293,15 +293,13 @@ Ja. Wir unterstützen Hausverwaltungen bei der regelmäßigen Objektbetreuung, d
 
 Solche Arbeiten sind nicht automatisch Bestandteil unseres Hausmeisterservices. Unser bestätigter Leistungsumfang konzentriert sich auf Objektkontrollen, Pflegeaufgaben und die Koordination vereinbarter Serviceaufgaben.
 
-[BESTÄTIGEN: Ob und welche kleineren Reparaturen oder technischen Tätigkeiten zusätzlich angeboten werden.]
-
 ### Kann ich mehrere Immobilien betreuen lassen?
 
 Wenn Sie mehrere Immobilien verwalten, können Sie uns die jeweiligen Standorte und Anforderungen mitteilen. Anschließend besprechen wir gemeinsam, welche Objekte betreut werden können und welcher Leistungsumfang für die einzelnen Gebäude sinnvoll ist.
 
 ### Können Hausmeisterkosten auf Mieter umgelegt werden?
 
-Unter bestimmten Voraussetzungen können einzelne Hausmeisterkosten als Betriebskosten berücksichtigt werden. Das hängt unter anderem von den vertraglichen Vereinbarungen und der Art der ausgeführten Tätigkeiten ab. Nicht sämtliche Hausmeisterleistungen sind automatisch umlagefähig. [RECHTLICH PRÜFEN]
+Unter bestimmten Voraussetzungen können einzelne Hausmeisterkosten als Betriebskosten berücksichtigt werden. Das hängt unter anderem von den vertraglichen Vereinbarungen und der Art der ausgeführten Tätigkeiten ab. Nicht sämtliche Hausmeisterleistungen sind automatisch umlagefähig.
 
 ### Benötige ich einen Vertrag für den Hausmeisterservice?
 

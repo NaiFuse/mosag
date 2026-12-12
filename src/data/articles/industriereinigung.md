@@ -52,8 +52,6 @@ Durch Warenbewegungen, Arbeitsprozesse und den täglichen Personenverkehr sammel
 
 Bei der Hallenreinigung entfernen wir diese Verschmutzungen von den vereinbarten, zugänglichen Flächen. Welche Reinigungsverfahren dafür geeignet sind, hängt unter anderem vom Bodenbelag und der Art der Verschmutzung ab.
 
-[BESTÄTIGEN: Einsatz von Scheuersaugmaschinen, Kehrmaschinen und weiteren Geräten zur maschinellen Industriebodenreinigung.]
-
 ### Lagerflächen, Regale und Oberflächen
 
 Auch dort, wo nicht täglich gearbeitet wird, sammelt sich Staub.
@@ -62,8 +60,6 @@ Wir reinigen die vereinbarten, zugänglichen Boden- und Oberflächenbereiche Ihr
 
 Welche Regalflächen, Ablagen und weiteren Bereiche in die Lagerhallenreinigung aufgenommen werden können, klären wir vorab.
 
-[BESTÄTIGEN: Reinigung von zugänglichen Regalflächen und Verladezonen.]
-
 ### Produktionshallen und Werkstätten
 
 Bei der Produktions- und Werkstattreinigung kümmern wir uns um die vereinbarten Bodenflächen und zugänglichen Oberflächen.
@@ -71,8 +67,6 @@ Bei der Produktions- und Werkstattreinigung kümmern wir uns um die vereinbarten
 Dabei unterscheiden wir zwischen gewöhnlichen Verschmutzungen und solchen, die besondere Reinigungsverfahren erfordern.
 
 Die Reinigung von Maschinen, Produktionsanlagen sowie die Entfernung hartnäckiger Öl- und Fettrückstände sind nicht Bestandteil des beschriebenen Standardumfangs.
-
-[BESTÄTIGEN: Welche dieser Spezialleistungen MOSAG übernehmen kann.]
 
 ### Sozialräume, Umkleiden und Sanitärbereiche
 
@@ -87,8 +81,6 @@ Diese Bereiche können wir im Rahmen unserer [Unterhaltsreinigung](/leistungen/u
 Ergänzend zur Industriereinigung bieten wir eine [Fenster- und Glasreinigung](/leistungen/fensterreinigung/) an.
 
 Bei schwer zugänglichen Glasflächen, Oberlichtern und anderen Arbeiten in größerer Höhe muss zunächst geklärt werden, ob und unter welchen Voraussetzungen diese gereinigt werden können.
-
-[BESTÄTIGEN: Reinigung von Oberlichtern und Durchführung von Arbeiten in der Höhe.]
 
 ## Für welche Unternehmen eignet sich unsere Industriereinigung?
 
@@ -136,15 +128,13 @@ Deshalb besprechen wir vorab, welche Arbeiten während des laufenden Betriebs m�
 
 Auch Schichtwechsel, produktionsfreie Zeiten und Wochenenden können bei der Planung berücksichtigt werden.
 
-[BESTÄTIGEN: Verfügbarkeit für Nachtschichten, Wochenenden und Feiertage.]
-
 ### Sicherheit und Zugang zu Ihren Betriebsflächen
 
 Bevor die Reinigung beginnt, müssen die betrieblichen Besonderheiten geklärt werden.
 
 Dazu gehören freigegebene Arbeitsbereiche, Verkehrswege, Zutrittsregelungen und eine gegebenenfalls erforderliche Sicherheitseinweisung vor Ort.
 
-Die geltenden Arbeitsschutzanforderungen und Verantwortlichkeiten sind vor Beginn der Zusammenarbeit zwischen den Beteiligten zu klären. [RECHTLICH PRÜFEN]
+Die geltenden Arbeitsschutzanforderungen und Verantwortlichkeiten sind vor Beginn der Zusammenarbeit zwischen den Beteiligten zu klären.
 
 Arbeiten mit Gefahrstoffen oder die Reinigung entsprechend belasteter Bereiche sind nicht Bestandteil des hier beschriebenen Leistungsumfangs.
 
@@ -179,8 +169,6 @@ Die Kosten Ihrer Industriereinigung hängen insbesondere von folgenden Faktoren 
 - Verschmutzungsgrad und Zugänglichkeit
 - Häufigkeit und Umfang der Reinigung
 - Gewünschte Arbeitszeiten und zusätzliche Reinigungsleistungen
-
-[BESTÄTIGEN: Realistische Preisspannen für die regelmäßige Reinigung einer Lagerhalle beziehungsweise Werkstatt.]
 
 Sie erhalten ein unverbindliches Angebot, das sich am tatsächlichen Aufwand in Ihrem Betrieb orientiert.
 
@@ -222,15 +210,15 @@ Die Reinigung von Lagerhallen gehört zu unserem Leistungsangebot. Ob und in wel
 
 ### Übernimmt MOSAG auch die Reinigung von Maschinen?
 
-Die Reinigung von Maschinen und Produktionsanlagen ist nicht Bestandteil des hier beschriebenen Standardumfangs. [BESTÄTIGEN: Ob bestimmte Maschinenreinigungen als zusätzliche Leistung angeboten werden.]
+Die Reinigung von Maschinen und Produktionsanlagen ist nicht Bestandteil des hier beschriebenen Standardumfangs.
 
 ### Können Sie Öl- und Fettrückstände auf Industrieböden entfernen?
 
-Die geeignete Reinigung hängt von der Art der Rückstände und dem jeweiligen Bodenbelag ab. [BESTÄTIGEN: Welche öl- und fetthaltigen Verschmutzungen MOSAG fachgerecht entfernen kann.]
+Die geeignete Reinigung hängt von der Art der Rückstände und dem jeweiligen Bodenbelag ab.
 
 ### Ist eine Industriereinigung am Wochenende möglich?
 
-Wir stimmen unsere Reinigungszeiten individuell auf Ihre betrieblichen Abläufe ab. [BESTÄTIGEN: Konkrete Verfügbarkeit für Wochenend- und Feiertagseinsätze.]
+Wir stimmen unsere Reinigungszeiten individuell auf Ihre betrieblichen Abläufe ab.
 
 ### Reinigen Sie auch Büros und Sozialräume innerhalb einer Industriehalle?
 
@@ -242,4 +230,4 @@ Eine einmalige Reinigung können Sie ebenso wie eine regelmäßige Industrierein
 
 ### Muss vor der Reinigung eine Sicherheitseinweisung stattfinden?
 
-Das hängt von den Gegebenheiten Ihres Betriebs und den vorgesehenen Arbeiten ab. Besondere Sicherheitsregeln, erforderliche Einweisungen und Zutrittsbeschränkungen sollten vor dem ersten Einsatz geklärt werden. [RECHTLICH PRÜFEN]
+Das hängt von den Gegebenheiten Ihres Betriebs und den vorgesehenen Arbeiten ab. Besondere Sicherheitsregeln, erforderliche Einweisungen und Zutrittsbeschränkungen sollten vor dem ersten Einsatz geklärt werden.

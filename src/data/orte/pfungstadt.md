@@ -111,7 +111,7 @@ Insbesondere bei Gewerbeimmobilien mit Mitarbeiter- und Lieferverkehr sollte fr�
 
 Unser Winterdienst beinhaltet die individuelle Abstimmung der zu betreuenden Flächen, eine saisonale Einsatzplanung sowie eine Dokumentation nach Vereinbarung.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt von den jeweiligen rechtlichen Vorgaben und den örtlichen Regelungen ab. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt von den jeweiligen rechtlichen Vorgaben und den örtlichen Regelungen ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

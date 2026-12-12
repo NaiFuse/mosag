@@ -169,7 +169,7 @@ Für Gewerbebetriebe mit Mitarbeiterparkplätzen und Hausverwaltungen mit mehrer
 
 Im Rahmen unseres Winterdienstes stimmen wir die zu betreuenden Flächen und die saisonale Einsatzplanung mit Ihnen ab. Eine Dokumentation der Einsätze kann ebenfalls vereinbart werden.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt unter anderem von den örtlichen Vorschriften und den jeweiligen Zuständigkeiten ab. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt unter anderem von den örtlichen Vorschriften und den jeweiligen Zuständigkeiten ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

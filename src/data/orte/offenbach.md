@@ -114,7 +114,7 @@ Schnee, gefrierende Nässe und Glätte können im Winter insbesondere auf Parkpl
 
 Für Gewerbeimmobilien und Wohnanlagen stimmen wir die zu betreuenden Flächen sowie die saisonale Einsatzplanung individuell ab. Eine Dokumentation der vereinbarten Leistungen kann ebenfalls Bestandteil des Angebots sein.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, ist gesondert zu prüfen. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, ist gesondert zu prüfen.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

@@ -169,7 +169,7 @@ MOSAG bietet Winterdienst mit individueller Abstimmung der zu betreuenden Fläch
 
 Ob Gewerbeparkplatz im Bereich der Pittlerstraße oder gemeinschaftlicher Zugangsweg einer Wohnimmobilie: Zunächst klären wir, welche Flächen berücksichtigt werden sollen und welcher Leistungsumfang erforderlich ist.
 
-Die konkreten Anforderungen an Räum- und Streupflichten hängen von den geltenden Regelungen und den Umständen des jeweiligen Grundstücks ab. [RECHTLICH PRÜFEN]
+Die konkreten Anforderungen an Räum- und Streupflichten hängen von den geltenden Regelungen und den Umständen des jeweiligen Grundstücks ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 
@@ -283,7 +283,7 @@ Sie können uns auch dann kontaktieren, wenn Sie als Hausverwaltung oder Unterne
 
 ### Bieten Sie auch Winterdienst für Gewerbeparkplätze in Langen an?
 
-Winterdienst gehört zum Leistungsangebot von MOSAG. Dazu zählen die individuelle Flächenabstimmung, saisonale Einsatzplanung und Dokumentation nach Vereinbarung. Ob wir einen bestimmten Gewerbeparkplatz oder andere Außenflächen betreuen können, wird vorab geprüft. Maßgebliche örtliche Vorgaben und vertragliche Verantwortlichkeiten müssen dabei berücksichtigt werden. [RECHTLICH PRÜFEN]
+Winterdienst gehört zum Leistungsangebot von MOSAG. Dazu zählen die individuelle Flächenabstimmung, saisonale Einsatzplanung und Dokumentation nach Vereinbarung. Ob wir einen bestimmten Gewerbeparkplatz oder andere Außenflächen betreuen können, wird vorab geprüft. Maßgebliche örtliche Vorgaben und vertragliche Verantwortlichkeiten müssen dabei berücksichtigt werden.
 
 ### Können Sie Fenster und Glasflächen von Geschäftsräumen in der Innenstadt reinigen?
 

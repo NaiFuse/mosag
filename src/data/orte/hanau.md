@@ -122,7 +122,7 @@ Besonders bei Mitarbeiterparkplätzen, Hauseingängen und gemeinschaftlich genut
 
 Wir stimmen die zu betreuenden Flächen, den Leistungsumfang und eine gegebenenfalls gewünschte Dokumentation mit Ihnen ab.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich nach den maßgeblichen örtlichen Regelungen. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich nach den maßgeblichen örtlichen Regelungen.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

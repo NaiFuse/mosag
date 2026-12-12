@@ -154,7 +154,7 @@ Besonders bei Mitarbeiterparkplätzen, Hauseingängen und Fußwegen in den höhe
 
 Unser Winterdienst basiert auf einer vorherigen Abstimmung der zu betreuenden Flächen und einer saisonalen Einsatzplanung. Eine Dokumentation kann nach Vereinbarung Bestandteil des Angebots sein.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt von den einschlägigen Regelungen und den örtlichen Gegebenheiten ab. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt von den einschlägigen Regelungen und den örtlichen Gegebenheiten ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

@@ -92,7 +92,7 @@ Schnee und Glätte stellen insbesondere auf Mitarbeiterparkplätzen, Gehwegen, Z
 
 Unser Winterdienst basiert auf einer vorherigen Abstimmung der zu betreuenden Flächen, einer saisonalen Einsatzplanung und einer Dokumentation nach Vereinbarung.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt unter anderem von den örtlichen Vorschriften und Ihren vertraglichen Verpflichtungen ab. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, hängt unter anderem von den örtlichen Vorschriften und Ihren vertraglichen Verpflichtungen ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

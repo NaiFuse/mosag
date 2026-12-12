@@ -56,8 +56,6 @@ Gerade nach dem Abtransport der Möbel benötigen häufig auch die Randbereiche 
 
 Welche Detailarbeiten an Fußleisten, Türrahmen, Heizkörpern, Steckdosen und Lichtschaltern dazugehören, wird vorab festgelegt.
 
-[BESTÄTIGEN: Reinigung dieser Detailflächen als regulärer Bestandteil der Umzugsreinigung.]
-
 ### Fenster und Glasflächen
 
 Bei einer Übergabereinigung fallen verschmutzte Fenster besonders auf. Vor allem dann, wenn keine Vorhänge oder Möbel mehr davorstehen.
@@ -66,15 +64,11 @@ Die Fensterreinigung gehört zu unserem Leistungsangebot und kann direkt in die 
 
 Weitere Informationen finden Sie unter [Fenster- und Glasreinigung](/leistungen/fensterreinigung/).
 
-[BESTÄTIGEN: Reinigung von Fensterrahmen und Fensterfalzen im regulären Leistungsumfang.]
-
 ### Küchen und Teeküchen
 
 Ob Einbauküche oder kleine Büroküche: Nach einem Auszug bleiben häufig Fettspuren, Staub und andere Verschmutzungen zurück.
 
 Wir reinigen die vereinbarten Küchenbereiche entsprechend dem festgelegten Leistungsumfang.
-
-[BESTÄTIGEN: Reinigung von Küchenschränken innen und außen sowie Innenreinigung von Backöfen, Kühlschränken und weiteren Küchengeräten.]
 
 ### Badezimmer und Sanitärbereiche
 
@@ -85,8 +79,6 @@ Welche Arbeiten an Waschbecken, Toiletten, Duschen, Badewannen und weiteren Ober
 ### Balkone und besondere Verschmutzungen
 
 Falls zu Ihrem Objekt ein Balkon gehört, können Sie dessen Reinigung bei Ihrer Anfrage ansprechen.
-
-[BESTÄTIGEN: Balkonreinigung als zusätzliche Leistung.]
 
 Sollten besonders hartnäckige Verschmutzungen vorhanden sein, kommt gegebenenfalls unsere [Sonderreinigung](/leistungen/sonderreinigung/) infrage. Wenn vor dem Einzug noch umfangreiche Renovierungs- oder Bauarbeiten stattfinden, ist hingegen eine [Baureinigung](/leistungen/baureinigung/) die passende Leistung.
 
@@ -114,8 +106,6 @@ Wer eine Wohnung zurückgeben möchte, muss neben dem eigentlichen Umzug auch di
 
 Eine professionelle Endreinigung kann Ihnen dabei einen erheblichen Teil der Arbeit abnehmen. Welche Flächen gereinigt werden sollen, richtet sich nach dem Zustand der Wohnung und den vereinbarten Anforderungen an die Übergabe.
 
-[BESTÄTIGEN: Umzugsreinigung auch für Privatwohnungen und direkte Beauftragung durch Privatpersonen.]
-
 ## Wann sollte die Umzugsreinigung stattfinden?
 
 Idealerweise findet die Reinigung statt, nachdem alle Möbel ausgeräumt wurden und bevor die Schlüssel übergeben werden.
@@ -133,9 +123,9 @@ Teilen Sie uns Ihren geplanten Übergabetermin möglichst frühzeitig mit. So k�
 
 ### Besenrein oder gründlich gereinigt?
 
-Besenrein bedeutet im Allgemeinen, dass grobe Verschmutzungen entfernt werden. Eine gründliche Umzugsreinigung geht über diesen Umfang hinaus. [RECHTLICH PRÜFEN]
+Besenrein bedeutet im Allgemeinen, dass grobe Verschmutzungen entfernt werden. Eine gründliche Umzugsreinigung geht über diesen Umfang hinaus.
 
-Welche Reinigung bei der Rückgabe eines Mietobjekts tatsächlich geschuldet ist, hängt insbesondere von den wirksamen vertraglichen Vereinbarungen und den Umständen des Einzelfalls ab. [RECHTLICH PRÜFEN]
+Welche Reinigung bei der Rückgabe eines Mietobjekts tatsächlich geschuldet ist, hängt insbesondere von den wirksamen vertraglichen Vereinbarungen und den Umständen des Einzelfalls ab.
 
 Klären Sie deshalb vorab, welche Anforderungen an die Übergabe gestellt werden. Auf dieser Grundlage können wir den passenden Reinigungsumfang vereinbaren.
 
@@ -168,8 +158,6 @@ Die Kosten Ihrer Umzugsreinigung hängen insbesondere von folgenden Faktoren ab:
 - Anzahl der Fenster und Sanitärbereiche
 - Verschmutzungsgrad von Küchen und Nebenräumen
 - Gewünschte Zusatzleistungen und Reinigungstermin
-
-[BESTÄTIGEN: Realistische Preisspannen für die Endreinigung einer Wohnung und einer kleinen bis mittelgroßen Bürofläche.]
 
 Wir erstellen Ihnen ein unverbindliches Angebot auf Grundlage Ihres tatsächlichen Reinigungsbedarfs. So wissen Sie vor der Beauftragung, welche Arbeiten im Preis enthalten sind.
 
@@ -208,7 +196,7 @@ Die Umzugsreinigung ist auf leerstehende Räume ausgerichtet. Deshalb sollten M�
 
 ### Reinigt MOSAG auch Privatwohnungen nach dem Auszug?
 
-[BESTÄTIGEN: Umzugsreinigung für Privatwohnungen bei direkter Beauftragung durch Mieter oder private Vermieter.] Die Anforderungen an die Endreinigung einer Wohnung können individuell anhand ihrer Größe, ihres Zustands und der geplanten Übergabe besprochen werden.
+Die Anforderungen an die Endreinigung einer Wohnung können individuell anhand ihrer Größe, ihres Zustands und der geplanten Übergabe besprochen werden.
 
 ### Kann die Reinigung direkt am Tag der Schlüsselübergabe stattfinden?
 
@@ -216,7 +204,7 @@ Grundsätzlich lässt sich der Reinigungstermin auf Ihre geplante Übergabe abst
 
 ### Sind kurzfristige Termine für eine Auszugsreinigung möglich?
 
-[BESTÄTIGEN: Verfügbarkeit kurzfristiger Termine und erforderliche Vorlaufzeit.] Teilen Sie uns bei Ihrer Anfrage direkt mit, wann die Schlüsselübergabe stattfindet, damit der gewünschte Termin geprüft werden kann.
+Teilen Sie uns bei Ihrer Anfrage direkt mit, wann die Schlüsselübergabe stattfindet, damit der gewünschte Termin geprüft werden kann.
 
 ### Sind Fenster und Küche bei der Endreinigung enthalten?
 
@@ -224,7 +212,7 @@ Die Reinigung von Fenstern und Küchen gehört zu unserem Leistungsangebot. Welc
 
 ### Übernimmt MOSAG auch die Entsorgung zurückgelassener Möbel und Abfälle?
 
-Die hier beschriebene Umzugsreinigung umfasst keine Entrümpelung oder Möbelentsorgung. [BESTÄTIGEN: Ob die Entfernung von Abfällen und zurückgelassenen Möbeln separat angeboten wird.]
+Die hier beschriebene Umzugsreinigung umfasst keine Entrümpelung oder Möbelentsorgung.
 
 ### Kann ich mein neues Büro vor dem Einzug reinigen lassen?
 

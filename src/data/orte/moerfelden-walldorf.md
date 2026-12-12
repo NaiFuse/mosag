@@ -106,7 +106,7 @@ Gerade bei Unternehmen mit regelmäßigem Mitarbeiter- und Kundenverkehr entlang
 
 Im Rahmen unseres Winterdienstes besprechen wir mit Ihnen die betreffenden Flächen, die saisonale Einsatzplanung sowie eine mögliche Dokumentation der Arbeiten.
 
-Die geltenden Räum- und Streupflichten sollten vor Beginn der Wintersaison objektbezogen geklärt werden. [RECHTLICH PRÜFEN]
+Die geltenden Räum- und Streupflichten sollten vor Beginn der Wintersaison objektbezogen geklärt werden.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

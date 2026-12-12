@@ -105,7 +105,7 @@ Genau so arbeiten wir.
 
 Ihr Objekt wird von festen Reinigungskräften betreut, die Ihre Räume, Ihre Abläufe und Ihre Wünsche kennen. Sie müssen nicht jede Woche neu erklären, was zu tun ist.
 
-Fällt jemand wegen Urlaub oder Krankheit aus, kümmern wir uns um die Vertretung. [BESTÄTIGEN: Vertretung bei Urlaub und Krankheit wird von MOSAG organisiert.]
+Fällt jemand wegen Urlaub oder Krankheit aus, kümmern wir uns um die Vertretung.
 
 Und wenn etwas nicht passt, rufen Sie nicht bei einer Agentur an, sondern direkt bei uns.
 

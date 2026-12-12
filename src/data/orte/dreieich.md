@@ -149,7 +149,7 @@ Unser **Winterdienst in Dreieich** umfasst nach individueller Vereinbarung die A
 
 Welche konkreten Räum- oder Streuleistungen übernommen werden, wird im Angebot festgelegt.
 
-Welche Räum- und Streupflichten für Ihr Grundstück gelten, richtet sich nach den örtlichen Vorgaben der Stadt Dreieich. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihr Grundstück gelten, richtet sich nach den örtlichen Vorgaben der Stadt Dreieich.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

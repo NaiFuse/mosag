@@ -115,7 +115,7 @@ Gemeinsam mit Ihnen klären wir:
 
 Die konkreten Leistungen werden individuell im Angebot festgehalten.
 
-Eigentümer und Verantwortliche sollten außerdem prüfen, welche örtlichen Räum- und Streupflichten für ihr Grundstück gelten. [RECHTLICH PRÜFEN]
+Eigentümer und Verantwortliche sollten außerdem prüfen, welche örtlichen Räum- und Streupflichten für ihr Grundstück gelten.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

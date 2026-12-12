@@ -110,7 +110,7 @@ Insbesondere bei Gewerbeobjekten mit früh beginnendem Betrieb oder regelmäßig
 
 Bei unserem Winterdienst stimmen wir die zu betreuenden Flächen und die saisonale Einsatzplanung mit Ihnen ab. Eine Dokumentation der Leistungen kann ebenfalls vereinbart werden.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich nach den maßgeblichen örtlichen Regelungen und den individuellen Verantwortlichkeiten. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich nach den maßgeblichen örtlichen Regelungen und den individuellen Verantwortlichkeiten.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

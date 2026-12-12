@@ -91,7 +91,7 @@ Unser Winterdienst basiert auf einer individuellen Abstimmung der zu betreuenden
 
 Gerade bei Gewerbeobjekten mit Mitarbeiterparkplätzen oder Mehrfamilienhäusern mit gemeinschaftlichen Zugängen ist es sinnvoll, die relevanten Bereiche frühzeitig festzulegen.
 
-Welche Pflichten für eine Immobilie gelten, richtet sich nach den jeweiligen gesetzlichen und örtlichen Vorgaben. [RECHTLICH PRÜFEN]
+Welche Pflichten für eine Immobilie gelten, richtet sich nach den jeweiligen gesetzlichen und örtlichen Vorgaben.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 
@@ -268,7 +268,7 @@ Für öffentliche Einrichtungen bieten wir insbesondere Unterhaltsreinigung, Fen
 
 ### Bieten Sie Winterdienst in Bensheim an?
 
-Ja, Winterdienstleistungen können für Objekte in Bensheim angefragt werden. Dazu stimmen wir die betreffenden Flächen, die saisonale Einsatzplanung und gegebenenfalls eine Dokumentation ab. Welche Leistungen MOSAG an einer konkreten Adresse übernehmen kann, wird individuell vereinbart. Die geltenden örtlichen Vorschriften und Pflichten müssen berücksichtigt werden. [RECHTLICH PRÜFEN]
+Ja, Winterdienstleistungen können für Objekte in Bensheim angefragt werden. Dazu stimmen wir die betreffenden Flächen, die saisonale Einsatzplanung und gegebenenfalls eine Dokumentation ab. Welche Leistungen MOSAG an einer konkreten Adresse übernehmen kann, wird individuell vereinbart. Die geltenden örtlichen Vorschriften und Pflichten müssen berücksichtigt werden.
 
 ### Kann ich direkt mit dem Geschäftsführer sprechen?
 

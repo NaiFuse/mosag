@@ -114,7 +114,7 @@ Bei unserem Winterdienst stimmen wir gemeinsam mit Ihnen ab:
 - Welche Leistungen vereinbart werden
 - Ob und in welchem Umfang eine Dokumentation erforderlich ist
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich unter anderem nach den örtlichen Vorschriften und Ihrer konkreten Verantwortung als Eigentümer oder Verwalter. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich unter anderem nach den örtlichen Vorschriften und Ihrer konkreten Verantwortung als Eigentümer oder Verwalter.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

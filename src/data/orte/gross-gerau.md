@@ -114,7 +114,7 @@ Das betrifft beispielsweise Gewerbeimmobilien mit Mitarbeiterparkplätzen im Gro
 
 Wir stimmen die zu betreuenden Flächen, die saisonale Einsatzplanung und eine gegebenenfalls erforderliche Dokumentation individuell mit Ihnen ab.
 
-Eigentümer und Verantwortliche sollten außerdem klären, welche Räum- und Streupflichten für ihr Grundstück gelten. [RECHTLICH PRÜFEN]
+Eigentümer und Verantwortliche sollten außerdem klären, welche Räum- und Streupflichten für ihr Grundstück gelten.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

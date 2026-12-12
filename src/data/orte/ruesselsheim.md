@@ -141,7 +141,7 @@ Besonders Gewerbeimmobilien mit Mitarbeiterparkplätzen sowie Mehrfamilienhäuse
 
 Vor Beginn der Wintersaison besprechen wir die relevanten Flächen, die saisonale Einsatzplanung und eine gegebenenfalls erforderliche Dokumentation.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, ist individuell zu prüfen. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, ist individuell zu prüfen.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

@@ -119,8 +119,6 @@ Deshalb kann die Reinigung auch außerhalb Ihrer Bürozeiten stattfinden. Altern
 
 Wenn dafür ein Schlüssel oder ein Zugang zum Gebäude notwendig ist, sollten die Zuständigkeiten und die Schlüsselübergabe vorab geklärt werden.
 
-[BESTÄTIGEN: Konkrete Regelung zur Schlüsselaufbewahrung und Dokumentation der Schlüsselübergabe.]
-
 ### Büroreinigung bei Homeoffice und hybrider Arbeit
 
 Weniger Mitarbeiter im Büro bedeuten nicht automatisch weniger Reinigungsbedarf in allen Bereichen.
@@ -162,8 +160,6 @@ Die Kosten Ihrer Büroreinigung hängen insbesondere von folgenden Faktoren ab:
 - Anzahl der Arbeitsplätze und Sanitärräume
 - Art der Bodenbeläge und Verschmutzungsgrad
 - Gewünschte Reinigungszeiten und Zusatzleistungen
-
-[BESTÄTIGEN: Realistische Preisspanne für die regelmäßige Reinigung eines kleinen bis mittelgroßen Büros.]
 
 Sie erhalten von uns ein unverbindliches Angebot, das sich an Ihrem tatsächlichen Reinigungsbedarf orientiert.
 
@@ -209,7 +205,7 @@ MOSAG arbeitet mit festen Reinigungskräften für die jeweiligen Objekte. Dadurc
 
 ### Was passiert, wenn meine Reinigungskraft krank ist?
 
-[BESTÄTIGEN: Vertretungsregelung bei Krankheit, Urlaub und anderen Personalausfällen.] Wie solche Ausfälle gehandhabt werden, sollte vor Beginn der Zusammenarbeit eindeutig geklärt sein.
+Wie solche Ausfälle gehandhabt werden, sollte vor Beginn der Zusammenarbeit eindeutig geklärt sein.
 
 ### Muss ich vor der Reinigung meinen Schreibtisch aufräumen?
 
@@ -217,7 +213,7 @@ Die vereinbarten Schreibtischflächen sollten für die Reinigung frei zugänglic
 
 ### Muss ich Reinigungsmittel und Geräte bereitstellen?
 
-[BESTÄTIGEN: Ob MOSAG sämtliche Reinigungsmittel und Arbeitsgeräte selbst mitbringt.] Welche Materialien benötigt und bereitgestellt werden, sollte vor Beginn der Reinigung vereinbart werden.
+Welche Materialien benötigt und bereitgestellt werden, sollte vor Beginn der Reinigung vereinbart werden.
 
 ### Bietet MOSAG auch Büroreinigung in Frankfurt an?
 

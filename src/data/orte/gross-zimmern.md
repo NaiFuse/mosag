@@ -123,7 +123,7 @@ Für Gewerbebetriebe mit Kundenparkplätzen und Hausverwaltungen mit gemeinschaf
 
 Gemeinsam mit Ihnen stimmen wir ab, welche Flächen berücksichtigt werden sollen und wie die saisonale Einsatzplanung gestaltet wird. Eine Dokumentation kann ebenfalls vereinbart werden.
 
-Welche Räum- und Streupflichten für Ihr konkretes Grundstück gelten, hängt von den maßgeblichen örtlichen Vorschriften und Ihrer rechtlichen Verantwortung ab. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihr konkretes Grundstück gelten, hängt von den maßgeblichen örtlichen Vorschriften und Ihrer rechtlichen Verantwortung ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

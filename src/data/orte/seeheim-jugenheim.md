@@ -108,7 +108,7 @@ Auch gewerbliche Parkplätze und stark genutzte Gebäudezugänge benötigen bei 
 
 Wir stimmen die zu betreuenden Flächen mit Ihnen ab, planen die saisonalen Einsätze und vereinbaren bei Bedarf eine entsprechende Dokumentation.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, sollte vorab anhand der örtlichen Vorschriften geprüft werden. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, sollte vorab anhand der örtlichen Vorschriften geprüft werden.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

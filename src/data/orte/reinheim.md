@@ -137,7 +137,7 @@ Das betrifft Parkplätze gewerblicher Gebäude ebenso wie Gehwege und Eingänge 
 
 Unser Winterdienst wird objektspezifisch geplant. Dazu gehören die Abstimmung der zu betreuenden Flächen, die saisonale Einsatzplanung und eine Dokumentation nach Vereinbarung.
 
-Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich unter anderem nach den örtlichen Vorschriften und Ihren individuellen Zuständigkeiten. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihre Immobilie gelten, richtet sich unter anderem nach den örtlichen Vorschriften und Ihren individuellen Zuständigkeiten.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

@@ -129,7 +129,7 @@ Für gewerbliche Objekte in Erzhausen können beispielsweise folgende Bereiche r
 
 Welche Flächen übernommen werden und welche Leistungen vereinbart sind, wird im jeweiligen Angebot festgelegt.
 
-**Wichtig:** Räum- und Streupflichten richten sich nach den jeweils geltenden rechtlichen Vorgaben. Die konkrete Verantwortlichkeit und die örtlichen Anforderungen müssen gesondert geprüft werden. [RECHTLICH PRÜFEN]
+**Wichtig:** Räum- und Streupflichten richten sich nach den jeweils geltenden rechtlichen Vorgaben. Die konkrete Verantwortlichkeit und die örtlichen Anforderungen müssen gesondert geprüft werden.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 
@@ -326,7 +326,7 @@ Ja, der gewünschte Leistungsumfang kann individuell zusammengestellt werden. Be
 
 ### Bieten Sie auch Winterdienst für Gewerbeimmobilien in Erzhausen an?
 
-Sie können Winterdienst für gewerbliche Objekte, Parkflächen und Zugangsbereiche anfragen. Welche Flächen betreut werden, wie die saisonale Einsatzplanung aussieht und ob eine Dokumentation vereinbart wird, legen wir individuell fest. Die geltenden örtlichen Anforderungen und rechtlichen Pflichten müssen für das jeweilige Objekt gesondert geprüft werden. [RECHTLICH PRÜFEN]
+Sie können Winterdienst für gewerbliche Objekte, Parkflächen und Zugangsbereiche anfragen. Welche Flächen betreut werden, wie die saisonale Einsatzplanung aussieht und ob eine Dokumentation vereinbart wird, legen wir individuell fest. Die geltenden örtlichen Anforderungen und rechtlichen Pflichten müssen für das jeweilige Objekt gesondert geprüft werden.
 
 ### Wer ist mein Ansprechpartner, wenn ich Fragen zur Reinigung habe?
 

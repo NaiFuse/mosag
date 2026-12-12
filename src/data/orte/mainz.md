@@ -96,7 +96,7 @@ Ob Gewerbeparkplatz in Hechtsheim, Fußweg vor einem Mehrfamilienhaus in Finthen
 
 Unser Winterdienst wird vor Beginn der Wintersaison individuell geplant. Dabei stimmen wir die zu betreuenden Flächen, den Leistungsumfang und eine gegebenenfalls erforderliche Dokumentation mit Ihnen ab.
 
-Welche Räum- und Streupflichten für Ihr Objekt gelten, hängt von den jeweils anwendbaren Vorschriften und Verantwortlichkeiten ab. [RECHTLICH PRÜFEN]
+Welche Räum- und Streupflichten für Ihr Objekt gelten, hängt von den jeweils anwendbaren Vorschriften und Verantwortlichkeiten ab.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

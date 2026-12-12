@@ -28,7 +28,7 @@ Ein gut organisierter Winterdienst verfolgt mehrere Ziele:
 - Möglichst ungestörter Zugang für Mitarbeiter, Kunden und Besucher.
 - Aufrechterhaltung betrieblicher Abläufe bei winterlichen Wetterbedingungen.
 - Entlastung von Hausverwaltungen und internen Mitarbeitern.
-- Unterstützung bei der Organisation der Verkehrssicherungspflichten. [RECHTLICH PRÜFEN]
+- Unterstützung bei der Organisation der Verkehrssicherungspflichten.
 
 Besonders wichtig ist dabei die Vorbereitung. Wer sich erst beim ersten Schneefall um einen Winterdienst kümmert, muss unter Umständen kurzfristig eine Lösung für mehrere Außenflächen finden.
 
@@ -78,8 +78,6 @@ Sie hilft dabei, einen Überblick über die vereinbarten und durchgeführten Lei
 
 MOSAG bietet eine Dokumentation nach individueller Vereinbarung an. Welche Informationen erfasst werden und in welcher Form Sie diese erhalten, wird im Vorfeld abgestimmt.
 
-[BESTÄTIGEN: Umfang der Einsatzdokumentation, beispielsweise Datum, Uhrzeit, betreute Fläche und ausgeführte Tätigkeit.]
-
 ### Schneeräumung und Streudienst in Darmstadt
 
 Schneeräumung und Streudienst sind zwei unterschiedliche Bestandteile eines klassischen Winterdienstes.
@@ -87,8 +85,6 @@ Schneeräumung und Streudienst sind zwei unterschiedliche Bestandteile eines kla
 Bei der Schneeräumung geht es darum, Schnee von relevanten Verkehrs- und Außenflächen zu entfernen. Ein Streudienst dient hingegen dazu, die Rutschgefahr bei winterlicher Glätte zu reduzieren.
 
 Welche Maßnahmen für Ihr Objekt geeignet sind, hängt unter anderem von der Beschaffenheit der Flächen und den örtlichen Anforderungen ab.
-
-[BESTÄTIGEN: Konkret angebotene Schneeräumungs- und Streuleistungen, eingesetzte Geräte und Streumittel sowie Umgang mit erneutem Schneefall.]
 
 ## Winterdienst für Gewerbe und Hausverwaltungen in Darmstadt
 
@@ -138,7 +134,7 @@ Welche Anforderungen bestehen und welche Winterdienstleistungen MOSAG dafür anb
 
 Wer eine Immobilie besitzt oder verwaltet, sollte sich mit den örtlichen Regelungen zum Winterdienst beschäftigen.
 
-In Darmstadt bildet die städtische Straßenreinigungssatzung eine wesentliche Grundlage für die Räum- und Streupflichten. Während der kommunale Winterdienst bestimmte öffentliche Verkehrsflächen betreut, können Grundstückseigentümer für angrenzende Gehwege verantwortlich sein. [RECHTLICH PRÜFEN]
+In Darmstadt bildet die städtische Straßenreinigungssatzung eine wesentliche Grundlage für die Räum- und Streupflichten. Während der kommunale Winterdienst bestimmte öffentliche Verkehrsflächen betreut, können Grundstückseigentümer für angrenzende Gehwege verantwortlich sein.
 
 ### Wann müssen Gehwege geräumt und gestreut werden?
 
@@ -149,13 +145,13 @@ Die örtlichen Regelungen können unter anderem Vorgaben zu folgenden Punkten en
 - Zulässige Streumittel.
 - Erneute Maßnahmen bei anhaltendem Schneefall oder wiederkehrender Glätte.
 
-Welche Vorgaben für Ihr Grundstück gelten, sollten Sie anhand der aktuellen Satzung und der konkreten Grundstückssituation prüfen. [RECHTLICH PRÜFEN]
+Welche Vorgaben für Ihr Grundstück gelten, sollten Sie anhand der aktuellen Satzung und der konkreten Grundstückssituation prüfen.
 
 Weitere Informationen finden Sie beim [Eigenbetrieb für kommunale Aufgaben und Dienstleistungen der Stadt Darmstadt (EAD)](https://ead.darmstadt.de/leistungen-informationen/reinigung/winterdienst/).
 
 ### Kann die Räum- und Streupflicht an einen Dienstleister übertragen werden?
 
-Eigentümer und Hausverwaltungen können grundsätzlich externe Dienstleister mit Winterdienstleistungen beauftragen. Eine Beauftragung führt jedoch nicht zwangsläufig dazu, dass sämtliche eigenen Kontroll- und Verantwortungspflichten entfallen. [RECHTLICH PRÜFEN]
+Eigentümer und Hausverwaltungen können grundsätzlich externe Dienstleister mit Winterdienstleistungen beauftragen. Eine Beauftragung führt jedoch nicht zwangsläufig dazu, dass sämtliche eigenen Kontroll- und Verantwortungspflichten entfallen.
 
 Deshalb ist es sinnvoll, den vereinbarten Leistungsumfang schriftlich festzuhalten und die Zuständigkeiten eindeutig zu klären.
 
@@ -213,8 +209,6 @@ Bei Winterdienstverträgen gibt es grundsätzlich unterschiedliche Abrechnungsmo
 Eine Saisonpauschale kann die finanzielle Planung erleichtern. Bei einer Abrechnung pro Einsatz hängen die Gesamtkosten stärker von den tatsächlichen Wetterbedingungen ab.
 
 Wichtig ist bei beiden Varianten, welche Leistungen enthalten sind und unter welchen Bedingungen zusätzliche Kosten entstehen können.
-
-[BESTÄTIGEN: Von MOSAG angebotene Abrechnungsmodelle und mögliche Zusatzkosten.]
 
 ### Was kostet der Winterdienst bei MOSAG?
 
@@ -337,11 +331,11 @@ Der Zeitraum hängt von den örtlichen Wetterbedingungen und der vertraglichen V
 
 ### Wer ist für den Winterdienst vor einem Gebäude verantwortlich?
 
-Je nach örtlicher Satzung und Grundstückssituation können Eigentümer für den Winterdienst auf angrenzenden Gehwegen verantwortlich sein. Die konkreten Zuständigkeiten sollten anhand der aktuellen Regelungen geprüft werden. [RECHTLICH PRÜFEN]
+Je nach örtlicher Satzung und Grundstückssituation können Eigentümer für den Winterdienst auf angrenzenden Gehwegen verantwortlich sein. Die konkreten Zuständigkeiten sollten anhand der aktuellen Regelungen geprüft werden.
 
 ### Wie häufig muss ein Winterdienst durchgeführt werden?
 
-Die erforderliche Häufigkeit hängt von den Wetterbedingungen, den örtlichen Anforderungen und der Nutzung der jeweiligen Fläche ab. Bei erneutem Schneefall oder wiederkehrender Glätte können weitere Maßnahmen erforderlich sein. [RECHTLICH PRÜFEN] Die Einsatzintervalle bei MOSAG werden individuell abgestimmt.
+Die erforderliche Häufigkeit hängt von den Wetterbedingungen, den örtlichen Anforderungen und der Nutzung der jeweiligen Fläche ab. Bei erneutem Schneefall oder wiederkehrender Glätte können weitere Maßnahmen erforderlich sein. Die Einsatzintervalle bei MOSAG werden individuell abgestimmt.
 
 ### Kann ich einen Winterdienst für mehrere Immobilien beauftragen?
 
@@ -349,7 +343,7 @@ Sie können bei MOSAG eine Anfrage für mehrere Immobilien stellen. Welche Stand
 
 ### Können Winterdienstkosten auf Mieter umgelegt werden?
 
-Winterdienstkosten können unter bestimmten Voraussetzungen zu den umlagefähigen Betriebskosten gehören. Entscheidend sind unter anderem die mietvertraglichen Vereinbarungen und die geltenden gesetzlichen Regelungen. [RECHTLICH PRÜFEN]
+Winterdienstkosten können unter bestimmten Voraussetzungen zu den umlagefähigen Betriebskosten gehören. Entscheidend sind unter anderem die mietvertraglichen Vereinbarungen und die geltenden gesetzlichen Regelungen.
 
 ### Werden Winterdiensteinsätze dokumentiert?
 

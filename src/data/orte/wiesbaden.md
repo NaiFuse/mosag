@@ -116,7 +116,7 @@ Für Gewerbeimmobilien und Hausverwaltungen in Wiesbaden ist eine frühzeitige A
 
 Unser Winterdienst umfasst die Abstimmung der Flächen, eine saisonale Einsatzplanung sowie eine Dokumentation, sofern dies vereinbart wurde.
 
-Welche Tätigkeiten und Einsatzbedingungen konkret gelten, wird vorab festgelegt. Gesetzliche und kommunale Räum- und Streupflichten sind gesondert zu beachten. [RECHTLICH PRÜFEN]
+Welche Tätigkeiten und Einsatzbedingungen konkret gelten, wird vorab festgelegt. Gesetzliche und kommunale Räum- und Streupflichten sind gesondert zu beachten.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 
@@ -269,7 +269,7 @@ Ja, grundsätzlich können verschiedene Leistungen Bestandteil einer individuell
 
 ### Bieten Sie Winterdienst für Parkplätze und Gehwege in Wiesbaden an?
 
-Winterdienst gehört zu unserem Leistungsangebot. Die betroffenen Flächen, saisonale Einsatzplanung und gegebenenfalls Dokumentationsanforderungen müssen jedoch individuell abgestimmt werden. Ob wir die Betreuung Ihrer konkreten Flächen übernehmen können, klären wir vor der Beauftragung. Die jeweils geltenden kommunalen Vorgaben sind zu berücksichtigen. [RECHTLICH PRÜFEN]
+Winterdienst gehört zu unserem Leistungsangebot. Die betroffenen Flächen, saisonale Einsatzplanung und gegebenenfalls Dokumentationsanforderungen müssen jedoch individuell abgestimmt werden. Ob wir die Betreuung Ihrer konkreten Flächen übernehmen können, klären wir vor der Beauftragung. Die jeweils geltenden kommunalen Vorgaben sind zu berücksichtigen.
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 

@@ -64,11 +64,7 @@ Wir übernehmen die vereinbarte Reinigung Ihrer Gastronomieküche.
 
 Ob Arbeitsflächen, Geräteaußenseiten, Wandfliesen, Spülbecken und Lagerräume dazugehören, muss vor Beginn der Zusammenarbeit konkret abgestimmt werden.
 
-[BESTÄTIGEN: Welche dieser Küchenflächen MOSAG tatsächlich reinigt und ob Flächen mit direktem Lebensmittelkontakt übernommen werden.]
-
 Die Reinigung von Dunstabzugshauben, Lüftungskanälen und Fettfiltern ist eine gesondert zu klärende Spezialleistung.
-
-[BESTÄTIGEN: Übernimmt MOSAG die Reinigung von Dunstabzugshauben, Abluftanlagen oder Fettfiltern?]
 
 ### Bars und Thekenbereiche
 
@@ -122,8 +118,6 @@ Wenn Sie Ihr Restaurant nach Feierabend reinigen lassen möchten, vereinbaren wi
 
 Auch Ihre Ruhetage können bei der Planung berücksichtigt werden.
 
-[BESTÄTIGEN: Verfügbarkeit an Wochenenden, Feiertagen und betrieblichen Ruhetagen.]
-
 | Bereich und Reinigungsbedarf | Typisches Intervall |
 |---|---|
 | Gastraum, Eingangsbereich und Gästetoiletten | Täglich an Betriebstagen |
@@ -139,13 +133,11 @@ Wenn die Reinigung außerhalb Ihrer Öffnungszeiten stattfindet, muss nicht zwan
 
 Vor Beginn sollten deshalb die Schlüsselübergabe, der Zugang zu den Räumlichkeiten und gegebenenfalls der Umgang mit einer Alarmanlage geklärt werden.
 
-[BESTÄTIGEN: Regelungen zur Schlüsselverwahrung, Schlüsselübergabe und zu Alarmanlagen.]
-
 ### Hygiene und Reinigung in der Gastronomie
 
 Wir arbeiten nach dem gemeinsam vereinbarten Reinigungsplan, der Bestandteil Ihres Angebots ist.
 
-Die Zuständigkeiten müssen dabei klar voneinander getrennt sein. Die Verantwortung für die Lebensmittelhygiene, die betrieblichen Hygienekontrollen und die HACCP-Dokumentation verbleibt grundsätzlich beim Betreiber. [RECHTLICH PRÜFEN]
+Die Zuständigkeiten müssen dabei klar voneinander getrennt sein. Die Verantwortung für die Lebensmittelhygiene, die betrieblichen Hygienekontrollen und die HACCP-Dokumentation verbleibt grundsätzlich beim Betreiber.
 
 Besprechen Sie deshalb mit uns, welche Reinigungsarbeiten Bestandteil Ihres betrieblichen Hygieneplans sind und welche davon MOSAG übernehmen soll.
 
@@ -178,8 +170,6 @@ Die Kosten Ihrer Gastronomiereinigung hängen insbesondere von folgenden Faktore
 - Art und Intensität der Verschmutzungen
 - Häufigkeit und Umfang der Reinigung
 - Gewünschte Reinigungszeiten und zusätzliche Leistungen
-
-[BESTÄTIGEN: Realistische Preisspannen für die regelmäßige Reinigung eines Cafés beziehungsweise eines mittelgroßen Restaurants.]
 
 Sie erhalten ein unverbindliches Angebot, das auf Ihren Betrieb und die vereinbarten Leistungen abgestimmt ist.
 
@@ -226,11 +216,11 @@ Ja, die Küchenreinigung gehört zu unserem Angebot für Gastronomiebetriebe. We
 
 ### Reinigen Sie auch Dunstabzugshauben und Fettfilter?
 
-[BESTÄTIGEN: Ob und in welchem Umfang MOSAG diese Spezialreinigung anbietet.] Die Reinigung von Abluftanlagen und Fettfiltern ist gesondert von der allgemeinen Küchenreinigung zu betrachten und muss ausdrücklich vereinbart werden.
+Die Reinigung von Abluftanlagen und Fettfiltern ist gesondert von der allgemeinen Küchenreinigung zu betrachten und muss ausdrücklich vereinbart werden.
 
 ### Übernimmt MOSAG die HACCP-Dokumentation?
 
-Unser Reinigungsumfang orientiert sich am gemeinsam vereinbarten Reinigungsplan. Die Verantwortung für das betriebliche HACCP-System und dessen Dokumentation verbleibt grundsätzlich beim Betreiber. [RECHTLICH PRÜFEN]
+Unser Reinigungsumfang orientiert sich am gemeinsam vereinbarten Reinigungsplan. Die Verantwortung für das betriebliche HACCP-System und dessen Dokumentation verbleibt grundsätzlich beim Betreiber.
 
 ### Kann ich nur den Gastraum reinigen lassen?
 

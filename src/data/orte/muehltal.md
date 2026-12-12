@@ -123,7 +123,7 @@ Besonders bei abschüssigen Grundstücken und schattigen Bereichen in den südli
 
 Gemeinsam mit Ihnen stimmen wir die zu betreuenden Flächen ab und planen die saisonalen Einsätze. Eine Dokumentation erfolgt nach Vereinbarung.
 
-Eigentümer und Verantwortliche sollten vor Beginn der Wintersaison prüfen, welche Räum- und Streupflichten für ihr Grundstück gelten. [RECHTLICH PRÜFEN]
+Eigentümer und Verantwortliche sollten vor Beginn der Wintersaison prüfen, welche Räum- und Streupflichten für ihr Grundstück gelten.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 

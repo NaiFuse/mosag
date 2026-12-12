@@ -107,7 +107,7 @@ Wir besprechen mit Ihnen:
 - Wie die saisonalen Einsätze geplant werden
 - Welche Dokumentation vereinbart wird
 
-Der konkrete Leistungsumfang wird im Angebot festgehalten. Eigentümer und Verantwortliche sollten die für ihr Grundstück geltenden winterdienstbezogenen Pflichten individuell prüfen lassen. [RECHTLICH PRÜFEN]
+Der konkrete Leistungsumfang wird im Angebot festgehalten. Eigentümer und Verantwortliche sollten die für ihr Grundstück geltenden winterdienstbezogenen Pflichten individuell prüfen lassen.
 
 [Mehr zum Winterdienst](/leistungen/winterdienst/)
 
