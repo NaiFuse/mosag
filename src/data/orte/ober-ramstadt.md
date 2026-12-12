@@ -13,7 +13,7 @@ Von unserem Standort in Darmstadt sind es nur rund acht Kilometer Luftlinie bis 
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-Bei uns sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen gemeinsam, was Ihr Objekt benötigt, und erstellen Ihnen ein individuelles Angebot.
+Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen gemeinsam, was Ihr Objekt benötigt, und erstellen Ihnen ein individuelles Angebot.
 
 <a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt ein Preisangebot anfragen</span> <span aria-hidden="true">↗</span></a>
 
@@ -71,7 +71,7 @@ Sie sollen nicht kontrollieren müssen, ob diesmal wirklich alle vereinbarten Be
 
 Unser Anspruch ist eine gleichbleibend gründliche Reinigung. Die vereinbarten Aufgaben bilden dabei die Grundlage unserer Arbeit.
 
-### Sie sprechen direkt mit dem Inhaber
+### Sie sprechen direkt mit dem Geschäftsführer
 
 Wenn Sie Fragen haben, etwas ändern möchten oder Ihnen etwas auffällt, sprechen Sie direkt mit Mohamed El Yassini.
 
@@ -237,7 +237,7 @@ Wir vereinbaren Objekttermine individuell. Sie müssen für eine Objektbesichtig
 
 **Unser Unternehmensstandort:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

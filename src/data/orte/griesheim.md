@@ -95,7 +95,7 @@ Unser Anspruch ist eine gleichbleibend sorgfältige Ausführung der vereinbarten
 
 ### Persönlich erreichbar
 
-Bei uns sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber von MOSAG Gebäudeservice.
+Bei uns sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer von MOSAG Gebäudeservice.
 
 Kein Callcenter. Keine unnötigen Umwege. Wenn Sie etwas besprechen möchten, haben Sie einen persönlichen Ansprechpartner.
 
@@ -246,7 +246,7 @@ Bei der Einsatzplanung berücksichtigen wir die Zufahrt zu Ihrem Gebäude, verei
 
 Für eine Objektbesichtigung müssen Sie nicht nach Darmstadt kommen. Wir stimmen einen möglichen Termin an Ihrer Immobilie in Griesheim direkt mit Ihnen ab.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

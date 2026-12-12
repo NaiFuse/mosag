@@ -215,7 +215,7 @@ Sie müssen für eine Objektanfrage nicht nach Darmstadt fahren. Kontaktieren Si
 
 **Unser Unternehmensstandort:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)
@@ -250,7 +250,7 @@ Eine Objektbesichtigung in Mainz kann individuell vereinbart werden. Teilen Sie 
 
 ### Hat MOSAG eine Niederlassung in Mainz?
 
-Nein. MOSAG ist ein Einzelunternehmen mit Sitz in Darmstadt. Mainz gehört zum regionalen Anfragegebiet. Ob wir Ihre konkrete Immobilie betreuen können, stimmen wir persönlich mit Ihnen ab.
+Nein. MOSAG hat seinen Sitz in Darmstadt. Mainz gehört zum regionalen Anfragegebiet. Ob wir Ihre konkrete Immobilie betreuen können, stimmen wir persönlich mit Ihnen ab.
 
 ### Reinigen Sie auch Bürogebäude im Gewerbegebiet Hechtsheim?
 

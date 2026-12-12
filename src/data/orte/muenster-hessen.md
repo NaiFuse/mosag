@@ -156,7 +156,7 @@ Unser Anspruch ist es, Ihr Objekt bei jeder Reinigung mit derselben Sorgfalt zu 
 
 ### Sie sprechen direkt mit dem Geschäftsführer
 
-Wenn Sie etwas besprechen möchten, landen Sie nicht in einem Callcenter. Ihr Ansprechpartner ist Mohamed El Yassini, Inhaber von MOSAG Gebäudeservice.
+Wenn Sie etwas besprechen möchten, landen Sie nicht in einem Callcenter. Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer von MOSAG Gebäudeservice.
 
 Das macht Absprachen persönlicher und die Kommunikation übersichtlicher.
 
@@ -231,7 +231,7 @@ Bei der Planung unserer Leistungen berücksichtigen wir auch die Zugänglichkeit
 
 **Unser Unternehmenssitz:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

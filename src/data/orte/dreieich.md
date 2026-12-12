@@ -311,7 +311,7 @@ Ja, Sie können beispielsweise Unterhaltsreinigung, Fensterreinigung und Hausmei
 
 ### Ist MOSAG direkt in Dreieich ansässig?
 
-Nein. MOSAG Gebäudeservice ist ein Einzelunternehmen mit Sitz in der Moltkestraße 10 in 64295 Darmstadt. Wir haben weder eine Niederlassung noch ein separates Büro in Dreieich. Unsere Leistungen können jedoch für Objekte in Dreieich individuell angefragt werden.
+Nein. MOSAG Gebäudeservice hat seinen Sitz in der Moltkestraße 10 in 64295 Darmstadt. Wir haben weder eine Niederlassung noch ein separates Büro in Dreieich. Unsere Leistungen können jedoch für Objekte in Dreieich individuell angefragt werden.
 
 ### Bieten Sie auch Winterdienst für Gewerbeimmobilien in Dreieich an?
 
@@ -345,6 +345,6 @@ Oder rufen Sie direkt an: **[+49 172 3103033](tel:+491723103033)**
 
 [Weitere Kontaktmöglichkeiten](/kontakt/)
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10, 64295 Darmstadt<br/>
 Gebäudereinigung und Gebäudeservice für Darmstadt, Dreieich und das Rhein-Main-Gebiet – nach individueller Vereinbarung.

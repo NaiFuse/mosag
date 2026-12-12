@@ -220,7 +220,7 @@ Die konkreten Einsatzbedingungen klären wir vor Aufnahme der Zusammenarbeit.
 
 ### Unsere Kontaktdaten
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**
+**MOSAG Gebäudeservice**
 
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
@@ -262,7 +262,7 @@ Die gewünschten Einsatzzeiten besprechen wir bei der Angebotserstellung. Gerade
 
 ### Hat MOSAG einen Standort in Hanau?
 
-Nein. MOSAG ist ein Einzelunternehmen mit Sitz in der Moltkestraße 10 in Darmstadt. Von dort aus betreuen wir individuell vereinbarte Objekte im Rhein-Main-Gebiet.
+Nein. MOSAG hat seinen Sitz in der Moltkestraße 10 in Darmstadt. Von dort aus betreuen wir individuell vereinbarte Objekte im Rhein-Main-Gebiet.
 
 ### Wie finde ich eine gute Reinigungsfirma in Hanau?
 

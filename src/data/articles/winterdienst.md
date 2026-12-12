@@ -377,7 +377,7 @@ Unser Anfrageformular ist kurz und schnell ausgefüllt. Anschließend melden wir
 
 Sie möchten lieber direkt mit uns sprechen? Rufen Sie uns unter [+49 172 3103033](tel:+491723103033) an.
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10, 64295 Darmstadt
 
 Ihr persönlicher Gebäudeservice für Darmstadt und das Rhein-Main-Gebiet.

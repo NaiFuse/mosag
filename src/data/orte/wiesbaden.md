@@ -216,11 +216,11 @@ Hier kann eine abgestimmte Kombination aus Unterhalts- und Glasreinigung helfen,
 
 ## Von Darmstadt nach Wiesbaden – unser Standort und die Anfahrt
 
-MOSAG ist ein inhabergeführtes Einzelunternehmen mit Sitz in Darmstadt.
+MOSAG ist ein inhabergeführtes Unternehmen mit Sitz in Darmstadt.
 
 **Unsere Geschäftsadresse:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

@@ -301,7 +301,7 @@ Unser Einsatzgebiet umfasst Darmstadt und die Rhein-Main-Region. Ob wir Ihren ko
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr Ansprechpartner ist Mohamed El Yassini, Inhaber und Geschäftsführer von MOSAG Gebäudeservice. Sie besprechen Ihre Anforderungen direkt mit ihm und müssen sich nicht an ein externes Callcenter wenden.
+Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer von MOSAG Gebäudeservice. Sie besprechen Ihre Anforderungen direkt mit ihm und müssen sich nicht an ein externes Callcenter wenden.
 
 ## Hausmeisterservice Darmstadt – jetzt unverbindlich Ihren Preis erfahren
 
@@ -315,8 +315,8 @@ Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell. Anschließend me
 
 Natürlich können Sie uns auch [direkt anrufen](tel:+491723103033) oder über unsere [Kontaktseite](/kontakt/) erreichen.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
-Inhaber: Mohamed El Yassini<br/>
+**MOSAG Gebäudeservice**<br/>
+Geschäftsführer: Mohamed El Yassini<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

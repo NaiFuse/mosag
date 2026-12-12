@@ -185,7 +185,7 @@ Unser Anspruch ist eine gleichbleibend gründliche Reinigung. Die vereinbarten L
 
 Wenn Sie eine Frage haben oder etwas besprechen möchten, brauchen Sie kein Callcenter und keine langen Kommunikationswege.
 
-Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber und Geschäftsführer.
+Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer.
 
 Persönliche Kommunikation gehört für uns genauso zum Gebäudeservice wie die eigentliche Reinigung.
 
@@ -223,7 +223,7 @@ Ob Ihre konkrete Adresse in Reinheim betreut werden kann, klären wir persönlic
 
 ### Unser Unternehmenssitz
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

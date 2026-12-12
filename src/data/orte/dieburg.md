@@ -13,7 +13,7 @@ Was Sie von uns erwarten können?
 
 - **Direkt aus der Umgebung:** Kurze Wege zwischen Darmstadt und Dieburg.
 - **Konstant gründlich:** Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
-- **Persönlich erreichbar:** Sie sprechen direkt mit unserem Inhaber Mohamed El Yassini.
+- **Persönlich erreichbar:** Sie sprechen direkt mit unserem Geschäftsführer Mohamed El Yassini.
 - **Klare Vereinbarungen:** Wir halten uns an das, was wir mit Ihnen besprechen.
 - **Faire Preise:** Ein individuelles Angebot passend zu Ihrem Gebäude.
 
@@ -150,11 +150,11 @@ Sie vereinbaren mit uns einen bestimmten Leistungsumfang. An diesem orientieren 
 
 Unser Anspruch ist, dass Sie sich nicht bei jedem Reinigungstermin erneut Gedanken über die Sauberkeit Ihres Objekts machen müssen.
 
-### Sie sprechen direkt mit dem Inhaber
+### Sie sprechen direkt mit dem Geschäftsführer
 
 Wenn Sie eine Frage haben oder etwas besprechen möchten, landen Sie nicht in einem Callcenter.
 
-Ihr Ansprechpartner ist Mohamed El Yassini, Inhaber von MOSAG Gebäudeservice.
+Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer von MOSAG Gebäudeservice.
 
 Das macht die Kommunikation einfacher, insbesondere wenn sich die Anforderungen Ihres Objekts ändern oder mehrere Leistungen abgestimmt werden müssen.
 
@@ -230,7 +230,7 @@ Neben Dieburg gehören auch die umliegenden Gemeinden [Münster](/einsatzgebiet/
 
 ### Unser Unternehmensstandort
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)
@@ -279,7 +279,7 @@ Die Kosten richten sich nach der Größe des Objekts, der Reinigungshäufigkeit 
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr direkter Ansprechpartner ist Mohamed El Yassini, Inhaber von MOSAG Gebäudeservice. Sie können Fragen und Anliegen persönlich mit ihm besprechen, ohne den Umweg über ein Callcenter.
+Ihr direkter Ansprechpartner ist Mohamed El Yassini, Geschäftsführer von MOSAG Gebäudeservice. Sie können Fragen und Anliegen persönlich mit ihm besprechen, ohne den Umweg über ein Callcenter.
 
 ## Suchen Sie eine zuverlässige Gebäudereinigung in Dieburg?
 

@@ -25,7 +25,7 @@ Babenhausen verbindet eine historische Altstadt mit Gewerbeflächen, gewachsenen
 
 Während Geschäfte rund um den Marktplatz Wert auf saubere Eingänge und gepflegte Schaufenster legen, benötigen Unternehmen entlang der B26 eine Reinigung, die sich mit ihrem Betriebsalltag vereinbaren lässt. Hausverwaltungen wiederum brauchen einen Dienstleister, der vereinbarte Aufgaben zuverlässig erledigt.
 
-Unser Standort in Darmstadt liegt rund 24 Kilometer Luftlinie von Babenhausen entfernt. Wir sind ein regionales Einzelunternehmen mit einem persönlichen Ansprechpartner statt anonymer Kundenbetreuung.
+Unser Standort in Darmstadt liegt rund 24 Kilometer Luftlinie von Babenhausen entfernt. Wir sind ein regionales Unternehmen mit einem persönlichen Ansprechpartner statt anonymer Kundenbetreuung.
 
 Ob Ihre konkrete Adresse in unserem Einsatzgebiet liegt, klären wir gemeinsam bei Ihrer Anfrage.
 
@@ -225,7 +225,7 @@ Bei der Planung von Reinigungsarbeiten berücksichtigen wir die Lage Ihres Objek
 
 **Unser Unternehmensstandort:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

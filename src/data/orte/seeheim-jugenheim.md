@@ -213,7 +213,7 @@ Bei der Planung von Reinigungseinsätzen berücksichtigen wir die Zufahrt zu Ihr
 
 Gerade bei Geschäften im Ortskern ist es sinnvoll, Zugangsmöglichkeiten und Kundenverkehr bereits vor Beginn der Zusammenarbeit zu besprechen.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

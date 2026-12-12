@@ -152,7 +152,7 @@ Unser Anspruch ist eine gleichbleibend sorgfältige Reinigung. Was wir mit Ihnen
 
 ### Sie sprechen direkt mit dem Geschäftsführer
 
-Wenn Sie eine Frage haben oder etwas besprechen möchten, sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber von MOSAG.
+Wenn Sie eine Frage haben oder etwas besprechen möchten, sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer von MOSAG.
 
 Kein Callcenter, keine unnötigen Umwege. Stattdessen eine persönliche Kommunikation mit demjenigen, der die Verantwortung für das Unternehmen trägt.
 
@@ -237,8 +237,8 @@ Die Anfahrt zu Offenbacher Objekten wird abhängig vom jeweiligen Standort gepla
 
 Bei der Planung vereinbarter Einsätze berücksichtigen wir die Zugangsmöglichkeiten Ihrer Immobilie und die jeweiligen betrieblichen Anforderungen.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
-Inhaber: Mohamed El Yassini<br/>
+**MOSAG Gebäudeservice**<br/>
+Geschäftsführer: Mohamed El Yassini<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [0172 3103033](tel:+491723103033)
@@ -283,7 +283,7 @@ Das hängt davon ab, wie intensiv Ihr Gebäude genutzt wird. Ein stark frequenti
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr direkter Ansprechpartner ist Mohamed El Yassini, der Inhaber von MOSAG Gebäudeservice. Sie können Fragen, Wünsche und vereinbarte Aufgaben persönlich mit ihm besprechen.
+Ihr direkter Ansprechpartner ist Mohamed El Yassini, der Geschäftsführer von MOSAG Gebäudeservice. Sie können Fragen, Wünsche und vereinbarte Aufgaben persönlich mit ihm besprechen.
 
 ### Wie finde ich die richtige Reinigungsfirma in Offenbach?
 

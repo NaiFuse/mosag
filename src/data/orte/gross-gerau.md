@@ -223,8 +223,8 @@ Für die Organisation Ihrer Gebäudebetreuung berücksichtigen wir die Lage des 
 
 Ob Ihre konkrete Objektadresse in unserem Einsatzgebiet liegt, klären wir bei Ihrer Anfrage.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
-Inhaber: Mohamed El Yassini<br/>
+**MOSAG Gebäudeservice**<br/>
+Geschäftsführer: Mohamed El Yassini<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

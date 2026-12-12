@@ -232,7 +232,7 @@ MOSAG Gebäudeservice hat seinen Unternehmenssitz in Darmstadt.
 
 **Unsere Anschrift:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)
@@ -287,7 +287,7 @@ Ja. MOSAG bietet Fensterreinigung für gewerbliche Objekte an. Dazu gehören nac
 
 ### Hat MOSAG eine Niederlassung direkt in Langen?
 
-Nein. MOSAG ist ein inhabergeführtes Einzelunternehmen mit Sitz in der Moltkestraße 10 in Darmstadt. Wir haben keine Niederlassung in Langen. Dennoch können wir Anfragen für Gebäude in Langen prüfen und bei individueller Vereinbarung entsprechende Leistungen vor Ort übernehmen. Ihr direkter Ansprechpartner ist Geschäftsführer Mohamed El Yassini.
+Nein. MOSAG ist ein inhabergeführtes Unternehmen mit Sitz in der Moltkestraße 10 in Darmstadt. Wir haben keine Niederlassung in Langen. Dennoch können wir Anfragen für Gebäude in Langen prüfen und bei individueller Vereinbarung entsprechende Leistungen vor Ort übernehmen. Ihr direkter Ansprechpartner ist Geschäftsführer Mohamed El Yassini.
 
 ### Wie kann ich ein Angebot für mein Gebäude in Langen anfordern?
 

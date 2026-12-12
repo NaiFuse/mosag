@@ -214,7 +214,7 @@ Bei der Planung von Reinigungseinsätzen berücksichtigen wir nach Absprache die
 - **Aus dem Gewerbegebiet Roßdorf-West:** Über die Straßenanbindung in Richtung B26 und Darmstadt.
 - **Aus Gundernhausen:** Über die örtlichen Verbindungsstraßen in Richtung Roßdorf und Darmstadt.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [0172 3103033](tel:+491723103033)

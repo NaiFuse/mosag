@@ -145,7 +145,7 @@ Dazu gehören für uns:
 
 ### Direkter Kontakt zu Mohamed El Yassini
 
-Bei MOSAG sprechen Sie direkt mit Geschäftsführer und Inhaber Mohamed El Yassini.
+Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini.
 
 Sie müssen sich nicht erst durch eine Telefonzentrale arbeiten oder Ihr Anliegen mehrfach erklären.
 

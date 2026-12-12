@@ -241,7 +241,7 @@ MOSAG unterhält keine Niederlassung in Groß-Zimmern. Wir organisieren unsere D
 
 **Unser Unternehmenssitz:**
 
-MOSAG – Mo's Sauberer Authentischer Gebäudeservice<br/>
+MOSAG Gebäudeservice<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

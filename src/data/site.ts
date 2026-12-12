@@ -41,7 +41,7 @@ export const photos: Record<string, PhotoSlot> = {
  hausmeisterservice: { src: '/images/leistungen/hausmeisterservice-mosag.webp', alt: 'MOSAG-Hausmeister wechseln Leuchtmittel und warten Türen im Foyer', note: 'Hausmeisterservice im Objekt' },
  sonderreinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'MOSAG-Team bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Sonderreinigung / Grundreinigung' },
  process: { alt: 'Gemeinsame Objektbesichtigung vor Angebotserstellung', note: 'Objektbesichtigung / Beratungsgespräch' },
- about1: { alt: 'Das MOSAG-Team bei der Arbeit', note: 'Team / Inhaber bei der Arbeit (Hochformat)' },
+ about1: { alt: 'Das MOSAG-Team bei der Arbeit', note: 'Team / Geschäftsführer bei der Arbeit (Hochformat)' },
  about2: { alt: 'Reinigungsausstattung von MOSAG', note: 'Arbeitsmaterial / Ausstattung' },
  about3: { alt: 'Gepflegter Eingangsbereich nach der Reinigung', note: 'Ergebnis: gepflegter Eingangsbereich' },
  values: { alt: 'MOSAG-Mitarbeiter vor einem betreuten Objekt in Darmstadt', note: 'Team- oder Arbeitsfoto (Hochformat)' }

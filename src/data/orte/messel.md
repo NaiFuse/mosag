@@ -241,7 +241,7 @@ Bei der Abstimmung der Reinigungstermine berücksichtigen wir die Zufahrt zu Ihr
 
 Unser Unternehmensstandort:
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)

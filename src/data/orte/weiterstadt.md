@@ -244,7 +244,7 @@ Die räumliche Nähe macht uns zu einem Ansprechpartner für Unternehmen und Hau
 
 Gerade im Umfeld der A5-Anschlussstelle Weiterstadt und der Gewerbegebiete kann das Verkehrsaufkommen je nach Tageszeit unterschiedlich ausfallen. Bei der Abstimmung der Reinigung berücksichtigen wir deshalb auch die Zugänglichkeit Ihres Objekts und Ihre betrieblichen Abläufe.
 
-**MOSAG – Mo's Sauberer Authentischer Gebäudeservice**<br/>
+**MOSAG Gebäudeservice**<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)
