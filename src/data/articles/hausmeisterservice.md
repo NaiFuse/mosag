@@ -56,6 +56,16 @@ Dabei ist uns ein gleichbleibender Standard wichtig. Die Betreuung soll nicht nu
 
 Wenn zusätzlich eine regelmäßige Reinigung erforderlich ist, lässt sich diese separat in den Leistungsumfang aufnehmen.
 
+### Außenanlagen und Unkrautentfernung
+
+Der erste Eindruck eines Gebäudes entsteht schon vor der Tür.
+
+Unkraut in Pflasterfugen, auf Wegen, Einfahrten und Parkplätzen wirkt schnell ungepflegt. Und es kommt jedes Jahr wieder.
+
+Wir entfernen Unkraut aus Fugen, Wegen, Hofflächen und Beeten und halten die vereinbarten Außenflächen im Laufe der Saison sauber. Einmalig, zum Beispiel vor einer Übergabe, oder regelmäßig als Teil Ihres Hausmeisterservice.
+
+Im Winter übernehmen wir auf Wunsch auch den [Winterdienst](/leistungen/winterdienst/) für dieselben Flächen.
+
 ### Koordination vereinbarter Serviceaufgaben
 
 Bei größeren Immobilien oder mehreren betreuten Objekten müssen unterschiedliche Aufgaben aufeinander abgestimmt werden.
@@ -91,6 +101,8 @@ Ein gepflegtes Gewerbeobjekt trägt zu einem professionellen Gesamteindruck bei.
 Unser Hausmeisterservice für Gewerbeimmobilien orientiert sich an den Anforderungen Ihres Standorts.
 
 Gemeinsam besprechen wir, welche Bereiche regelmäßig betreut werden sollen und wie sich die vereinbarten Aufgaben sinnvoll in Ihren Betriebsalltag integrieren lassen.
+
+Für Produktions- und Lagerhallen bieten wir zusätzlich eine [Industriereinigung](/leistungen/industriereinigung/) an.
 
 ### Hausmeisterservice für öffentliche Einrichtungen
 

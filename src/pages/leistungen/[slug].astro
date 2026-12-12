@@ -31,6 +31,10 @@ const [mainArticle, restArticle] = cut > 0 ? [html.slice(0,cut), html.slice(cut)
 // wiederholt; Links führen immer auf die allgemeinen Ortsseiten (keine leistungsspezifischen Ortsseiten).
 const regionTowns: Record<string,string[]> = {
  unterhaltsreinigung: ['muehltal','pfungstadt','rossdorf'],
+ bueroreinigung: ['muehltal','rossdorf','ober-ramstadt'],
+ gastronomiereinigung: ['offenbach','langen','muehltal'],
+ industriereinigung: ['dieburg','moerfelden-walldorf','langen'],
+ umzugsreinigung: ['muehltal','rossdorf','dreieich'],
  baureinigung: ['muehltal','pfungstadt','rossdorf'],
  praxisreinigung: ['griesheim','pfungstadt','ober-ramstadt'],
  treppenhausreinigung: ['weiterstadt','griesheim','pfungstadt','muehltal'],

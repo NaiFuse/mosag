@@ -1,5 +1,6 @@
 ---
 # Quelle: seo/content/leistungen/04-unterhaltsreinigung.md – Wortlaut nicht ändern
+# Ergänzt 2026-12-12 (nicht aus der Vorlage): H2 „Eine feste Reinigungskraft für Ihr Objekt“
 pageStyle: editorial
 title: "Unterhaltsreinigung Darmstadt – Regelmäßige Büro- & Gewerbereinigung"
 description: "Unterhaltsreinigung in Darmstadt für Büros und Gewerbe. Feste Reinigungsintervalle, gründliche Reinigung und direkter Ansprechpartner. Jetzt Preis anfragen."
@@ -95,6 +96,20 @@ Welche Flächen und Arbeiten zur Reinigung gehören, halten wir ausdrücklich fe
 Auch die Entleerung vereinbarter Abfallbehälter kann Teil Ihrer regelmäßigen Reinigung sein.
 
 Besondere Abfallarten und Zuständigkeiten müssen vorab geklärt werden.
+
+## Eine feste Reinigungskraft für Ihr Objekt
+
+Viele Unternehmen suchen zuerst einfach eine Reinigungskraft. Jemanden, der regelmäßig kommt, die Räume kennt und weiß, worauf es ankommt.
+
+Genau so arbeiten wir.
+
+Ihr Objekt wird von festen Reinigungskräften betreut, die Ihre Räume, Ihre Abläufe und Ihre Wünsche kennen. Sie müssen nicht jede Woche neu erklären, was zu tun ist.
+
+Fällt jemand wegen Urlaub oder Krankheit aus, kümmern wir uns um die Vertretung. [BESTÄTIGEN: Vertretung bei Urlaub und Krankheit wird von MOSAG organisiert.]
+
+Und wenn etwas nicht passt, rufen Sie nicht bei einer Agentur an, sondern direkt bei uns.
+
+Wie das speziell im Büro aussieht, lesen Sie auf unserer Seite zur [Büroreinigung](/leistungen/bueroreinigung/).
 
 ## Nicht jeder Raum muss jeden Tag gereinigt werden
 

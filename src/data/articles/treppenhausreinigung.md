@@ -74,6 +74,8 @@ Eine regelmäßige professionelle Treppenhausreinigung schafft hier einen einhei
 
 Statt wechselnder Zuständigkeiten gibt es einen festen Ansprechpartner und einen vereinbarten Leistungsumfang.
 
+Steht ein Mieterwechsel an, übernehmen wir auf Wunsch auch die [Umzugsreinigung](/leistungen/umzugsreinigung/) der leeren Wohnung.
+
 Besonders wichtig ist dabei, dass die Reinigung nicht nur in den ersten Wochen gründlich erfolgt, sondern auch langfristig auf einem gleichbleibenden Niveau bleibt.
 
 ### Treppenhausreinigung für Gewerbeimmobilien

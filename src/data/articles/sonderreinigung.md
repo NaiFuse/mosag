@@ -1,5 +1,6 @@
 ---
 # Quelle: seo/content/leistungen/05-sonderreinigung.md – Wortlaut nicht ändern
+# Ergänzt 2026-12-12 (nicht aus der Vorlage): H2 Grundreinigung, Polsterreinigung, Desinfektionsreinigung
 pageStyle: editorial
 title: "Sonderreinigung Darmstadt – Grund- & Intensivreinigung für Gewerbeimmobilien"
 description: "Sonderreinigung in Darmstadt bei hartnäckigen Verschmutzungen und besonderem Reinigungsbedarf. Individuelle Lösungen für Gewerbe. Jetzt ein Angebot anfragen."
@@ -114,6 +115,47 @@ Sie müssen nicht selbst wissen, wie Ihre benötigte Reinigung im Fachjargon hei
 Zeigen Sie uns einfach das Problem.
 
 Wir besprechen mit Ihnen, welche Leistung dafür geeignet ist.
+
+## Grundreinigung für Büros und Gewerbeflächen
+
+Auch bei regelmäßiger Reinigung bleibt mit der Zeit etwas zurück.
+
+Ablagerungen in Fugen, Kalk in Sanitärräumen, Staub auf Heizkörpern, Türrahmen und Fußleisten. Stellen, die bei der laufenden Pflege nicht jedes Mal mitgereinigt werden.
+
+Bei einer Grundreinigung nehmen wir uns diese Bereiche gezielt vor:
+
+- Böden, abgestimmt auf den jeweiligen Bodenbelag
+- Sanitärbereiche und Teeküchen
+- Türen, Zargen, Heizkörper und Fensterbänke
+- Schwer zugängliche Ecken und Kanten
+
+Viele Unternehmen lassen eine Grundreinigung ein- bis zweimal im Jahr durchführen. Andere vor einem Neustart in der [Unterhaltsreinigung](/leistungen/unterhaltsreinigung/), nach einem Mieterwechsel oder wenn sich die Räume einfach nicht mehr richtig sauber anfühlen.
+
+Welche Flächen dazugehören, legen wir gemeinsam nach einer Besichtigung fest.
+
+Für Restaurants, Cafés und Kantinen gibt es außerdem unsere laufende [Gastronomiereinigung](/leistungen/gastronomiereinigung/).
+
+## Polsterreinigung für Büro, Praxis und Wartebereich
+
+Bürostühle, Sofas in der Lounge, Sitzbänke im Wartezimmer.
+
+Polster nehmen über die Jahre Staub, Flecken und Gerüche auf, die man mit dem Staubsauger nicht mehr erreicht.
+
+Wir reinigen Polstermöbel materialschonend und stimmen das Verfahren auf den jeweiligen Bezugsstoff ab. Vorher schauen wir uns an, aus welchem Material die Polster bestehen und welche Flecken entfernt werden sollen.
+
+Die Polsterreinigung lässt sich gut mit einer Grundreinigung der Räume verbinden. Dann ist alles auf einmal erledigt.
+
+## Desinfektionsreinigung nach Bedarf
+
+Manchmal reicht sauber allein nicht aus.
+
+Zum Beispiel nach einem Krankheitsfall im Team, in Zeiten mit vielen Infekten oder in Bereichen mit vielen Besuchern.
+
+Bei einer Desinfektionsreinigung behandeln wir neben der gewöhnlichen Reinigung gezielt Kontaktflächen wie Türgriffe, Lichtschalter, Handläufe, Tastaturen, Tische und Sanitäranlagen.
+
+Welche Flächen desinfiziert werden und wie oft, vereinbaren wir vorab ausdrücklich mit Ihnen. Das kann einmalig, anlassbezogen oder regelmäßig sein.
+
+Für Arzt-, Zahnarzt- und Therapiepraxen gelten eigene Anforderungen. Mehr dazu auf unserer Seite zur [Praxisreinigung](/leistungen/praxisreinigung/).
 
 ## Warum Sie bei hartnäckigen Verschmutzungen vorsichtig sein sollten
 
