@@ -1,7 +1,6 @@
 ---
 # Quelle: LLM-Text aus seo/prompts/08-gastronomiereinigung.md (2026-12-12), Links ergänzt
 pageStyle: editorial
-title: "Gastronomiereinigung Darmstadt – Nach Feierabend | MOSAG"
 description: "Gastronomiereinigung in Darmstadt und Rhein-Main. Wir reinigen Restaurants, Cafés, Bars und Küchen auch nach Betriebsschluss. Jetzt Angebot anfragen."
 h1: "Gastronomiereinigung Darmstadt"
 tagline: "Sie schließen ab. Wir kümmern uns um die Reinigung."

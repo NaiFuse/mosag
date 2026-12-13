@@ -1,7 +1,6 @@
 ---
 # Quelle: LLM-Text aus seo/prompts/07-bueroreinigung.md (2026-12-12), Links ergänzt
 pageStyle: editorial
-title: "Büroreinigung Darmstadt – Feste Reinigungskräfte | MOSAG"
 description: "Büroreinigung in Darmstadt und Rhein-Main. Feste Reinigungskräfte, flexible Reinigungszeiten und persönlicher Ansprechpartner. Jetzt Angebot anfragen."
 h1: "Büroreinigung Darmstadt"
 tagline: "Sie kümmern sich um Ihr Unternehmen. Wir kümmern uns um Ihr Büro."

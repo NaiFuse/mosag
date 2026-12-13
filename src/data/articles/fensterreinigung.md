@@ -1,7 +1,6 @@
 ---
 # Quelle: seo/content/leistungen/03-fensterreinigung.md – Wortlaut nicht ändern
 pageStyle: editorial
-title: "Fensterreinigung Darmstadt – Fensterputzer für Büros, Geschäfte & Glasflächen"
 description: "Fensterreinigung in Darmstadt für Büros, Geschäfte und Gewerbeimmobilien. Saubere Glasflächen und individuelle Intervalle. Jetzt unverbindlich Preis anfragen."
 h1: "Fensterreinigung Darmstadt"
 tagline: "Saubere Fenster. Auch wenn die Sonne scheint."

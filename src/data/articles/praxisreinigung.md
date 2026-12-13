@@ -1,7 +1,6 @@
 ---
 # Quelle: seo/content/leistungen/02-praxisreinigung.md – Wortlaut nicht ändern
 pageStyle: editorial
-title: "Praxisreinigung Darmstadt – Reinigung für Arzt-, Zahnarzt- & Therapiepraxen"
 description: "Praxisreinigung in Darmstadt für Arzt-, Zahnarzt- und Therapiepraxen. Individuelle Reinigungspläne und feste Zeiten. Jetzt unverbindliches Angebot anfragen."
 h1: "Praxisreinigung Darmstadt"
 tagline: "Sie kümmern sich um Ihre Patienten. Wir kümmern uns um Ihre Räume."

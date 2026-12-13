@@ -2,7 +2,6 @@
 # Quelle: seo/content/leistungen/04-unterhaltsreinigung.md – Wortlaut nicht ändern
 # Ergänzt 2026-12-12 (nicht aus der Vorlage): H2 „Eine feste Reinigungskraft für Ihr Objekt“
 pageStyle: editorial
-title: "Unterhaltsreinigung Darmstadt – Regelmäßige Büro- & Gewerbereinigung"
 description: "Unterhaltsreinigung in Darmstadt für Büros und Gewerbe. Feste Reinigungsintervalle, gründliche Reinigung und direkter Ansprechpartner. Jetzt Preis anfragen."
 h1: "Unterhaltsreinigung Darmstadt"
 tagline: "Eine Reinigungsfirma, der Sie nicht hinterherlaufen müssen."

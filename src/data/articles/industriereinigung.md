@@ -1,7 +1,6 @@
 ---
 # Quelle: LLM-Text aus seo/prompts/09-industriereinigung.md (2026-12-12), Links ergänzt
 pageStyle: editorial
-title: "Industriereinigung Darmstadt – Hallenreinigung | MOSAG"
 description: "Industriereinigung in Darmstadt und Rhein-Main. Wir reinigen Produktionshallen, Lagerhallen und Werkstätten nach Absprache. Jetzt Angebot anfragen."
 h1: "Industriereinigung Darmstadt"
 tagline: "Ihr Betrieb läuft. Wir kümmern uns um die Reinigung."

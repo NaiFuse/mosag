@@ -1,7 +1,6 @@
 ---
 # Quelle: LLM-Text aus seo/prompts/10-umzugsreinigung.md (2026-12-12), Links ergänzt
 pageStyle: editorial
-title: "Umzugsreinigung Darmstadt – Reinigung zur Übergabe | MOSAG"
 description: "Umzugsreinigung in Darmstadt und Rhein-Main. Wir reinigen leerstehende Büros, Wohnungen und Gewerbeflächen vor der Übergabe. Jetzt Angebot anfragen."
 h1: "Umzugsreinigung Darmstadt"
 tagline: "Die Möbel sind raus. Den Rest übernehmen wir."

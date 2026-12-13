@@ -2,7 +2,6 @@
 # Quelle: seo/content/leistungen/05-sonderreinigung.md – Wortlaut nicht ändern
 # Ergänzt 2026-12-12 (nicht aus der Vorlage): H2 Grundreinigung, Polsterreinigung, Desinfektionsreinigung
 pageStyle: editorial
-title: "Sonderreinigung Darmstadt – Grund- & Intensivreinigung für Gewerbeimmobilien"
 description: "Sonderreinigung in Darmstadt bei hartnäckigen Verschmutzungen und besonderem Reinigungsbedarf. Individuelle Lösungen für Gewerbe. Jetzt ein Angebot anfragen."
 h1: "Sonderreinigung Darmstadt"
 tagline: "Für den Schmutz, der einfach nicht weggeht."

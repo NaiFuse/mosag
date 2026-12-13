@@ -1,7 +1,6 @@
 ---
 # Quelle: seo/content/leistungen/01-baureinigung.md – Wortlaut nicht ändern
 pageStyle: editorial
-title: "Baureinigung Darmstadt – Bauendreinigung nach Neubau, Umbau & Sanierung"
 description: "Baureinigung in Darmstadt für Neubau, Umbau und Sanierung. MOSAG reinigt Böden, Fenster und Oberflächen vor der Übergabe. Jetzt individuelles Angebot anfragen."
 h1: "Baureinigung Darmstadt"
 tagline: "Fertig gebaut. Sauber übergeben."
