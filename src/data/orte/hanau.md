@@ -10,7 +10,7 @@ Ob Bürogebäude im Industriepark Wolfgang, Ladenfläche am Freiheitsplatz oder 
 Genau dafür gibt es MOSAG Gebäudeservice. Wir betreuen gewerbliche Immobilien, Hausverwaltungen, Unternehmen und öffentliche Einrichtungen im Rhein-Main-Gebiet – mit persönlich abgestimmten Reinigungsleistungen und klaren Vereinbarungen.
 
 - **Konstant gründlich:** Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
-- **Persönlich erreichbar:** Sie sprechen direkt mit Geschäftsführer Mohamed El Yassini.
+- **Persönlich erreichbar:** Sie sprechen direkt mit Inhaber Mohamed El Yassini.
 - **Faire Preise:** Sie erhalten ein individuelles Angebot für Ihr Objekt.
 - **Verlässlich:** Wir halten uns an unsere Vereinbarungen.
 
@@ -175,7 +175,7 @@ Eine gute Reinigung erkennen Sie nicht nur am ersten Tag. Entscheidend ist, wie 
 
 Unser Anspruch ist es, die vereinbarte Reinigungsqualität dauerhaft beizubehalten. Sie sollen nicht ständig kontrollieren oder dieselben Punkte erneut ansprechen müssen.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Wenn Sie Fragen haben, sprechen Sie direkt mit Mohamed El Yassini. Kein Callcenter und keine unnötigen Umwege.
 
@@ -274,7 +274,7 @@ Achten Sie auf einen klar definierten Leistungsumfang, nachvollziehbare Angebote
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr Ansprechpartner ist Geschäftsführer Mohamed El Yassini. Sie können ihn direkt unter [0172 3103033](tel:+491723103033) erreichen und Ihre Fragen persönlich mit ihm besprechen.
+Ihr Ansprechpartner ist Inhaber Mohamed El Yassini. Sie können ihn direkt unter [0172 3103033](tel:+491723103033) erreichen und Ihre Fragen persönlich mit ihm besprechen.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Offenbach](/einsatzgebiet/offenbach/), [Gebäudereinigung Frankfurt](/einsatzgebiet/frankfurt/) und [Gebäudereinigung Babenhausen](/einsatzgebiet/babenhausen/).
 

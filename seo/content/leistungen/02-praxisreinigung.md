@@ -141,7 +141,7 @@ So können die Räume ohne unnötige Unterbrechungen gereinigt werden.
 
 Sie sollten bei einem Problem nicht erst herausfinden müssen, wer für Ihre Praxis zuständig ist.
 
-Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, unserem Geschäftsführer.
+Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, unserem Inhaber.
 
 Wenn sich Ihre Sprechzeiten ändern, ein Raum hinzukommt oder Sie mit einer Reinigung unzufrieden sind, können Sie das persönlich ansprechen.
 
@@ -226,7 +226,7 @@ Ja. Die Fenster- und Glasreinigung kann ergänzend zur regelmäßigen Praxisrein
 
 ### Wer ist unser Ansprechpartner bei Rückfragen?
 
-Sie sprechen direkt mit der Geschäftsführung von MOSAG.
+Sie sprechen direkt mit dem Inhaber von MOSAG.
 
 ## Eine Aufgabe weniger für Ihr Praxisteam.
 

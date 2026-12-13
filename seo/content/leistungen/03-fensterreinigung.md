@@ -160,7 +160,7 @@ Sie möchten einen zusätzlichen Reinigungstermin vereinbaren und sprechen plöt
 
 Also erklären Sie alles noch einmal.
 
-Bei MOSAG sprechen Sie direkt mit unserer Geschäftsführung.
+Bei MOSAG sprechen Sie direkt mit unserem Inhaber.
 
 Der Umfang Ihrer Fensterreinigung wird individuell mit Ihnen vereinbart. Auch die Häufigkeit und besondere Anforderungen halten wir fest.
 

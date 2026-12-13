@@ -31,9 +31,9 @@ Unser Unternehmensstandort in Darmstadt liegt rund 31 Kilometer Luftlinie von Ma
 
 Eine gute Reinigung sollte nicht davon abhängen, welcher Wochentag gerade ist. Unser Anspruch ist es, bei jeder Reinigung denselben vereinbarten Sauberkeitsstandard einzuhalten.
 
-### Direkter Kontakt zum Geschäftsführer
+### Direkter Kontakt zum Inhaber
 
-Sie sprechen direkt mit Mohamed El Yassini, dem Geschäftsführer von MOSAG. Kein Callcenter, keine unnötigen Weiterleitungen und keine unklaren Zuständigkeiten.
+Sie sprechen direkt mit Mohamed El Yassini, dem Inhaber von MOSAG. Kein Callcenter, keine unnötigen Weiterleitungen und keine unklaren Zuständigkeiten.
 
 ### Absprachen werden eingehalten
 

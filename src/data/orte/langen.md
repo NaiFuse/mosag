@@ -13,7 +13,7 @@ Wir sind ein inhabergeführter Gebäudeservice aus Darmstadt und betreuen nach i
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen, was Ihr Objekt benötigt, legen den Leistungsumfang gemeinsam fest und halten uns an unsere Vereinbarungen.
+Bei uns sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Wir besprechen, was Ihr Objekt benötigt, legen den Leistungsumfang gemeinsam fest und halten uns an unsere Vereinbarungen.
 
 Sie möchten wissen, was die Reinigung Ihrer Immobilie kostet? Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
@@ -77,9 +77,9 @@ Denn Sie sollen nicht jedes Mal nachkontrollieren müssen, ob die grundlegenden 
 
 ### 2. Sie sprechen direkt mit Mohamed El Yassini
 
-Bei MOSAG haben Sie einen direkten Ansprechpartner: Geschäftsführer Mohamed El Yassini.
+Bei MOSAG haben Sie einen direkten Ansprechpartner: Inhaber Mohamed El Yassini.
 
-Ob Sie Fragen zum Angebot haben, Besonderheiten an Ihrem Objekt besprechen möchten oder eine bestehende Vereinbarung anpassen wollen – Sie kommunizieren direkt mit der Geschäftsführung.
+Ob Sie Fragen zum Angebot haben, Besonderheiten an Ihrem Objekt besprechen möchten oder eine bestehende Vereinbarung anpassen wollen – Sie kommunizieren direkt mit dem Inhaber.
 
 Keine anonyme Hotline. Keine unnötigen Weiterleitungen.
 
@@ -291,7 +291,7 @@ Ja. MOSAG bietet Fensterreinigung für gewerbliche Objekte an. Dazu gehören nac
 
 ### Hat MOSAG eine Niederlassung direkt in Langen?
 
-Nein. MOSAG ist ein inhabergeführtes Unternehmen mit Sitz in der Moltkestraße 10 in Darmstadt. Wir haben keine Niederlassung in Langen. Dennoch können wir Anfragen für Gebäude in Langen prüfen und bei individueller Vereinbarung entsprechende Leistungen vor Ort übernehmen. Ihr direkter Ansprechpartner ist Geschäftsführer Mohamed El Yassini.
+Nein. MOSAG ist ein inhabergeführtes Unternehmen mit Sitz in der Moltkestraße 10 in Darmstadt. Wir haben keine Niederlassung in Langen. Dennoch können wir Anfragen für Gebäude in Langen prüfen und bei individueller Vereinbarung entsprechende Leistungen vor Ort übernehmen. Ihr direkter Ansprechpartner ist Inhaber Mohamed El Yassini.
 
 ### Wie kann ich ein Angebot für mein Gebäude in Langen anfordern?
 
@@ -308,7 +308,7 @@ Sie müssen keine komplizierte Leistungsbeschreibung vorbereiten. Die wichtigste
 **Das erwartet Sie bei MOSAG:**
 
 - Gleichbleibend gründliche Reinigung als klarer Qualitätsanspruch.
-- Persönlicher Kontakt zu Geschäftsführer Mohamed El Yassini.
+- Persönlicher Kontakt zu Inhaber Mohamed El Yassini.
 - Individuell vereinbarte Leistungen und Reinigungsintervalle.
 - Transparente Absprachen und faire Konditionen.
 - Ein kurzes Anfrageformular.

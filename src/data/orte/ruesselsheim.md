@@ -12,7 +12,7 @@ Ob Bürogebäude im Blauer See Business Park, Gewerbeimmobilie im Hasengrund, Me
 Unser Unternehmenssitz befindet sich im rund 22 Kilometer entfernten Darmstadt. Von dort aus betreuen wir Objekte im Rhein-Main-Gebiet nach individueller Vereinbarung.
 
 - Gleichbleibende Reinigungsqualität
-- Direkter Kontakt zum Geschäftsführer
+- Direkter Kontakt zum Inhaber
 - Verlässliche Absprachen und faire Preise
 - Individuelle Leistungen für Ihr Objekt
 
@@ -183,11 +183,11 @@ Sie sollten nicht jedes Mal nachprüfen müssen, ob die vereinbarte Reinigung or
 
 Unser Anspruch ist eine gleichbleibend gründliche Reinigung – unabhängig davon, ob es sich um einen einzelnen Eingangsbereich oder eine größere Gewerbeimmobilie handelt.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Bei MOSAG landen Sie nicht in einem Callcenter.
 
-Ihr Ansprechpartner ist Mohamed El Yassini, der Geschäftsführer von MOSAG Gebäudeservice. Wenn Sie Fragen haben, Änderungen besprechen möchten oder mit einer Leistung unzufrieden sind, sprechen Sie direkt mit ihm.
+Ihr Ansprechpartner ist Mohamed El Yassini, der Inhaber von MOSAG Gebäudeservice. Wenn Sie Fragen haben, Änderungen besprechen möchten oder mit einer Leistung unzufrieden sind, sprechen Sie direkt mit ihm.
 
 ### Was wir vereinbaren, halten wir ein
 

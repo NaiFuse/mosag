@@ -12,7 +12,7 @@ Genau dafür gibt es MOSAG Gebäudeservice. Von unserem Standort in Darmstadt au
 Was uns wichtig ist? Dass Sie sich auf unsere Arbeit verlassen können, Absprachen eingehalten werden und Sie immer wissen, an wen Sie sich wenden können.
 
 - Gleichbleibende Sauberkeit bei jeder Reinigung
-- Persönlicher Kontakt direkt zum Geschäftsführer
+- Persönlicher Kontakt direkt zum Inhaber
 - Individuelle Leistungen zu fairen Preisen
 - Nur rund sechs Kilometer Luftlinie von Weiterstadt entfernt
 
@@ -80,11 +80,11 @@ Unser Anspruch ist es, Ihr Gebäude bei jeder Reinigung mit derselben Sorgfalt z
 
 Sie wissen dadurch, welche Leistungen Sie erwarten können.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Wenn Sie eine Frage haben, eine Änderung wünschen oder etwas besprechen möchten, brauchen Sie sich nicht durch verschiedene Abteilungen zu telefonieren.
 
-Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer und Gründer von MOSAG Gebäudeservice.
+Ihr Ansprechpartner ist Mohamed El Yassini, Inhaber und Gründer von MOSAG Gebäudeservice.
 
 Kein Callcenter. Keine unnötigen Umwege. Einfach ein persönlicher Ansprechpartner, mit dem Sie Ihre Anliegen direkt klären können.
 

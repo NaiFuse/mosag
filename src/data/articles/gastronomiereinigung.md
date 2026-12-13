@@ -142,7 +142,7 @@ Besprechen Sie deshalb mit uns, welche Reinigungsarbeiten Bestandteil Ihres betr
 
 ## Warum MOSAG Gebäudeservice für Ihre Gastronomiereinigung?
 
-**Sie sprechen direkt mit dem Geschäftsführer.**
+**Sie sprechen direkt mit dem Inhaber.**
 
 Mohamed El Yassini ist Ihr Ansprechpartner. Wenn sich Ihre Öffnungszeiten ändern oder ein Bereich mehr Aufmerksamkeit benötigt, besprechen Sie das direkt mit ihm.
 

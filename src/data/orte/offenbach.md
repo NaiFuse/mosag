@@ -12,7 +12,7 @@ MOSAG Gebäudeservice ist Ihr regionaler Ansprechpartner für professionelle Geb
 Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichbleibende Sauberkeit, klare Absprachen und eine persönliche Zusammenarbeit.
 
 - Gleichbleibender Sauberkeitsstandard
-- Direkter Kontakt zum Geschäftsführer
+- Direkter Kontakt zum Inhaber
 - Individuelle Leistungen und faire Preise
 - Verlässliche Einhaltung unserer Vereinbarungen
 
@@ -154,9 +154,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 
 Unser Anspruch ist eine gleichbleibend sorgfältige Reinigung. Was wir mit Ihnen vereinbaren, soll bei jeder Reinigung Maßstab unserer Arbeit sein.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
-Wenn Sie eine Frage haben oder etwas besprechen möchten, sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer von MOSAG.
+Wenn Sie eine Frage haben oder etwas besprechen möchten, sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber von MOSAG.
 
 Kein Callcenter, keine unnötigen Umwege. Stattdessen eine persönliche Kommunikation mit demjenigen, der die Verantwortung für das Unternehmen trägt.
 
@@ -242,7 +242,7 @@ Die Anfahrt zu Offenbacher Objekten wird abhängig vom jeweiligen Standort gepla
 Bei der Planung vereinbarter Einsätze berücksichtigen wir die Zugangsmöglichkeiten Ihrer Immobilie und die jeweiligen betrieblichen Anforderungen.
 
 **MOSAG Gebäudeservice**<br/>
-Geschäftsführer: Mohamed El Yassini<br/>
+Inhaber: Mohamed El Yassini<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [0172 3103033](tel:+491723103033)
@@ -287,7 +287,7 @@ Das hängt davon ab, wie intensiv Ihr Gebäude genutzt wird. Ein stark frequenti
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr direkter Ansprechpartner ist Mohamed El Yassini, der Geschäftsführer von MOSAG Gebäudeservice. Sie können Fragen, Wünsche und vereinbarte Aufgaben persönlich mit ihm besprechen.
+Ihr direkter Ansprechpartner ist Mohamed El Yassini, der Inhaber von MOSAG Gebäudeservice. Sie können Fragen, Wünsche und vereinbarte Aufgaben persönlich mit ihm besprechen.
 
 ### Wie finde ich die richtige Reinigungsfirma in Offenbach?
 

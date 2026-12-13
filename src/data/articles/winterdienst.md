@@ -299,7 +299,7 @@ Diesen Anspruch übertragen wir auf die Zusammenarbeit mit Unternehmen, Hausverw
 
 ### Persönlicher Ansprechpartner
 
-Bei MOSAG sprechen Sie direkt mit dem Geschäftsführer. Sie müssen sich nicht durch ein Callcenter arbeiten oder Ihr Anliegen immer wieder unterschiedlichen Ansprechpartnern erklären.
+Bei MOSAG sprechen Sie direkt mit dem Inhaber. Sie müssen sich nicht durch ein Callcenter arbeiten oder Ihr Anliegen immer wieder unterschiedlichen Ansprechpartnern erklären.
 
 ### Klare Vereinbarungen
 

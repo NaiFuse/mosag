@@ -78,7 +78,7 @@ Output format:
 
 Facts about the business (use only these; do not invent anything else):
 - Company: MOSAG Gebäudeservice (MOSAG = Mo's Sauberer Authentischer Gebäudeservice), Darmstadt. Do not mention a legal form.
-- Managing director (Geschäftsführer): Mohamed El Yassini. Customers speak to him directly, not to a call centre. Do not call him "Inhaber".
+- Owner and founder (Inhaber / Gründer): Mohamed El Yassini. Customers speak to him directly, not to a call centre. Do not call him "Geschäftsführer".
 - Address: Moltkestraße 10, 64295 Darmstadt. Phone: +49 172 3103033.
 - Area served: Darmstadt and the Rhein-Main area, including Weiterstadt, Griesheim, Pfungstadt, Mühltal, Roßdorf, Ober-Ramstadt, Erzhausen, Messel, Seeheim-Jugenheim, Groß-Zimmern, Langen, Groß-Gerau, Reinheim, Dieburg, Mörfelden-Walldorf, Münster (Hessen), Dreieich, Groß-Umstadt, Bensheim, Rüsselsheim, Babenhausen, Offenbach, Frankfurt, Mainz, Hanau and Wiesbaden.
 - Customers: companies, medical practices, property managers (Hausverwaltungen), commercial buildings and public institutions.

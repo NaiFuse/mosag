@@ -12,7 +12,7 @@ Genau dafür gibt es MOSAG Gebäudeservice. Von unserem Standort in Darmstadt au
 Mal gründlich, mal halbherzig? Gibt's bei uns nicht. Wir legen Wert auf gleichbleibende Sauberkeit, persönliche Betreuung und klare Absprachen.
 
 - Gleichbleibend gründliche Reinigung
-- Direkter Kontakt zum Geschäftsführer
+- Direkter Kontakt zum Inhaber
 - Individuell abgestimmte Leistungen
 - Faire Preise und klare Vereinbarungen
 
@@ -169,11 +169,11 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 
 Unser Anspruch ist eine gleichbleibende Reinigungsqualität. Sie sollen nicht nach jedem Einsatz kontrollieren müssen, ob die vereinbarten Arbeiten ausgeführt wurden.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini. Kein Callcenter und keine unnötigen Umwege.
 
-Wenn sich die Anforderungen Ihres Gebäudes verändern oder Sie eine Frage zur Reinigung haben, können Sie diese persönlich mit dem Geschäftsführer besprechen.
+Wenn sich die Anforderungen Ihres Gebäudes verändern oder Sie eine Frage zur Reinigung haben, können Sie diese persönlich mit dem Inhaber besprechen.
 
 ### Was vereinbart wird, wird eingehalten
 

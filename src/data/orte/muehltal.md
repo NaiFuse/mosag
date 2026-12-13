@@ -9,7 +9,7 @@ Ob Gewerbeobjekt im Ruckelshausen, Mehrfamilienhaus in Traisa oder Büro in Nied
 
 MOSAG Gebäudeservice ist Ihr Ansprechpartner für professionelle Gebäudereinigung und Objektbetreuung in Mühltal und Umgebung. Unser Unternehmenssitz in Darmstadt liegt nur rund sechs Kilometer Luftlinie von Mühltal entfernt.
 
-Bei uns sprechen Sie direkt mit dem Geschäftsführer Mohamed El Yassini. Keine Hotline, keine komplizierten Kommunikationswege. Einfach ein persönlicher Ansprechpartner für Ihr Gebäude.
+Bei uns sprechen Sie direkt mit dem Inhaber Mohamed El Yassini. Keine Hotline, keine komplizierten Kommunikationswege. Einfach ein persönlicher Ansprechpartner für Ihr Gebäude.
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
@@ -173,7 +173,7 @@ Unser Anspruch ist es, bei jeder Reinigung dieselbe Sorgfalt anzuwenden. Was wir
 
 ### Ein direkter Ansprechpartner
 
-Wenn Sie Fragen haben oder etwas besprechen möchten, sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini.
+Wenn Sie Fragen haben oder etwas besprechen möchten, sprechen Sie direkt mit Inhaber Mohamed El Yassini.
 
 Sie müssen Ihr Anliegen nicht erst verschiedenen Ansprechpartnern erklären.
 
@@ -279,7 +279,7 @@ Nein. Unser Unternehmenssitz befindet sich in der Moltkestraße 10 in Darmstadt.
 
 ### Wer ist mein Ansprechpartner bei Fragen zur Reinigung?
 
-Ihr direkter Ansprechpartner ist Geschäftsführer Mohamed El Yassini. Bei Fragen zu Ihrem Objekt, den vereinbarten Leistungen oder möglichen Anpassungen wenden Sie sich persönlich an ihn.
+Ihr direkter Ansprechpartner ist Inhaber Mohamed El Yassini. Bei Fragen zu Ihrem Objekt, den vereinbarten Leistungen oder möglichen Anpassungen wenden Sie sich persönlich an ihn.
 
 ### Betreuen Sie auch Gebäude außerhalb von Mühltal?
 

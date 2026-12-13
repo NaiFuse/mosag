@@ -9,7 +9,7 @@ Ob Gewerbebetrieb an der Waldstraße, Ladenfläche im Groß-Zimmerner Ortszentru
 
 Mit MOSAG Gebäudeservice haben Sie einen regionalen Ansprechpartner für die professionelle Gebäudereinigung in Groß-Zimmern. Von unserem Standort in Darmstadt aus betreuen wir Unternehmen, Hausverwaltungen, Gewerbeimmobilien und öffentliche Einrichtungen im Rhein-Main-Gebiet.
 
-Dabei kommt es uns auf drei Dinge an: gleichbleibende Sauberkeit, eingehaltene Absprachen und eine persönliche Zusammenarbeit. Wenn Sie eine Frage haben, sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini.
+Dabei kommt es uns auf drei Dinge an: gleichbleibende Sauberkeit, eingehaltene Absprachen und eine persönliche Zusammenarbeit. Wenn Sie eine Frage haben, sprechen Sie direkt mit unserem Inhaber Mohamed El Yassini.
 
 - Gleichbleibend gründliche Reinigung
 - Persönlicher Ansprechpartner statt Callcenter
@@ -169,7 +169,7 @@ Unser Anspruch ist, dass Ihr Gebäude bei jeder Reinigung mit derselben Sorgfalt
 
 Sie sollen nicht ständig kontrollieren müssen, ob vereinbarte Arbeiten erledigt wurden. Deshalb legen wir Wert auf klare Absprachen und einen gleichbleibenden Sauberkeitsstandard.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Wenn Sie Fragen zu Ihrem Gebäude haben oder eine bestehende Vereinbarung besprechen möchten, erreichen Sie Mohamed El Yassini persönlich.
 
@@ -187,7 +187,7 @@ Bei MOSAG setzen wir auf transparente Vereinbarungen, verständliche Kommunikati
 
 ### Vom Fünffingerturm zu Ihrem Gebäude
 
-Seit September 2023 ist unser Geschäftsführer Mohamed El Yassini als Hausmeister am Hochzeitsturm auf der Mathildenhöhe in Darmstadt tätig.
+Seit September 2023 ist unser Inhaber Mohamed El Yassini als Hausmeister am Hochzeitsturm auf der Mathildenhöhe in Darmstadt tätig.
 
 Der Fünffingerturm ist eines der bekanntesten Wahrzeichen der Region. Seine Betreuung steht für einen Umgang mit Gebäuden, bei dem Verantwortung und Sorgfalt eine zentrale Rolle spielen.
 
@@ -329,6 +329,6 @@ Ob regelmäßige Büroreinigung im Gewerbegebiet, Treppenhausreinigung in Klein-
 
 <a class="button button-primary" href="/kontakt/#anfrage"><span class="btn-label">Jetzt Preis anfragen</span> <span aria-hidden="true">↗</span></a>
 
-Oder sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini: [0172 3103033 anrufen](tel:+491723103033)
+Oder sprechen Sie direkt mit unserem Inhaber Mohamed El Yassini: [0172 3103033 anrufen](tel:+491723103033)
 
 [Kontakt zu MOSAG aufnehmen](/kontakt/)

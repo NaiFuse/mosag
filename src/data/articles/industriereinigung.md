@@ -139,7 +139,7 @@ Arbeiten mit Gefahrstoffen oder die Reinigung entsprechend belasteter Bereiche s
 
 ## Warum MOSAG Gebäudeservice für Ihre Industriereinigung?
 
-**Sie sprechen direkt mit dem Geschäftsführer.**
+**Sie sprechen direkt mit dem Inhaber.**
 
 Mohamed El Yassini ist Ihr Ansprechpartner. Wenn sich Ihre Schichtzeiten ändern oder zusätzliche Flächen gereinigt werden sollen, besprechen Sie das direkt mit ihm.
 

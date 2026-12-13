@@ -1,7 +1,7 @@
 ---
 title: Bester Reinigungsdienst in Dreieich – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Sprendlingen, Dreieichenhain, Buchschlag, Götzenhain & Offenthal
 h1: Reinigungsdienst in Dreieich – Gründliche Reinigung. Persönlich betreut.
-description: Gebäudereinigung Dreieich für Büros, Gewerbe & Hausverwaltungen. Direkt mit dem Geschäftsführer sprechen. Jetzt unverbindlich anfragen.
+description: Gebäudereinigung Dreieich für Büros, Gewerbe & Hausverwaltungen. Direkt mit dem Inhaber sprechen. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 63303 Dreieich, Kreis Offenbach – persönlich betreut aus Darmstadt.
 ---
 
@@ -15,7 +15,7 @@ Wir betreuen Unternehmen, Hausverwaltungen, gewerbliche Immobilien und öffentli
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
-Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege.
+Bei MOSAG sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege.
 
 Sie möchten wissen, was die Reinigung Ihres Objekts kostet? Über unser kurzes Anfrageformular teilen Sie uns mit, was Sie brauchen. Das geht schnell.
 
@@ -59,7 +59,7 @@ Welche Bereiche gereinigt werden und wie häufig, legen wir gemeinsam mit Ihnen 
 
 Sie haben eine Rückfrage zur Reinigung? Möchten eine Vereinbarung besprechen oder den Umfang anpassen?
 
-Bei MOSAG haben Sie direkten Kontakt zum Geschäftsführer Mohamed El Yassini.
+Bei MOSAG haben Sie direkten Kontakt zum Inhaber Mohamed El Yassini.
 
 Gerade für Hausverwaltungen, die mehrere Immobilien koordinieren, ist eine unkomplizierte Kommunikation wichtig. Fragen sollen nicht zwischen verschiedenen Ansprechpartnern verloren gehen.
 
@@ -323,7 +323,7 @@ Ja, Winterdienst gehört zu unseren angebotenen Leistungen. Vor einer Vereinbaru
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr Ansprechpartner ist Geschäftsführer Mohamed El Yassini. Bei Fragen zu Ihrem Angebot, zum Leistungsumfang oder zu bestehenden Vereinbarungen können Sie sich direkt an ihn wenden. MOSAG setzt bewusst auf persönliche Betreuung statt anonymer Callcenter-Kommunikation.
+Ihr Ansprechpartner ist Inhaber Mohamed El Yassini. Bei Fragen zu Ihrem Angebot, zum Leistungsumfang oder zu bestehenden Vereinbarungen können Sie sich direkt an ihn wenden. MOSAG setzt bewusst auf persönliche Betreuung statt anonymer Callcenter-Kommunikation.
 
 ### Wie kann ich ein Angebot für mein Gebäude in Dreieich anfordern?
 

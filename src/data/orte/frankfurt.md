@@ -1,7 +1,7 @@
 ---
 title: Bester Reinigungsdienst in Frankfurt am Main – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Bankenviertel, Westend, Sachsenhausen, Niederrad & alle Stadtteile
 h1: Reinigungsdienst in Frankfurt – zuverlässig, gründlich und persönlich
-description: Gebäudereinigung in Frankfurt für Büros, Hausverwaltungen und Gewerbe. Direkt mit dem Geschäftsführer sprechen. Jetzt unverbindlich anfragen.
+description: Gebäudereinigung in Frankfurt für Büros, Hausverwaltungen und Gewerbe. Direkt mit dem Inhaber sprechen. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Frankfurt am Main – persönlich betreut aus Darmstadt.
 ---
 
@@ -11,7 +11,7 @@ Ob Bürogebäude im Bankenviertel, Mehrfamilienhaus in Sachsenhausen oder Gewerb
 
 MOSAG Gebäudeservice ist Ihr regionaler Ansprechpartner für professionelle Gebäudereinigung in Frankfurt am Main und Umgebung. Von unserem Unternehmenssitz in Darmstadt betreuen wir gewerbliche Immobilien, Unternehmen, Hausverwaltungen und öffentliche Einrichtungen im Rhein-Main-Gebiet.
 
-Bei uns sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Was wir vereinbaren, halten wir ein.
+Bei uns sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege. Was wir vereinbaren, halten wir ein.
 
 - Gleichbleibend gründliche Reinigung
 - Persönlicher Ansprechpartner
@@ -178,7 +178,7 @@ Sie sollten nicht jedes Mal kontrollieren müssen, ob die vereinbarten Bereiche 
 
 ### Persönlich erreichbar
 
-Wenn Sie eine Frage haben oder etwas ändern möchten, sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Bei uns landen Sie nicht in einem Callcenter.
+Wenn Sie eine Frage haben oder etwas ändern möchten, sprechen Sie direkt mit Inhaber Mohamed El Yassini. Bei uns landen Sie nicht in einem Callcenter.
 
 ### Verbindliche Absprachen
 
@@ -278,7 +278,7 @@ Ja, entsprechende Gewerbeimmobilien können für unsere Dienstleistungen infrage
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr Ansprechpartner ist Geschäftsführer Mohamed El Yassini. Fragen, Änderungen und besondere Anforderungen können Sie direkt mit ihm besprechen.
+Ihr Ansprechpartner ist Inhaber Mohamed El Yassini. Fragen, Änderungen und besondere Anforderungen können Sie direkt mit ihm besprechen.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Offenbach](/einsatzgebiet/offenbach/), [Gebäudereinigung Dreieich](/einsatzgebiet/dreieich/) und [Gebäudereinigung Langen](/einsatzgebiet/langen/).
 

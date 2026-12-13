@@ -178,7 +178,7 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 
 Unser Anspruch ist eine gleichbleibend sorgfältige Reinigung. Sie sollen nicht nach jedem Termin überprüfen müssen, ob die vereinbarten Arbeiten ordentlich ausgeführt wurden.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Wenn Sie Fragen haben oder etwas ändern möchten, sprechen Sie direkt mit Mohamed El Yassini.
 

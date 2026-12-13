@@ -43,7 +43,7 @@ Die Böden sind sauber. Die vereinbarten Flächen wurden gereinigt. Die Toilette
 
 Und wenn tatsächlich etwas nicht stimmt, wissen Sie sofort, wen Sie anrufen können.
 
-Bei MOSAG sprechen Sie direkt mit unserer Geschäftsführung.
+Bei MOSAG sprechen Sie direkt mit unserem Inhaber.
 
 **Sie sollen eine saubere Immobilie bekommen. Keinen weiteren Verwaltungsaufwand.**
 
@@ -187,7 +187,7 @@ Und müssen Sie nach einigen Monaten anfangen, die Reinigung selbst zu kontrolli
 
 MOSAG ist ein inhabergeführter Gebäudeservice aus Darmstadt.
 
-Sie sprechen direkt mit der Geschäftsführung. Wir vereinbaren Umfang, Intervalle und Einsatzzeiten individuell mit Ihnen.
+Sie sprechen direkt mit dem Inhaber. Wir vereinbaren Umfang, Intervalle und Einsatzzeiten individuell mit Ihnen.
 
 Unser Gründer Mohamed El Yassini arbeitet seit September 2023 als Hausmeister am Hochzeitsturm auf der Mathildenhöhe.
 
@@ -258,7 +258,7 @@ Wir stimmen die möglichen Einsatzzeiten mit Ihnen ab, damit Ihr Betrieb möglic
 
 ### Was passiert, wenn wir mit einer Reinigung unzufrieden sind?
 
-Sprechen Sie direkt mit unserer Geschäftsführung. So können wir die betroffenen Arbeiten und eine passende Lösung persönlich besprechen.
+Sprechen Sie direkt mit unserem Inhaber. So können wir die betroffenen Arbeiten und eine passende Lösung persönlich besprechen.
 
 ### Können die Reinigungsintervalle geändert werden?
 

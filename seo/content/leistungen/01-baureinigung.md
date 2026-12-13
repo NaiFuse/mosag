@@ -39,7 +39,7 @@ Genau dafür gibt es MOSAG.
 
 Sie sagen uns, was gereinigt werden muss und wann das Objekt fertig sein soll. Wir besprechen den Umfang, nennen Ihnen einen Preis und vereinbaren einen Termin.
 
-Und wenn sich auf der Baustelle etwas verschiebt (soll ja vorkommen), sprechen Sie direkt mit unserer Geschäftsführung.
+Und wenn sich auf der Baustelle etwas verschiebt (soll ja vorkommen), sprechen Sie direkt mit unserem Inhaber.
 
 **Sie haben genug zu organisieren. Die Reinigung sollte keine zusätzliche Baustelle werden.**
 
@@ -113,7 +113,7 @@ Umso wichtiger ist es, die abschließende Reinigung frühzeitig einzuplanen.
 
 ## Warum MOSAG für Ihre Baureinigung?
 
-Wenn Sie uns anrufen, sprechen Sie direkt mit der Geschäftsführung.
+Wenn Sie uns anrufen, sprechen Sie direkt mit dem Inhaber.
 
 Das ist gerade auf Baustellen praktisch. Termine ändern sich, einzelne Räume werden später fertig und manchmal kommt kurzfristig eine weitere Fläche hinzu.
 

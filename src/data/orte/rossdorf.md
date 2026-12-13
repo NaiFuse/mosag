@@ -152,9 +152,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 
 Unser Anspruch ist eine gleichbleibend sorgfältige Reinigung entsprechend den vereinbarten Leistungen.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
-Wenn Sie Fragen haben, sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer von MOSAG. Kein Callcenter und keine unnötigen Umwege.
+Wenn Sie Fragen haben, sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber von MOSAG. Kein Callcenter und keine unnötigen Umwege.
 
 ### Absprachen werden eingehalten
 
@@ -295,7 +295,7 @@ Sie suchen eine Reinigungsfirma, die gründlich arbeitet, Absprachen einhält un
 
 Ob im Gewerbegebiet Roßdorf-West, rund um den historischen Ortskern oder in Gundernhausen: Wir möchten Ihnen die Reinigung und Betreuung Ihres Gebäudes so unkompliziert wie möglich machen.
 
-Füllen Sie unser kurzes Anfrageformular aus oder sprechen Sie direkt mit unserem Geschäftsführer.
+Füllen Sie unser kurzes Anfrageformular aus oder sprechen Sie direkt mit unserem Inhaber.
 
 **Gründlich. Persönlich. Aus Ihrer Region.**
 

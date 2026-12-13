@@ -1,7 +1,7 @@
 ---
 title: Bester Reinigungsdienst in Erzhausen – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Am Ohlenberg, Bahnstraße & Ortskern
 h1: Reinigungsdienst in Erzhausen – gründlich, persönlich und zuverlässig
-description: Gebäudereinigung in Erzhausen gesucht? MOSAG reinigt Büros, Treppenhäuser & Gewerbeimmobilien. Direkt zum Geschäftsführer. Preis in 2 Min. anfragen.
+description: Gebäudereinigung in Erzhausen gesucht? MOSAG reinigt Büros, Treppenhäuser & Gewerbeimmobilien. Direkt zum Inhaber. Preis in 2 Min. anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64390 Erzhausen – persönlich betreut aus Darmstadt.
 ---
 
@@ -14,7 +14,7 @@ Unser Unternehmenssitz liegt in der Moltkestraße 10 in Darmstadt, ungefähr 9 K
 **Was Sie von MOSAG erwarten können:**
 
 - **Immer gründlich:** Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
-- **Direkter Ansprechpartner:** Sie sprechen mit Geschäftsführer Mohamed El Yassini, nicht mit einem Callcenter.
+- **Direkter Ansprechpartner:** Sie sprechen mit Inhaber Mohamed El Yassini, nicht mit einem Callcenter.
 - **Klare Absprachen:** Wir legen gemeinsam fest, was gereinigt wird und wie oft.
 - **Faire Konditionen:** Sie erhalten ein Angebot passend zu Ihrem Objekt.
 - **Schnelle Preisanfrage:** Sie füllen unser kurzes Anfrageformular aus.
@@ -228,7 +228,7 @@ Deshalb legen wir gemeinsam mit Ihnen fest, welche Leistungen zu Ihrem Auftrag g
 
 MOSAG steht für persönlichen Gebäudeservice.
 
-Wenn Sie eine Frage haben oder den Leistungsumfang besprechen möchten, haben Sie einen direkten Ansprechpartner: Geschäftsführer Mohamed El Yassini.
+Wenn Sie eine Frage haben oder den Leistungsumfang besprechen möchten, haben Sie einen direkten Ansprechpartner: Inhaber Mohamed El Yassini.
 
 Keine anonyme Hotline. Keine unnötigen Umwege.
 
@@ -330,7 +330,7 @@ Sie können Winterdienst für gewerbliche Objekte, Parkflächen und Zugangsberei
 
 ### Wer ist mein Ansprechpartner, wenn ich Fragen zur Reinigung habe?
 
-Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Er ist Ihr Ansprechpartner für Absprachen zur Zusammenarbeit, zum Leistungsumfang und zu Ihren Anforderungen. Dadurch vermeiden Sie unnötige Kommunikationswege über ein Callcenter.
+Bei MOSAG sprechen Sie direkt mit Inhaber Mohamed El Yassini. Er ist Ihr Ansprechpartner für Absprachen zur Zusammenarbeit, zum Leistungsumfang und zu Ihren Anforderungen. Dadurch vermeiden Sie unnötige Kommunikationswege über ein Callcenter.
 
 ### Wie häufig kann mein Gebäude gereinigt werden?
 

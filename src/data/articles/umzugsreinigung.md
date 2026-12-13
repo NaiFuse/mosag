@@ -130,7 +130,7 @@ Klären Sie deshalb vorab, welche Anforderungen an die Übergabe gestellt werden
 
 ## Warum MOSAG Gebäudeservice für Ihre Umzugsreinigung?
 
-**Sie sprechen direkt mit dem Geschäftsführer.**
+**Sie sprechen direkt mit dem Inhaber.**
 
 Mohamed El Yassini ist Ihr Ansprechpartner. Wenn sich Ihr Umzug verschiebt oder sich der Übergabetermin ändert, besprechen Sie das direkt mit ihm.
 

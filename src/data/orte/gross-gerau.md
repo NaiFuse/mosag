@@ -9,7 +9,7 @@ Ob Geschäftsräume am Groß-Gerauer Marktplatz, Büroflächen im Helvetia Parc 
 
 MOSAG Gebäudeservice ist Ihr Ansprechpartner für professionelle Gebäudereinigung in Groß-Gerau und Umgebung. Von unserem Standort in Darmstadt betreuen wir gewerbliche Immobilien, Hausverwaltungen, Unternehmen und öffentliche Einrichtungen nach individueller Vereinbarung.
 
-Bei uns sprechen Sie direkt mit dem Geschäftsführer. Wir halten uns an Absprachen, kommunizieren klar und legen Wert auf gleichbleibende Sauberkeit.
+Bei uns sprechen Sie direkt mit dem Inhaber. Wir halten uns an Absprachen, kommunizieren klar und legen Wert auf gleichbleibende Sauberkeit.
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
@@ -44,11 +44,11 @@ Unser Anspruch ist es, Ihr Gebäude bei jedem vereinbarten Reinigungstermin mit 
 
 So wissen beide Seiten, was vereinbart wurde.
 
-### Ihr direkter Draht zum Geschäftsführer
+### Ihr direkter Draht zum Inhaber
 
 Sie möchten einen Reinigungstermin ändern, eine zusätzliche Leistung besprechen oder etwas beanstanden?
 
-Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer. Sie müssen Ihr Anliegen nicht erst einem Callcenter erklären oder sich durch verschiedene Abteilungen arbeiten.
+Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber. Sie müssen Ihr Anliegen nicht erst einem Callcenter erklären oder sich durch verschiedene Abteilungen arbeiten.
 
 Wir setzen auf persönliche Zusammenarbeit, klare Kommunikation und verbindliche Absprachen.
 
@@ -228,7 +228,7 @@ Für die Organisation Ihrer Gebäudebetreuung berücksichtigen wir die Lage des 
 Ob Ihre konkrete Objektadresse in unserem Einsatzgebiet liegt, klären wir bei Ihrer Anfrage.
 
 **MOSAG Gebäudeservice**<br/>
-Geschäftsführer: Mohamed El Yassini<br/>
+Inhaber: Mohamed El Yassini<br/>
 Moltkestraße 10<br/>
 64295 Darmstadt<br/>
 Telefon: [+49 172 3103033](tel:+491723103033)
@@ -289,7 +289,7 @@ Sie können Winterdienst für gewerblich genutzte Außenflächen anfragen. Welch
 
 ### Wer ist mein Ansprechpartner bei Problemen mit der Reinigung?
 
-Ihr direkter Ansprechpartner ist unser Geschäftsführer Mohamed El Yassini. Änderungen, Rückfragen und Beanstandungen können Sie persönlich mit ihm besprechen.
+Ihr direkter Ansprechpartner ist unser Inhaber Mohamed El Yassini. Änderungen, Rückfragen und Beanstandungen können Sie persönlich mit ihm besprechen.
 
 ### Wie finde ich die beste Reinigungsfirma in Groß-Gerau?
 

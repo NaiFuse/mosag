@@ -9,7 +9,7 @@ Ob Geschäftsräume an der Frankfurter Straße, Mehrfamilienhäuser in Altheim o
 
 MOSAG Gebäudeservice bietet professionelle Gebäudereinigung für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Münster (Hessen). Unser Unternehmenssitz in Darmstadt liegt rund 16 Kilometer Luftlinie von Münster entfernt.
 
-Was Sie bei uns erwartet? Gründliche Reinigung, persönliche Betreuung und klare Absprachen. Wenn Sie eine Frage haben, sprechen Sie direkt mit unserem Geschäftsführer Mohamed El Yassini.
+Was Sie bei uns erwartet? Gründliche Reinigung, persönliche Betreuung und klare Absprachen. Wenn Sie eine Frage haben, sprechen Sie direkt mit unserem Inhaber Mohamed El Yassini.
 
 **Mal gründlich, mal halbherzig? Gibt's bei uns nicht.**
 
@@ -158,9 +158,9 @@ Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 
 Unser Anspruch ist es, Ihr Objekt bei jeder Reinigung mit derselben Sorgfalt zu betreuen. Sauberkeit soll für Sie kein wiederkehrendes Diskussionsthema sein.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
-Wenn Sie etwas besprechen möchten, landen Sie nicht in einem Callcenter. Ihr Ansprechpartner ist Mohamed El Yassini, Geschäftsführer von MOSAG Gebäudeservice.
+Wenn Sie etwas besprechen möchten, landen Sie nicht in einem Callcenter. Ihr Ansprechpartner ist Mohamed El Yassini, Inhaber von MOSAG Gebäudeservice.
 
 Das macht Absprachen persönlicher und die Kommunikation übersichtlicher.
 
@@ -176,7 +176,7 @@ Ein kleines Büro benötigt eine andere Betreuung als ein Mehrfamilienhaus mit m
 
 ## Vom Darmstädter Fünffingerturm nach Münster
 
-Seit September 2023 ist unser Geschäftsführer Mohamed El Yassini Hausmeister des Hochzeitsturms auf der Mathildenhöhe in Darmstadt. Vielen Menschen in der Region ist das Gebäude als Fünffingerturm bekannt.
+Seit September 2023 ist unser Inhaber Mohamed El Yassini Hausmeister des Hochzeitsturms auf der Mathildenhöhe in Darmstadt. Vielen Menschen in der Region ist das Gebäude als Fünffingerturm bekannt.
 
 Die Verantwortung für ein solches Gebäude hat den Anspruch geprägt, mit dem MOSAG heute an die Betreuung von Immobilien herangeht.
 

@@ -12,7 +12,7 @@ Mit MOSAG Gebäudeservice haben Sie einen regionalen Ansprechpartner für die pr
 Was uns wichtig ist?
 
 - **Konstant sauber:** Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
-- **Persönlich erreichbar:** Sie sprechen direkt mit Geschäftsführer Mohamed El Yassini.
+- **Persönlich erreichbar:** Sie sprechen direkt mit Inhaber Mohamed El Yassini.
 - **Zuverlässig:** Was wir vereinbaren, halten wir ein.
 - **Faire Preise:** Sie erhalten ein Angebot, das auf Ihr Objekt zugeschnitten ist.
 
@@ -185,11 +185,11 @@ Sie sollten nicht nach jeder Reinigung kontrollieren müssen, ob alle vereinbart
 
 Unser Anspruch ist eine gleichbleibend gründliche Reinigung. Die vereinbarten Leistungen bilden dabei die Grundlage unserer Arbeit.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Wenn Sie eine Frage haben oder etwas besprechen möchten, brauchen Sie kein Callcenter und keine langen Kommunikationswege.
 
-Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer.
+Bei MOSAG sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber.
 
 Persönliche Kommunikation gehört für uns genauso zum Gebäudeservice wie die eigentliche Reinigung.
 
@@ -300,7 +300,7 @@ Nein. Unser Unternehmenssitz befindet sich in der Moltkestraße 10 in Darmstadt,
 
 ### Wie erreiche ich meinen Ansprechpartner bei MOSAG?
 
-Sie können Geschäftsführer Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) kontaktieren. Alternativ erreichen Sie uns über unsere [Kontaktseite](/kontakt/) oder das [Formular zur Preisanfrage](/kontakt/#anfrage).
+Sie können Inhaber Mohamed El Yassini direkt unter [+49 172 3103033](tel:+491723103033) kontaktieren. Alternativ erreichen Sie uns über unsere [Kontaktseite](/kontakt/) oder das [Formular zur Preisanfrage](/kontakt/#anfrage).
 
 ## Finden Sie heraus, was die Reinigung Ihres Gebäudes in Reinheim kostet
 

@@ -4,7 +4,7 @@ Quelle: „Dienstleistungen inhalt.rtf“ (Content-Paket für die fünf Dienstle
 
 ## Übergreifende Unternehmensdaten
 
-Als Grundlage dienen die Informationen der aktuellen MOSAG-Website: inhabergeführtes Unternehmen, Standort Darmstadt, persönlicher Kontakt zur Geschäftsführung sowie individuell vereinbarte Leistungen, Intervalle und Einsatzzeiten.
+Als Grundlage dienen die Informationen der aktuellen MOSAG-Website: inhabergeführtes Unternehmen, Standort Darmstadt, persönlicher Kontakt zum Inhaber sowie individuell vereinbarte Leistungen, Intervalle und Einsatzzeiten.
 
 Preise, Referenzprojekte, besondere Zertifizierungen und nicht bestätigte Leistungen werden nicht erfunden.
 

@@ -220,7 +220,7 @@ Danach erhalten Sie ein Angebot für die besprochenen Arbeiten.
 
 Bei einem besonderen Reinigungsauftrag möchten Sie wahrscheinlich mit jemandem sprechen, der sich die Situation tatsächlich anhört.
 
-Bei MOSAG sprechen Sie direkt mit unserer Geschäftsführung.
+Bei MOSAG sprechen Sie direkt mit unserem Inhaber.
 
 Sie schildern das Problem, wir klären die Möglichkeiten und vereinbaren mit Ihnen den Leistungsumfang.
 

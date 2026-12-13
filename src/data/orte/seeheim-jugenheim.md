@@ -13,7 +13,7 @@ Wir von MOSAG Gebäudeservice übernehmen die Reinigung und Betreuung gewerblich
 
 - **Direkt vor Ort:** Ein regionaler Gebäudeservice mit kurzen Wegen.
 - **Konstant gründlich:** Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
-- **Persönlich erreichbar:** Sie sprechen direkt mit Geschäftsführer Mohamed El Yassini.
+- **Persönlich erreichbar:** Sie sprechen direkt mit Inhaber Mohamed El Yassini.
 - **Faire Preise:** Individuelle Angebote mit klar vereinbarten Leistungen.
 
 Schauen Sie sich an, was die Reinigung Ihres Objekts kostet. Ein kurzes Formular genügt.
@@ -38,7 +38,7 @@ Eine Reinigung sollte nicht davon abhängen, ob gerade jemand besonders aufmerks
 
 Deshalb stimmen wir mit Ihnen ab, welche Bereiche gereinigt werden und in welchen Abständen die Arbeiten stattfinden.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
 Wenn Sie eine Frage haben, eine Leistung ändern möchten oder Ihnen etwas auffällt, sprechen Sie direkt mit Mohamed El Yassini.
 
@@ -280,7 +280,7 @@ Achten Sie neben dem Preis auf einen klar definierten Leistungsumfang, persönli
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Ihr direkter Ansprechpartner ist Geschäftsführer Mohamed El Yassini. Fragen zu Ihrem Objekt, Änderungswünsche und weitere Absprachen können Sie persönlich mit ihm klären.
+Ihr direkter Ansprechpartner ist Inhaber Mohamed El Yassini. Fragen zu Ihrem Objekt, Änderungswünsche und weitere Absprachen können Sie persönlich mit ihm klären.
 
 Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Pfungstadt](/einsatzgebiet/pfungstadt/), [Gebäudereinigung Mühltal](/einsatzgebiet/muehltal/) und [Gebäudereinigung Bensheim](/einsatzgebiet/bensheim/).
 

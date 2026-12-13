@@ -149,7 +149,7 @@ Dazu gehören für uns:
 
 ### Direkter Kontakt zu Mohamed El Yassini
 
-Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini.
+Bei MOSAG sprechen Sie direkt mit Inhaber Mohamed El Yassini.
 
 Sie müssen sich nicht erst durch eine Telefonzentrale arbeiten oder Ihr Anliegen mehrfach erklären.
 
@@ -270,7 +270,7 @@ Für öffentliche Einrichtungen bieten wir insbesondere Unterhaltsreinigung, Fen
 
 Ja, Winterdienstleistungen können für Objekte in Bensheim angefragt werden. Dazu stimmen wir die betreffenden Flächen, die saisonale Einsatzplanung und gegebenenfalls eine Dokumentation ab. Welche Leistungen MOSAG an einer konkreten Adresse übernehmen kann, wird individuell vereinbart. Die geltenden örtlichen Vorschriften und Pflichten müssen berücksichtigt werden.
 
-### Kann ich direkt mit dem Geschäftsführer sprechen?
+### Kann ich direkt mit dem Inhaber sprechen?
 
 Ja. Bei MOSAG ist Mohamed El Yassini Ihr direkter Ansprechpartner. Sie erreichen ihn telefonisch unter [+49 172 3103033](tel:+491723103033). So können Fragen zu Ihrem Objekt und den vereinbarten Leistungen ohne Umweg über ein Callcenter besprochen werden.
 

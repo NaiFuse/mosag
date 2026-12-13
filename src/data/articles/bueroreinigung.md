@@ -128,7 +128,7 @@ Entscheidend ist deshalb, welche Bereiche tatsächlich wie häufig genutzt werde
 
 ## Warum MOSAG Gebäudeservice für Ihre Büroreinigung?
 
-**Sie sprechen direkt mit dem Geschäftsführer.**
+**Sie sprechen direkt mit dem Inhaber.**
 
 Mohamed El Yassini ist Ihr Ansprechpartner. Wenn sich etwas an Ihren Anforderungen ändert, müssen Sie sich nicht erst durch verschiedene Zuständigkeiten arbeiten.
 
@@ -220,4 +220,4 @@ Ja. Neben Darmstadt gehört auch Frankfurt zu unserem Einsatzgebiet. Wir bieten 
 
 ### Kann ich den Reinigungsumfang später ändern?
 
-Wenn sich Ihre Bürofläche, Mitarbeiterzahl oder Anwesenheitszeiten ändern, können Sie den Reinigungsbedarf direkt mit der Geschäftsführung besprechen. Änderungen am Leistungsumfang und den Kosten werden gemeinsam neu vereinbart.
+Wenn sich Ihre Bürofläche, Mitarbeiterzahl oder Anwesenheitszeiten ändern, können Sie den Reinigungsbedarf direkt mit dem Inhaber besprechen. Änderungen am Leistungsumfang und den Kosten werden gemeinsam neu vereinbart.

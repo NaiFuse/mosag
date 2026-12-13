@@ -95,7 +95,7 @@ Unser Anspruch ist eine gleichbleibend sorgfältige Ausführung der vereinbarten
 
 ### Persönlich erreichbar
 
-Bei uns sprechen Sie direkt mit Mohamed El Yassini, dem Geschäftsführer von MOSAG Gebäudeservice.
+Bei uns sprechen Sie direkt mit Mohamed El Yassini, dem Inhaber von MOSAG Gebäudeservice.
 
 Kein Callcenter. Keine unnötigen Umwege. Wenn Sie etwas besprechen möchten, haben Sie einen persönlichen Ansprechpartner.
 

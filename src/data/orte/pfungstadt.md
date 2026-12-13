@@ -12,7 +12,7 @@ MOSAG Gebäudeservice ist Ihr Ansprechpartner für professionelle Gebäudereinig
 Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
 
 - Immer derselbe gründliche Reinigungsstandard.
-- Direkter Kontakt zum Geschäftsführer.
+- Direkter Kontakt zum Inhaber.
 - Klare Absprachen und faire Preise.
 - Nur rund acht Kilometer Luftlinie von Pfungstadt entfernt.
 
@@ -40,7 +40,7 @@ Unser Anspruch ist ein gleichbleibender Reinigungsstandard. Was wir mit Ihnen ve
 
 ### Ihr direkter Ansprechpartner
 
-Bei MOSAG sprechen Sie direkt mit dem Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege.
+Bei MOSAG sprechen Sie direkt mit dem Inhaber Mohamed El Yassini. Kein Callcenter, keine unnötigen Umwege.
 
 Wenn sich Ihre Anforderungen ändern oder Sie etwas besprechen möchten, wissen Sie, an wen Sie sich wenden können.
 

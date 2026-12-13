@@ -15,7 +15,7 @@ MOSAG Gebäudeservice übernimmt die Reinigung und Betreuung gewerblicher Immobi
 
 Unser Unternehmenssitz befindet sich in Darmstadt, rund 37 Kilometer Luftlinie von Wiesbaden entfernt. Ob wir Ihr konkretes Objekt betreuen können, klären wir persönlich mit Ihnen.
 
-Bei MOSAG sprechen Sie direkt mit Geschäftsführer Mohamed El Yassini. Kein Callcenter, keine langen Kommunikationswege. Sie schildern, was Ihr Gebäude braucht, und wir besprechen die passende Lösung.
+Bei MOSAG sprechen Sie direkt mit Inhaber Mohamed El Yassini. Kein Callcenter, keine langen Kommunikationswege. Sie schildern, was Ihr Gebäude braucht, und wir besprechen die passende Lösung.
 
 **Sie möchten wissen, was die Reinigung Ihres Objekts kostet?** Füllen Sie unser kurzes Anfrageformular aus. Das geht schnell.
 
@@ -166,7 +166,7 @@ Bei MOSAG setzen wir auf fünf Grundsätze.
 
 Sie sollen sich nicht fragen müssen, ob Ihr Treppenhaus oder Büro heute gründlich gereinigt wurde. Unser Ziel ist ein gleichbleibend sorgfältiges Ergebnis entsprechend den vereinbarten Leistungen.
 
-**2. Sie sprechen direkt mit dem Geschäftsführer.**
+**2. Sie sprechen direkt mit dem Inhaber.**
 
 Mohamed El Yassini ist Ihr direkter Ansprechpartner. Ihre Anliegen landen nicht zunächst in einem anonymen Callcenter.
 
@@ -273,7 +273,7 @@ Winterdienst gehört zu unserem Leistungsangebot. Die betroffenen Flächen, sais
 
 ### Wer ist mein Ansprechpartner bei MOSAG?
 
-Sie sprechen direkt mit Geschäftsführer Mohamed El Yassini. Statt einer anonymen Hotline haben Sie einen persönlichen Ansprechpartner für Ihre Anfrage, die Abstimmung der Leistungen und Fragen zu Ihrem Objekt. Sie erreichen MOSAG unter [+49 172 3103033](tel:+491723103033).
+Sie sprechen direkt mit Inhaber Mohamed El Yassini. Statt einer anonymen Hotline haben Sie einen persönlichen Ansprechpartner für Ihre Anfrage, die Abstimmung der Leistungen und Fragen zu Ihrem Objekt. Sie erreichen MOSAG unter [+49 172 3103033](tel:+491723103033).
 
 ### Reinigen Sie auch öffentliche Gebäude und gewerblich genutzte Immobilien?
 

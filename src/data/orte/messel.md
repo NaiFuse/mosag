@@ -12,7 +12,7 @@ Wir sind MOSAG Gebäudeservice aus Darmstadt und betreuen Unternehmen, Hausverwa
 Unser Unternehmensstandort liegt nur rund 10 Kilometer Luftlinie von Messel entfernt.
 
 - **Konstant sauber:** Mal gründlich, mal halbherzig? Gibt's bei uns nicht.
-- **Persönlich erreichbar:** Sie sprechen direkt mit unserem Geschäftsführer.
+- **Persönlich erreichbar:** Sie sprechen direkt mit unserem Inhaber.
 - **Verlässliche Absprachen:** Was wir vereinbaren, halten wir ein.
 - **Faire Preise:** Ein individuelles Angebot passend zu Ihrem Gebäude.
 
@@ -38,9 +38,9 @@ Eine Gebäudereinigung bringt Ihnen wenig, wenn Sie nach jedem Termin kontrollie
 
 Wir legen Wert auf einen gleichbleibenden Sauberkeitsstandard. Die vereinbarten Leistungen bilden die Grundlage unserer Arbeit – unabhängig davon, ob es sich um Büroräume, ein Treppenhaus oder gemeinschaftlich genutzte Flächen handelt.
 
-### Sie sprechen direkt mit dem Geschäftsführer
+### Sie sprechen direkt mit dem Inhaber
 
-Wenn Sie eine Frage haben, eine Änderung wünschen oder etwas besprechen möchten, wenden Sie sich direkt an Mohamed El Yassini, den Geschäftsführer von MOSAG.
+Wenn Sie eine Frage haben, eine Änderung wünschen oder etwas besprechen möchten, wenden Sie sich direkt an Mohamed El Yassini, den Inhaber von MOSAG.
 
 Kein Callcenter. Keine unnötigen Umwege.
 
