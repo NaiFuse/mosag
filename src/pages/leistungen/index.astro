@@ -2,6 +2,18 @@
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
 import Photo from '../../components/Photo.astro';
-import {services,photos} from '../../data/site';
+import {services,photos,allServices} from '../../data/site';
 ---
-<Base title="Beste Gebäudereinigung in Darmstadt – alle Leistungen von Unterhalts-, Büro- und Baureinigung bis Praxis-, Fenster- und Sonderreinigung, Winterdienst & Hausmeisterservice | MOSAG" description="Alle 12 Leistungen von MOSAG in Darmstadt: Unterhalts-, Büro-, Bau-, Praxis-, Gastronomie- und Fensterreinigung, Winterdienst und mehr. Jetzt anfragen."><section class="page-hero"><div class="container"><p class="eyebrow">MOSAG · LEISTUNGEN</p><h1>Sauberkeit hat <em>viele Facetten.</em><span class="h1-sub">Gebäudereinigung &amp; Gebäudeservice in Darmstadt</span></h1><p>Zwölf Leistungsbereiche. Ein Ansprechpartner. Lösungen, die zu Ihrer Immobilie passen.</p></div></section><section class="section"><div class="container service-grid">{services.map((s,i)=><a class="service-card" href={'/leistungen/'+s.slug+'/'}><Photo photo={photos[s.slug]} class="card-photo" /><span class="service-index">{String(i+1).padStart(2,'0')}</span><h2>{s.name}</h2><p>{s.intro}</p><span class="service-arrow" aria-hidden="true">↗</span></a>)}</div></section><CTA/><p class="container hero-credit">Fotos: Wikimedia Commons – Urheber und Lizenzen siehe <a href="/impressum/#bildnachweise">Bildnachweise</a></p></Base>
+<Base title="Beste Gebäudereinigung in Darmstadt – alle Leistungen von Unterhalts-, Büro- und Baureinigung bis Praxis-, Fenster- und Sonderreinigung, Winterdienst & Hausmeisterservice | MOSAG" description="Alle 12 Leistungen von MOSAG in Darmstadt: Unterhalts-, Büro-, Bau-, Praxis-, Gastronomie- und Fensterreinigung, Winterdienst und mehr. Jetzt anfragen."><section class="page-hero"><div class="container"><p class="eyebrow">MOSAG · LEISTUNGEN</p><h1>Sauberkeit hat <em>viele Facetten.</em><span class="h1-sub">Gebäudereinigung &amp; Gebäudeservice in Darmstadt</span></h1><p>Zwölf Leistungsbereiche. Ein Ansprechpartner. Lösungen, die zu Ihrer Immobilie passen.</p></div></section><section class="section"><div class="container service-grid">{services.map((s,i)=><a class="service-card" href={'/leistungen/'+s.slug+'/'}><Photo photo={photos[s.slug]} class="card-photo" /><span class="service-index">{String(i+1).padStart(2,'0')}</span><h2>{s.name}</h2><p>{s.intro}</p><span class="service-arrow" aria-hidden="true">↗</span></a>)}</div></section>
+<section class="section section-muted" aria-labelledby="alle-leistungen"><div class="container">
+ <h2 id="alle-leistungen">Alle Leistungen im Überblick</h2>
+ <p>Von der Büroreinigung bis zur Haushaltsauflösung: Das alles übernimmt MOSAG in Darmstadt und im Rhein-Main-Gebiet. Den genauen Umfang besprechen Sie direkt mit unserem Inhaber.</p>
+ <div class="all-services">{allServices.map(g=><div><h3>{g.title}</h3><ul>{g.items.map(i=><li>{i.slug?<a href={'/leistungen/'+i.slug+'/'}>{i.name}</a>:i.name}</li>)}</ul></div>)}</div>
+</div></section>
+<style>
+ .all-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 36px 32px; margin-top: 36px; }
+ .all-services h3 { margin: 0 0 10px; font-size: 1.15rem; }
+ .all-services ul { list-style: none; margin: 0; padding: 0; }
+ .all-services li { padding: 5px 0; line-height: 1.45; }
+</style>
+<CTA/><p class="container hero-credit">Fotos: Wikimedia Commons – Urheber und Lizenzen siehe <a href="/impressum/#bildnachweise">Bildnachweise</a></p></Base>

@@ -64,6 +64,8 @@ Unkraut in Pflasterfugen, auf Wegen, Einfahrten und Parkplätzen wirkt schnell u
 
 Wir entfernen Unkraut aus Fugen, Wegen, Hofflächen und Beeten und halten die vereinbarten Außenflächen im Laufe der Saison sauber. Einmalig, zum Beispiel vor einer Übergabe, oder regelmäßig als Teil Ihres Hausmeisterservice.
 
+Auch Rasenmähen und Rasenpflege, Heckenschnitt und Moosentfernung können Sie bei uns beauftragen.
+
 Im Winter übernehmen wir auf Wunsch auch den [Winterdienst](/leistungen/winterdienst/) für dieselben Flächen.
 
 ### Koordination vereinbarter Serviceaufgaben

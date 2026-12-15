@@ -22,6 +22,30 @@ export const services = [
  {slug:'sonderreinigung',name:'Sonderreinigung',seoTitle:'Beste Sonderreinigung Darmstadt – wenn Sie Grundreinigung, Polsterreinigung oder Desinfektionsreinigung in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'✧',teaser:'Besondere Aufgaben brauchen passende Lösungen.',intro:'Individuell geplante Reinigungsleistungen außerhalb des üblichen Turnus – passend zum Objekt und Bedarf.',items:['Reinigung bei besonderem Anlass','Individuelle Objektbesichtigung','Leistungsumfang nach Angebot']}
 ];
 
+/** Vollständige Leistungsliste laut Inhaber (15.12.2026). MOSAG bietet nur diese Leistungen an. `slug` = passende Leistungsseite. */
+export const allServices: {title: string; items: {name: string; slug?: string}[]}[] = [
+ {title:'Regelmäßige Gebäudereinigung',items:[
+  {name:'Gebäudereinigung'},{name:'Unterhaltsreinigung',slug:'unterhaltsreinigung'},{name:'Büroreinigung',slug:'bueroreinigung'},{name:'Gewerbereinigung'},
+  {name:'Treppenhausreinigung',slug:'treppenhausreinigung'},{name:'Reinigung von Mehrmieterobjekten'},{name:'Sanitärreinigung'},{name:'Hygienereinigung'},{name:'Kellerreinigung'},{name:'Reinigungskraft'}]},
+ {title:'Glas und Fenster',items:[
+  {name:'Glas- und Fensterreinigung',slug:'fensterreinigung'},{name:'Glas- und Rahmenreinigung'},{name:'Glas- und Spiegelreinigung'},{name:'Wintergarten-Reinigung'},{name:'Solar- und Photovoltaikreinigung'}]},
+ {title:'Bau und Umzug',items:[
+  {name:'Baureinigung',slug:'baureinigung'},{name:'Bauendreinigung'},{name:'Baufeinreinigung'},{name:'Umzugsreinigung',slug:'umzugsreinigung'}]},
+ {title:'Branchen und Einrichtungen',items:[
+  {name:'Praxisreinigung',slug:'praxisreinigung'},{name:'Reinigung medizinischer Einrichtungen'},{name:'Industriereinigung',slug:'industriereinigung'},
+  {name:'Gastronomiereinigung',slug:'gastronomiereinigung'},{name:'Restaurantreinigung'},{name:'Küchenreinigung'},{name:'Hotelreinigung'},{name:'Zimmerreinigung'},
+  {name:'Kitareinigung'},{name:'Schul- und Campusreinigung'},{name:'Laden- und Marktreinigung'},{name:'Reinigung von Fitnessstudios und Sportzentren'},
+  {name:'Kinoreinigung'},{name:'Stadionreinigung'},{name:'Eventreinigung'},{name:'Parkhausreinigung'}]},
+ {title:'Sonder- und Spezialreinigung',items:[
+  {name:'Sonderreinigung',slug:'sonderreinigung'},{name:'Grundreinigung'},{name:'Desinfektionsreinigung'},{name:'Polsterreinigung'},{name:'Steinreinigung'},{name:'Hochdruckreinigung'},{name:'Graffitientfernung'}]},
+ {title:'Außenanlagen und Hausmeister',items:[
+  {name:'Hausmeisterservice',slug:'hausmeisterservice'},{name:'Facility Management'},{name:'Winterdienst',slug:'winterdienst'},{name:'Außenanlagenreinigung'},{name:'Hofreinigung'},{name:'Terrassenreinigung'},
+  {name:'Rasenmähen und Rasenpflege'},{name:'Heckenschnitt'},{name:'Unkrautentfernung'},{name:'Moosentfernung'}]},
+ {title:'Entrümpelung und Entsorgung',items:[
+  {name:'Entrümpelung'},{name:'Haushaltsauflösung'},{name:'Betriebsauflösung'},{name:'Messie-Wohnung'},{name:'Entsorgung'},{name:'Müllbeseitigung'}]},
+ {title:'Privathaushalt',items:[{name:'Haushaltsreinigung'},{name:'Haushaltshilfe'}]}
+];
+
 /**
  * Foto-Slots der Startseite.
  * Es liegen noch keine echten MOSAG-Fotos vor. Solange `src` leer ist, zeigt die Seite
@@ -48,7 +72,7 @@ export const photos: Record<string, PhotoSlot> = {
  gastronomiereinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'Reinigungskräfte bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Gastronomiereinigung (vorläufig Foto der Sonderreinigung)' },
  industriereinigung: { src: '/images/leistungen/baureinigung.webp', alt: 'Gereinigte Gewerbefläche nach Bauarbeiten in Darmstadt', note: 'Industriereinigung', credit: 'Foto: CleaningNJanitorial · CC BY-SA 4.0 · Ausschnitt', creditHref: 'https://commons.wikimedia.org/wiki/File:Post_Construction_Cleaning.jpg' },
  umzugsreinigung: { src: '/images/leistungen/fensterreinigung-mosag.webp', alt: 'Reinigungskräfte reinigen Glasfassade und Eingangstüren mit Fensterabzieher', note: 'Umzugsreinigung (vorläufig Foto der Fensterreinigung)' },
- hausmeisterservice: { src: '/images/leistungen/hausmeisterservice-mosag.webp', alt: 'MOSAG-Hausmeister wechseln Leuchtmittel und warten Türen im Foyer', note: 'Hausmeisterservice im Objekt' },
+ hausmeisterservice: { src: '/images/leistungen/hausmeisterservice-mosag.webp', alt: 'Hausmeister wechseln Leuchtmittel und warten Türen im Foyer', note: 'Hausmeisterservice im Objekt' },
  sonderreinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'Reinigungskräfte bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Sonderreinigung / Grundreinigung' },
  process: { alt: 'Gemeinsame Objektbesichtigung vor Angebotserstellung', note: 'Objektbesichtigung / Beratungsgespräch' },
  about1: { alt: 'Reinigungskräfte bei der Arbeit', note: 'Team / Inhaber bei der Arbeit (Hochformat)' },

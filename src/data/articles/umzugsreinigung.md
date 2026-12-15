@@ -211,7 +211,7 @@ Die Reinigung von Fenstern und Küchen gehört zu unserem Leistungsangebot. Welc
 
 ### Übernimmt MOSAG auch die Entsorgung zurückgelassener Möbel und Abfälle?
 
-Die hier beschriebene Umzugsreinigung umfasst keine Entrümpelung oder Möbelentsorgung.
+Ja, Entrümpelung und Entsorgung bieten wir als zusätzliche Leistung an. Sie sind nicht automatisch Teil der Umzugsreinigung. Sagen Sie uns bei der Anfrage, was zurückgeblieben ist, dann nehmen wir es in Ihr Angebot auf.
 
 ### Kann ich mein neues Büro vor dem Einzug reinigen lassen?
 
