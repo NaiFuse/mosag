@@ -18,5 +18,8 @@ import {site} from '../data/site';
    <a href="/datenschutz/">Datenschutz</a>
    <a href="#cookie-einstellungen" role="button" data-consent-open>Cookie-Einstellungen</a>
   </nav>
+  <nav class="footer-legal" aria-label="Soziale Netzwerke">
+   {site.social.map(s=><a href={s.url} target="_blank" rel="noopener noreferrer" aria-label={`MOSAG auf ${s.name} (neues Fenster)`}>{s.name}</a>)}
+  </nav>
  </div>
 </footer>

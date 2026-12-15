@@ -4,6 +4,12 @@ export const site = {
  phoneDisplay: '+49 172 3103033', phoneHref: '+491723103033',
  email: 'info@mosag-gebaeudeservice.de', street: 'Moltkestraße 10', zipCity: '64295 Darmstadt',
  region: 'Rhein-Main-Gebiet', domain: 'mosag-gebaeudeservice.de',
+ // Offizielle Profile: Links im Footer und sameAs im LocalBusiness-Schema (Base.astro)
+ social: [
+  {name: 'Facebook', url: 'https://www.facebook.com/mosag.gebaeudeservice'},
+  {name: 'Instagram', url: 'https://www.instagram.com/mosag.gebaeudeservice'},
+  {name: 'LinkedIn', url: 'https://www.linkedin.com/company/mosag-gebaeudeservice'}
+ ],
  // Google-Tag-Manager-Container (z. B. 'GTM-ABC1234'). Leer = kein GTM. Wird nur nach Einwilligung geladen (CookieConsent.astro).
  gtmId: 'GTM-5HPK6F3Z' // enthält das Google-Tag G-E7TBRNKPVW (GA4, Konto „MOSAG Gebäudeservice“)
 };

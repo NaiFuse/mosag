@@ -16,7 +16,7 @@ const businessId=home+'#business';
 const articleFm=import.meta.glob<Record<string,any>>('../data/articles/*.md',{eager:true,import:'frontmatter'});
 const editorialSlugs=new Set(Object.entries(articleFm).filter(([,f])=>f?.pageStyle==='editorial').map(([k])=>k.split('/').pop()!.replace(/\.md$/,'')));
 // Angaben aus dem Google-Unternehmensprofil (Stand 2026-12-15). Bei Änderungen im Profil hier anpassen.
-const sameAs=['https://www.google.com/maps?cid=12633798029911815337'];
+const sameAs=['https://www.google.com/maps?cid=12633798029911815337',...site.social.map(s=>s.url)];
 const geo={'@type':'GeoCoordinates',latitude:49.8576879,longitude:8.6427948};
 const openingHoursSpecification=[{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],opens:'07:00',closes:'20:00'}];
 const business={
