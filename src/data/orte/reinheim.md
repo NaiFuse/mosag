@@ -236,7 +236,7 @@ Telefon: [+49 172 3103033](tel:+491723103033)
 
 MOSAG unterhält keine Niederlassung in Reinheim. Die Betreuung erfolgt von unserem Unternehmenssitz in Darmstadt aus.
 
-Neben Reinheim gehören auch [Groß-Zimmern](/einsatzgebiet/gross-zimmern/), [Ober-Ramstadt](/einsatzgebiet/ober-ramstadt/) und [Roßdorf](/einsatzgebiet/rossdorf/) zu unserem regionalen Einsatzgebiet.
+Neben Reinheim gehören auch [Groß-Zimmern](/einsatzgebiet/gross-zimmern/), [Ober-Ramstadt](/einsatzgebiet/ober-ramstadt/), [Roßdorf](/einsatzgebiet/rossdorf/), [Groß-Umstadt](/einsatzgebiet/gross-umstadt/) und [Dieburg](/einsatzgebiet/dieburg/) zu unserem regionalen Einsatzgebiet.
 
 [Unser vollständiges Einsatzgebiet ansehen](/einsatzgebiet/)
 

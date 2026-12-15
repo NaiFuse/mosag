@@ -182,7 +182,7 @@ Unser Einsatzgebiet umfasst neben der Kernstadt grundsätzlich auch die umliegen
 | Semd                     | Betriebsgebäude, Büroflächen, Objektbetreuung                |
 | Wiebelsbach              | Wohnimmobilien, Geschäftsräume, Außenbereiche im Winter      |
 
-Auch außerhalb von Groß-Umstadt können Sie unseren Gebäudeservice anfragen, beispielsweise in [Dieburg](/einsatzgebiet/dieburg/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/) und [Münster in Hessen](/einsatzgebiet/muenster-hessen/).
+Auch außerhalb von Groß-Umstadt können Sie unseren Gebäudeservice anfragen, beispielsweise in [Dieburg](/einsatzgebiet/dieburg/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/), [Münster in Hessen](/einsatzgebiet/muenster-hessen/), [Reinheim](/einsatzgebiet/reinheim/) und [Babenhausen](/einsatzgebiet/babenhausen/).
 
 [Unser gesamtes Einsatzgebiet ansehen](/einsatzgebiet/)
 

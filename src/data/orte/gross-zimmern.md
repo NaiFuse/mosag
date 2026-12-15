@@ -254,7 +254,7 @@ Telefon: [+49 172 3103033](tel:+491723103033)
 
 Bitte stimmen Sie einen persönlichen Besuch vorher telefonisch mit uns ab.
 
-Auch für Objekte in [Dieburg](/einsatzgebiet/dieburg/), [Reinheim](/einsatzgebiet/reinheim/) und [Roßdorf](/einsatzgebiet/rossdorf/) können Sie unsere Leistungen anfragen.
+Auch für Objekte in [Dieburg](/einsatzgebiet/dieburg/), [Reinheim](/einsatzgebiet/reinheim/), [Roßdorf](/einsatzgebiet/rossdorf/) und [Groß-Umstadt](/einsatzgebiet/gross-umstadt/) können Sie unsere Leistungen anfragen.
 
 ## Was kostet eine Gebäudereinigung in Groß-Zimmern?
 

@@ -242,7 +242,7 @@ Telefon: [+49 172 3103033](tel:+491723103033)
 
 [Route zu MOSAG mit Google Maps planen](https://www.google.com/maps/dir/?api=1&destination=Moltkestra%C3%9Fe+10%2C+64295+Darmstadt)
 
-Neben Münster gehören auch umliegende Gemeinden zu unserem vorgesehenen Einsatzgebiet. Informieren Sie sich über unseren Gebäudeservice in [Dieburg](/einsatzgebiet/dieburg/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/) und [Groß-Umstadt](/einsatzgebiet/gross-umstadt/).
+Neben Münster gehören auch umliegende Gemeinden zu unserem vorgesehenen Einsatzgebiet. Informieren Sie sich über unseren Gebäudeservice in [Dieburg](/einsatzgebiet/dieburg/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/), [Groß-Umstadt](/einsatzgebiet/gross-umstadt/) und [Babenhausen](/einsatzgebiet/babenhausen/).
 
 [Unser gesamtes Einsatzgebiet ansehen](/einsatzgebiet/)
 

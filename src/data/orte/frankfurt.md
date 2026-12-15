@@ -280,7 +280,7 @@ Ja, entsprechende Gewerbeimmobilien können für unsere Dienstleistungen infrage
 
 Ihr Ansprechpartner ist Inhaber Mohamed El Yassini. Fragen, Änderungen und besondere Anforderungen können Sie direkt mit ihm besprechen.
 
-Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Offenbach](/einsatzgebiet/offenbach/), [Gebäudereinigung Dreieich](/einsatzgebiet/dreieich/) und [Gebäudereinigung Langen](/einsatzgebiet/langen/).
+Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Offenbach](/einsatzgebiet/offenbach/), [Gebäudereinigung Dreieich](/einsatzgebiet/dreieich/), [Gebäudereinigung Langen](/einsatzgebiet/langen/) und [Gebäudereinigung Hanau](/einsatzgebiet/hanau/).
 
 ## Was kostet die Gebäudereinigung für Ihr Objekt in Frankfurt?
 

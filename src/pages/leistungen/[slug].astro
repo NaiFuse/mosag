@@ -30,18 +30,18 @@ const [mainArticle, restArticle] = cut > 0 ? [html.slice(0,cut), html.slice(cut)
 // Einzugsgebiet (kompakt) direkt vor dem FAQ. Orte, die der Artikel schon im Text verlinkt, werden nicht
 // wiederholt; Links führen immer auf die allgemeinen Ortsseiten (keine leistungsspezifischen Ortsseiten).
 const regionTowns: Record<string,string[]> = {
- unterhaltsreinigung: ['muehltal','pfungstadt','rossdorf'],
- bueroreinigung: ['muehltal','rossdorf','ober-ramstadt'],
- gastronomiereinigung: ['offenbach','langen','muehltal'],
- industriereinigung: ['dieburg','moerfelden-walldorf','langen'],
- umzugsreinigung: ['muehltal','rossdorf','dreieich'],
- baureinigung: ['muehltal','pfungstadt','rossdorf'],
- praxisreinigung: ['griesheim','pfungstadt','ober-ramstadt'],
+ unterhaltsreinigung: ['muehltal','pfungstadt','rossdorf','gross-umstadt'],
+ bueroreinigung: ['muehltal','rossdorf','ober-ramstadt','bensheim'],
+ gastronomiereinigung: ['offenbach','langen','muehltal','hanau'],
+ industriereinigung: ['dieburg','moerfelden-walldorf','langen','babenhausen'],
+ umzugsreinigung: ['muehltal','rossdorf','dreieich','seeheim-jugenheim'],
+ baureinigung: ['muehltal','pfungstadt','rossdorf','hanau'],
+ praxisreinigung: ['griesheim','pfungstadt','ober-ramstadt','bensheim'],
  treppenhausreinigung: ['weiterstadt','griesheim','pfungstadt','muehltal'],
- fensterreinigung: ['griesheim','muehltal','ober-ramstadt'],
+ fensterreinigung: ['griesheim','muehltal','ober-ramstadt','seeheim-jugenheim'],
  winterdienst: ['weiterstadt','griesheim','rossdorf','ober-ramstadt'],
  hausmeisterservice: ['weiterstadt','griesheim','muehltal','rossdorf'],
- sonderreinigung: ['weiterstadt','griesheim','muehltal']
+ sonderreinigung: ['weiterstadt','griesheim','muehltal','reinheim']
 };
 const linkedInText = new Set([...html.matchAll(/href="\/einsatzgebiet\/([a-z0-9-]+)\/"/g)].map(m=>m[1]));
 const regionSlugs = (regionTowns[service.slug] ?? []).filter(t=>!linkedInText.has(t));

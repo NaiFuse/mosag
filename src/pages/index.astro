@@ -4,8 +4,9 @@ import Photo from '../components/Photo.astro';
 import CTA from '../components/CTA.astro';
 import Einzugsgebiet from '../components/Einzugsgebiet.astro';
 import {services,site,photos} from '../data/site';
-// Startseite zeigt nur diese 5 Leistungen (Kundenwunsch 2026-12-01); alle übrigen nur unter /leistungen/
+// Startseite zeigt nur diese 5 Leistungen als Karten (Kundenwunsch 2026-12-01); die übrigen 7 stehen darunter als kompakte Textlinks
 const homeServices = ['baureinigung','praxisreinigung','fensterreinigung','unterhaltsreinigung','sonderreinigung'].map(slug=>services.find(s=>s.slug===slug)!);
+const moreServices = services.filter(s=>!homeServices.includes(s));
 // Eigene MOSAG-Fotos nur für die Leistungskarten auf der Startseite (Kundenwunsch 2026-12-09)
 const homePhotos: Record<string, typeof photos[string]> = {
  ...photos,
@@ -26,7 +27,7 @@ const reasons = [
     <Photo photo={photos.hero} class="hero-media" eager dark />
     <div class="container hero-content">
      <p class="hero-kicker">Gebäudeservice aus {site.zipCity.replace(/^\d+\s/,'')} · {site.region}</p>
-     <h1 id="hero-title">Reinigungsdienst in <em>Darmstadt</em> und Umgebung</h1>
+     <h1 id="hero-title">Gebäudereinigung und Reinigungsdienst in <em>Darmstadt</em></h1>
      <div class="hero-bottom">
       <p class="hero-lead">MOSAG Gebäudeservice ist Ihr Reinigungsdienst aus Darmstadt. Wir übernehmen die Gebäudereinigung für Unternehmen, Praxen, Hausverwaltungen und öffentliche Einrichtungen im gesamten Rhein-Main-Gebiet.</p>
       <div class="btn-group">
@@ -70,6 +71,13 @@ const reasons = [
      </a></li>
     ))}
    </ol>
+   <div class="more-services">
+    <h3>Weitere Leistungen</h3>
+    <p>Wir reinigen Büros, Praxen, Gewerbeflächen und Wohngebäude in Darmstadt und im gesamten Rhein-Main-Gebiet. Den Umfang stimmen Sie direkt mit unserem Inhaber {site.owner} ab. Auch diese Leistungen übernehmen wir für Sie:</p>
+    <ul class="region-links">
+     {moreServices.map(s=><li><a href={'/leistungen/'+s.slug+'/'}>{s.name}</a></li>)}
+    </ul>
+   </div>
    <p class="more-link-wrap"><a class="text-link" href="/leistungen/">Alle Leistungen ansehen <span aria-hidden="true">→</span></a></p>
   </div>
  </section>

@@ -227,7 +227,7 @@ Telefon: [0172 3103033](tel:+491723103033)
 
 Unser Unternehmenssitz liegt in Darmstadt. Eine Niederlassung in Roßdorf betreiben wir nicht. Ob Ihre konkrete Objektadresse zu unserem Einsatzgebiet gehört, stimmen wir persönlich mit Ihnen ab.
 
-Neben Roßdorf können Sie unsere Leistungen auch für Objekte in [Ober-Ramstadt](/einsatzgebiet/ober-ramstadt/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/) und [Mühltal](/einsatzgebiet/muehltal/) anfragen.
+Neben Roßdorf können Sie unsere Leistungen auch für Objekte in [Ober-Ramstadt](/einsatzgebiet/ober-ramstadt/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/), [Mühltal](/einsatzgebiet/muehltal/) und [Reinheim](/einsatzgebiet/reinheim/) anfragen.
 
 ## Was kostet eine Gebäudereinigung in Roßdorf?
 

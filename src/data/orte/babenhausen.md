@@ -280,7 +280,7 @@ Achten Sie auf einen klar definierten Leistungsumfang, persönliche Erreichbarke
 
 Nein. Unser Unternehmensstandort befindet sich in der Moltkestraße 10 in Darmstadt. Von dort aus betreuen wir Immobilien im regionalen Umfeld. Die Betreuung Ihres Objekts in Babenhausen vereinbaren wir individuell.
 
-Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Münster](/einsatzgebiet/muenster-hessen/), [Gebäudereinigung Groß-Umstadt](/einsatzgebiet/gross-umstadt/) und [Gebäudereinigung Dieburg](/einsatzgebiet/dieburg/).
+Auch in Ihrer Umgebung für Sie da: [Gebäudereinigung Münster](/einsatzgebiet/muenster-hessen/), [Gebäudereinigung Groß-Umstadt](/einsatzgebiet/gross-umstadt/), [Gebäudereinigung Dieburg](/einsatzgebiet/dieburg/) und [Gebäudereinigung Hanau](/einsatzgebiet/hanau/).
 
 ## Was kostet die Reinigung Ihres Gebäudes in Babenhausen?
 

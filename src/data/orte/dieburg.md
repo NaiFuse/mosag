@@ -230,7 +230,7 @@ Aus der Innenstadt und dem Umfeld des Bahnhofs führen die örtlichen Straßen e
 
 Ob Ihre konkrete Adresse zu unserem Einsatzgebiet gehört, klären wir bei Ihrer Anfrage.
 
-Neben Dieburg gehören auch die umliegenden Gemeinden [Münster](/einsatzgebiet/muenster-hessen/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/) und [Roßdorf](/einsatzgebiet/rossdorf/) zu den Orten, für die Sie eine Objektbetreuung anfragen können.
+Neben Dieburg gehören auch die umliegenden Städte und Gemeinden [Münster](/einsatzgebiet/muenster-hessen/), [Groß-Zimmern](/einsatzgebiet/gross-zimmern/), [Roßdorf](/einsatzgebiet/rossdorf/), [Groß-Umstadt](/einsatzgebiet/gross-umstadt/), [Reinheim](/einsatzgebiet/reinheim/) und [Babenhausen](/einsatzgebiet/babenhausen/) zu den Orten, für die Sie eine Objektbetreuung anfragen können.
 
 ### Unser Unternehmensstandort
 

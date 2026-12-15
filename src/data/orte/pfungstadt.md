@@ -287,7 +287,7 @@ Nein. Unser Unternehmensstandort befindet sich in der Moltkestraße 10 in Darmst
 
 Unter der Telefonnummer [+49 172 3103033](tel:+491723103033) erreichen Sie Ihren direkten Ansprechpartner Mohamed El Yassini. Alternativ können Sie uns über das [Kontaktformular](/kontakt/) oder unser [Anfrageformular](/kontakt/#anfrage) eine Anfrage senden.
 
-Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Seeheim-Jugenheim](/einsatzgebiet/seeheim-jugenheim/), [Gebäudereinigung Griesheim](/einsatzgebiet/griesheim/) und [Gebäudereinigung Mühltal](/einsatzgebiet/muehltal/).
+Auch in der Nachbarschaft für Sie da: [Gebäudereinigung Seeheim-Jugenheim](/einsatzgebiet/seeheim-jugenheim/), [Gebäudereinigung Griesheim](/einsatzgebiet/griesheim/), [Gebäudereinigung Mühltal](/einsatzgebiet/muehltal/) und [Gebäudereinigung Bensheim](/einsatzgebiet/bensheim/).
 
 ## Ihre Gebäudereinigung in Pfungstadt beginnt mit einer kurzen Anfrage
 

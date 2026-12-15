@@ -283,7 +283,7 @@ Ihr direkter Ansprechpartner ist Inhaber Mohamed El Yassini. Bei Fragen zu Ihrem
 
 ### Betreuen Sie auch Gebäude außerhalb von Mühltal?
 
-MOSAG ist regional ausgerichtet. Neben Mühltal können Sie auch Objekte in [Ober-Ramstadt](/einsatzgebiet/ober-ramstadt/), [Roßdorf](/einsatzgebiet/rossdorf/) und [Pfungstadt](/einsatzgebiet/pfungstadt/) anfragen. Weitere Informationen finden Sie in unserem [Einsatzgebiet](/einsatzgebiet/).
+MOSAG ist regional ausgerichtet. Neben Mühltal können Sie auch Objekte in [Ober-Ramstadt](/einsatzgebiet/ober-ramstadt/), [Roßdorf](/einsatzgebiet/rossdorf/), [Pfungstadt](/einsatzgebiet/pfungstadt/) und [Seeheim-Jugenheim](/einsatzgebiet/seeheim-jugenheim/) anfragen. Weitere Informationen finden Sie in unserem [Einsatzgebiet](/einsatzgebiet/).
 
 ## Lernen Sie Ihren Gebäudeservice für Mühltal kennen
 
