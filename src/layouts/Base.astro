@@ -15,17 +15,17 @@ const businessId=home+'#business';
 // Leistungen mit eigener Service-Entität auf ihrer Seite (redaktionelles Layout) werden per @id referenziert
 const articleFm=import.meta.glob<Record<string,any>>('../data/articles/*.md',{eager:true,import:'frontmatter'});
 const editorialSlugs=new Set(Object.entries(articleFm).filter(([,f])=>f?.pageStyle==='editorial').map(([k])=>k.split('/').pop()!.replace(/\.md$/,'')));
-// TODO: Link zum Google-Unternehmensprofil eintragen (liegt im Repository nicht vor). Solange die Liste leer ist, wird sameAs nicht ausgegeben.
-const sameAs:string[]=[];
-// TODO: geo ({'@type':'GeoCoordinates',latitude,longitude}) ergänzen, sobald die Koordinaten für Moltkestraße 10 bestätigt sind.
-// TODO: openingHoursSpecification ergänzen, sobald Mohamed die vollständigen Öffnungszeiten (alle Wochentage) bestätigt hat. Sie müssen mit dem Google-Unternehmensprofil übereinstimmen.
+// Angaben aus dem Google-Unternehmensprofil (Stand 2026-12-15). Bei Änderungen im Profil hier anpassen.
+const sameAs=['https://www.google.com/maps?cid=12633798029911815337'];
+const geo={'@type':'GeoCoordinates',latitude:49.8576879,longitude:8.6427948};
+const openingHoursSpecification=[{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],opens:'07:00',closes:'20:00'}];
 const business={
  '@type':'LocalBusiness','@id':businessId,
  name:'MOSAG Gebäudeservice',alternateName:`${site.name} – ${site.fullName}`,
  url:home,telephone:site.phoneHref,email:site.email,
  logo:new URL('/images/mosag-logo.png',Astro.site).href,
  image:new URL('/images/mosag-share.jpg',Astro.site).href,
- ...(sameAs.length?{sameAs}:{}),
+ sameAs,geo,openingHoursSpecification,
  founder:{'@type':'Person',name:site.owner},
  address:{'@type':'PostalAddress',streetAddress:site.street,postalCode:site.zipCity.split(' ')[0],addressLocality:site.zipCity.split(' ').slice(1).join(' '),addressRegion:'Hessen',addressCountry:'DE'},
  description:'Inhabergeführter Gebäudeservice aus Darmstadt für Unternehmen, Hausverwaltungen und Gewerbeimmobilien im Rhein-Main-Gebiet.',
