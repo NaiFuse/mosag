@@ -1,7 +1,7 @@
 ---
 // Einziges Anfrageformular der Website (auf /kontakt/). Backend: Vercel-Funktion api/kontakt.js (Versand per SMTP).
 // Mit JavaScript: Versand per fetch, Bestätigung auf derselben Seite, Conversion-Event nur bei Erfolg
-// (dataLayer "generate_lead" + DOM-Event "mosag:lead"). Ohne JavaScript: normaler Versand, dann /danke/.
+// (GA4-Event "generate_lead", nur mit Einwilligung, + DOM-Event "mosag:lead"). Ohne JavaScript: normaler Versand, dann /danke/.
 // ?leistung=<slug> in der URL wählt die Leistung vor; "quelle" enthält die Seite, von der der Besucher kam.
 import {services, site} from '../data/site';
 const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug: 'sonstiges', name: 'Etwas anderes' }];
@@ -64,9 +64,9 @@ const options = [...services.map(s => ({ slug: s.slug, name: s.name })), { slug:
     form.hidden = true;
     success.hidden = false;
     success.focus();
-    const w = window as unknown as { dataLayer?: unknown[] };
-    w.dataLayer = w.dataLayer || [];
-    w.dataLayer.push({ event: 'generate_lead', form_name: 'mosag-kontakt', leistungen: leistungen.join(', ') });
+    // gtag gibt es nur nach Einwilligung in "statistik" (CookieConsent.astro); ohne Einwilligung wird nichts gemessen
+    const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+    w.gtag?.('event', 'generate_lead', { form_name: 'mosag-kontakt', leistungen: leistungen.join(', ').slice(0, 100) });
     document.dispatchEvent(new CustomEvent('mosag:lead', { detail: { form: 'mosag-kontakt', leistungen } }));
    } catch {
     error.hidden = false;

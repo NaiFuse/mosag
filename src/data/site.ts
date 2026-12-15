@@ -5,7 +5,7 @@ export const site = {
  email: 'info@mosag-gebaeudeservice.de', street: 'Moltkestraße 10', zipCity: '64295 Darmstadt',
  region: 'Rhein-Main-Gebiet', domain: 'mosag-gebaeudeservice.de',
  // Google-Tag-Manager-Container (z. B. 'GTM-ABC1234'). Leer = kein GTM. Wird nur nach Einwilligung geladen (CookieConsent.astro).
- gtmId: ''
+ gtmId: 'GTM-5HPK6F3Z' // enthält das Google-Tag G-E7TBRNKPVW (GA4, Konto „MOSAG Gebäudeservice“)
 };
 export const services = [
  {slug:'unterhaltsreinigung',name:'Unterhaltsreinigung',seoTitle:'Unterhaltsreinigung Darmstadt – wenn Sie regelmäßige Büroreinigung, Sanitärreinigung oder die Reinigung von Gemeinschaftsflächen in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'✦',teaser:'Saubere Arbeitswelten, die im Alltag überzeugen.',intro:'Regelmäßige Reinigung von Büro-, Geschäfts- und Gemeinschaftsflächen – abgestimmt auf Nutzungszeiten und Anforderungen.',items:['Büro- und Arbeitsbereiche','Sanitär- und Gemeinschaftsflächen','Laufende Pflege stark frequentierter Bereiche']},
