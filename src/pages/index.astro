@@ -10,8 +10,8 @@ const moreServices = services.filter(s=>!homeServices.includes(s));
 // Eigene MOSAG-Fotos nur für die Leistungskarten auf der Startseite (Kundenwunsch 2026-12-09)
 const homePhotos: Record<string, typeof photos[string]> = {
  ...photos,
- praxisreinigung: { src: '/images/leistungen/praxisreinigung-mosag-home.webp', alt: 'MOSAG-Team desinfiziert Empfangstheke und Ultraschallgerät in einer Arztpraxis', note: 'Praxisreinigung' },
- baureinigung: { src: '/images/leistungen/baureinigung-mosag-home.webp', alt: 'MOSAG-Team saugt Baustaub und entfernt Bauschutt von der Fensterbank in einem Neubau', note: 'Baureinigung' }
+ praxisreinigung: { src: '/images/leistungen/praxisreinigung-mosag-home.webp', alt: 'Reinigungskräfte wischen Empfangstheke und Ultraschallgerät in einer Arztpraxis ab', note: 'Praxisreinigung' },
+ baureinigung: { src: '/images/leistungen/baureinigung-mosag-home.webp', alt: 'Reinigungskräfte saugen Baustaub und entfernen Bauschutt von der Fensterbank in einem Neubau', note: 'Baureinigung' }
 };
 
 const reasons = [
