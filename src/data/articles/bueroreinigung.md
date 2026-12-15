@@ -71,7 +71,7 @@ Wir reinigen die vereinbarten Oberflächen, Waschbecken, Toiletten und Böden. A
 
 Die regelmäßige Pflege Ihres Büros erfolgt als [Unterhaltsreinigung](/leistungen/unterhaltsreinigung/).
 
-Darüber hinaus übernehmen wir auf Wunsch die [Fenster- und Glasreinigung](/leistungen/fensterreinigung/) sowie intensivere Reinigungsarbeiten wie Grundreinigungen und Polsterreinigungen von Bürostühlen im Rahmen unserer [Sonderreinigung](/leistungen/sonderreinigung/).
+Darüber hinaus übernehmen wir auf Wunsch die [Fenster- und Glasreinigung](/leistungen/fensterreinigung/) sowie intensivere Reinigungsarbeiten wie [Grundreinigungen](/leistungen/grundreinigung/) und Polsterreinigungen von Bürostühlen im Rahmen unserer [Sonderreinigung](/leistungen/sonderreinigung/).
 
 ## Für welche Unternehmen eignet sich unsere Büroreinigung?
 

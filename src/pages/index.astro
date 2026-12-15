@@ -4,7 +4,7 @@ import Photo from '../components/Photo.astro';
 import CTA from '../components/CTA.astro';
 import Einzugsgebiet from '../components/Einzugsgebiet.astro';
 import {services,site,photos} from '../data/site';
-// Startseite zeigt nur diese 5 Leistungen als Karten (Kundenwunsch 2026-12-01); die übrigen 7 stehen darunter als kompakte Textlinks
+// Startseite zeigt nur diese 5 Leistungen als Karten (Kundenwunsch 2026-12-01); die übrigen stehen darunter als kompakte Textlinks
 const homeServices = ['baureinigung','praxisreinigung','fensterreinigung','unterhaltsreinigung','sonderreinigung'].map(slug=>services.find(s=>s.slug===slug)!);
 const moreServices = services.filter(s=>!homeServices.includes(s));
 // Eigene MOSAG-Fotos nur für die Leistungskarten auf der Startseite (Kundenwunsch 2026-12-09)

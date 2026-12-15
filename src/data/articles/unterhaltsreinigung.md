@@ -285,7 +285,7 @@ Ja. Veränderungen der Raumnutzung oder des Reinigungsbedarfs können Anlass sei
 
 ### Was ist der Unterschied zur Grundreinigung?
 
-Die Unterhaltsreinigung dient der laufenden Pflege. Eine Grundreinigung behandelt intensivere oder über längere Zeit entstandene Verschmutzungen.
+Die Unterhaltsreinigung dient der laufenden Pflege. Eine [Grundreinigung](/leistungen/grundreinigung/) behandelt intensivere oder über längere Zeit entstandene Verschmutzungen.
 
 ### Kann ich mehrere Reinigungsleistungen kombinieren?
 

@@ -1,6 +1,6 @@
 ---
 # Quelle: seo/content/leistungen/05-sonderreinigung.md – Wortlaut nicht ändern
-# Ergänzt 2026-12-12 (nicht aus der Vorlage): H2 Grundreinigung, Polsterreinigung, Desinfektionsreinigung
+# Ergänzt 2026-12-12 (nicht aus der Vorlage): H2 Polsterreinigung, Desinfektionsreinigung (Grundreinigung seit 2026-12-15 auf eigener Seite)
 pageStyle: editorial
 description: "Sonderreinigung in Darmstadt bei hartnäckigen Verschmutzungen und besonderem Reinigungsbedarf. Individuelle Lösungen für Gewerbe. Jetzt ein Angebot anfragen."
 h1: "Sonderreinigung Darmstadt"
@@ -100,7 +100,7 @@ Eine Grundreinigung behandelt Flächen intensiver, als es bei der regelmäßigen
 
 Eine Sonderreinigung bezieht sich auf einen besonderen Reinigungsbedarf, der über die üblichen Arbeiten hinausgeht.
 
-Die beiden Leistungen können sich überschneiden.
+Die beiden Leistungen können sich überschneiden. Was zu einer [Grundreinigung](/leistungen/grundreinigung/) gehört, lesen Sie auf der eigenen Seite.
 
 | Reinigungsart | Wofür sie gedacht ist |
 |---|---|
@@ -114,25 +114,6 @@ Sie müssen nicht selbst wissen, wie Ihre benötigte Reinigung im Fachjargon hei
 Zeigen Sie uns einfach das Problem.
 
 Wir besprechen mit Ihnen, welche Leistung dafür geeignet ist.
-
-## Grundreinigung für Büros und Gewerbeflächen
-
-Auch bei regelmäßiger Reinigung bleibt mit der Zeit etwas zurück.
-
-Ablagerungen in Fugen, Kalk in Sanitärräumen, Staub auf Heizkörpern, Türrahmen und Fußleisten. Stellen, die bei der laufenden Pflege nicht jedes Mal mitgereinigt werden.
-
-Bei einer Grundreinigung nehmen wir uns diese Bereiche gezielt vor:
-
-- Böden, abgestimmt auf den jeweiligen Bodenbelag
-- Sanitärbereiche und Teeküchen
-- Türen, Zargen, Heizkörper und Fensterbänke
-- Schwer zugängliche Ecken und Kanten
-
-Viele Unternehmen lassen eine Grundreinigung ein- bis zweimal im Jahr durchführen. Andere vor einem Neustart in der [Unterhaltsreinigung](/leistungen/unterhaltsreinigung/), nach einem Mieterwechsel oder wenn sich die Räume einfach nicht mehr richtig sauber anfühlen.
-
-Welche Flächen dazugehören, legen wir gemeinsam nach einer Besichtigung fest.
-
-Für Restaurants, Cafés und Kantinen gibt es außerdem unsere laufende [Gastronomiereinigung](/leistungen/gastronomiereinigung/).
 
 ## Polsterreinigung für Büro, Praxis und Wartebereich
 

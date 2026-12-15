@@ -83,7 +83,7 @@ Gerade bei den Gästetoiletten sollte die Reinigung nicht davon abhängen, wer a
 
 Nicht jede Verschmutzung lässt sich im Rahmen der täglichen Reinigung vollständig beseitigen.
 
-Ergänzend bieten wir [Fenster- und Glasreinigung](/leistungen/fensterreinigung/) sowie Grundreinigungen im Rahmen unserer [Sonderreinigung](/leistungen/sonderreinigung/) an.
+Ergänzend bieten wir [Fenster- und Glasreinigung](/leistungen/fensterreinigung/) sowie die [Grundreinigung](/leistungen/grundreinigung/) an.
 
 Diese Leistungen können separat vereinbart werden.
 

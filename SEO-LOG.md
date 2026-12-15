@@ -157,3 +157,7 @@ Offen: GTM-Container-ID in `src/data/site.ts` (`gtmId`) eintragen und CSP in `ve
 | /leistungen/ | Neuer Abschnitt „Alle Leistungen im Überblick“: vollständige Leistungsliste in 8 Gruppen, Links zu den 12 Leistungsseiten. Daten in `allServices` (site.ts) | 2026-12-15 | Vom Inhaber bestätigte Leistungsliste |
 | /leistungen/umzugsreinigung/ | FAQ zur Entsorgung: statt „umfasst keine Entrümpelung“ jetzt als zusätzliche Leistung buchbar | 2026-12-15 | Entrümpelung und Entsorgung werden angeboten |
 | /leistungen/hausmeisterservice/ | Außenanlagen: Satz zu Rasenpflege, Heckenschnitt und Moosentfernung ergänzt. Alt-Text „MOSAG-Hausmeister“ → „Hausmeister“ | 2026-12-15 | Leistungsliste |
+| /leistungen/grundreinigung/ | Neue Leistungsseite (Text, Schema, FAQ, Einzugsgebiet, Formular-Option, Sitemap). Foto vorläufig von der Sonderreinigung | 2026-12-15 | Eigene Seite für „Grundreinigung Darmstadt“ |
+| /leistungen/sonderreinigung/ | Abschnitt „Grundreinigung für Büros und Gewerbeflächen“ entfernt und auf die neue Seite verlinkt, SEO-Titel ohne „Grundreinigung“ | 2026-12-15 | Zwei Seiten sollen nicht um denselben Begriff konkurrieren |
+| Büro-, Gastronomie-, Unterhaltsreinigung | Interne Links auf /leistungen/grundreinigung/ | 2026-12-15 | Interne Verlinkung der neuen Seite |
+| /leistungen/ | „Zwölf Leistungsbereiche“ → „Viele Leistungen“, Meta-Beschreibung ohne feste Anzahl | 2026-12-15 | Es kommen laufend Seiten dazu, Plan: seo/LEISTUNGSSEITEN-PLAN.md |
