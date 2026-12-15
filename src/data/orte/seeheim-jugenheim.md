@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Seeheim-Jugenheim – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Seeheim, Jugenheim, Malchen, Ober-Beerbach & Umgebung
+title: Reinigungsdienst in Seeheim-Jugenheim – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Seeheim, Jugenheim, Malchen, Ober-Beerbach & Umgebung
 h1: Reinigungsdienst in Seeheim-Jugenheim – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Seeheim-Jugenheim. Gründliche Reinigung, faire Preise und direkter Ansprechpartner. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in allen sieben Ortslagen von Seeheim-Jugenheim – persönlich betreut aus Darmstadt.

@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Dreieich – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Sprendlingen, Dreieichenhain, Buchschlag, Götzenhain & Offenthal
+title: Reinigungsdienst in Dreieich – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Sprendlingen, Dreieichenhain, Buchschlag, Götzenhain & Offenthal
 h1: Reinigungsdienst in Dreieich – Gründliche Reinigung. Persönlich betreut.
 description: Gebäudereinigung Dreieich für Büros, Gewerbe & Hausverwaltungen. Direkt mit dem Inhaber sprechen. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 63303 Dreieich, Kreis Offenbach – persönlich betreut aus Darmstadt.

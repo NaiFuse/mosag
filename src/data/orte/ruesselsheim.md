@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Rüsselsheim am Main – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Hasengrund, Blauer See, Haßloch, Königstädten & Bauschheim
+title: Reinigungsdienst in Rüsselsheim am Main – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Hasengrund, Blauer See, Haßloch, Königstädten & Bauschheim
 h1: Reinigungsdienst in Rüsselsheim – sauber, zuverlässig und persönlich
 description: Zuverlässige Gebäudereinigung in Rüsselsheim, Haßloch, Königstädten und Bauschheim. Persönlicher Ansprechpartner. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 65428 Rüsselsheim am Main – persönlich betreut aus Darmstadt.

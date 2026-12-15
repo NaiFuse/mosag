@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Ober-Ramstadt – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Modau, Rohrbach, Wembach-Hahn & Pomawiese
+title: Reinigungsdienst in Ober-Ramstadt – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Modau, Rohrbach, Wembach-Hahn & Pomawiese
 h1: Reinigungsdienst in Ober-Ramstadt – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Ober-Ramstadt, Modau, Rohrbach und Wembach-Hahn. Persönlich, gründlich und fair. Jetzt ein Preisangebot anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Ober-Ramstadt, Modau, Rohrbach und Wembach-Hahn – persönlich betreut aus Darmstadt.

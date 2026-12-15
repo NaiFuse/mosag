@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Hanau – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Wolfgang, Großauheim, Steinheim & alle Stadtteile
+title: Reinigungsdienst in Hanau – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Innenstadt, Wolfgang, Großauheim, Steinheim & alle Stadtteile
 h1: Reinigungsdienst in Hanau – gründlich, persönlich und verlässlich
 description: Gebäudereinigung in Hanau, Wolfgang, Steinheim und Umgebung. Persönlicher Ansprechpartner, gründliche Reinigung und faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 63450–63457 Hanau und allen Stadtteilen – persönlich betreut aus Darmstadt.

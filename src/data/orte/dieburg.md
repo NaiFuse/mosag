@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Dieburg – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Industriegebiet Nord, Innenstadt & Minnefeld
+title: Reinigungsdienst in Dieburg – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Industriegebiet Nord, Innenstadt & Minnefeld
 h1: Reinigungsdienst in Dieburg – gründlich, zuverlässig und persönlich
 description: Zuverlässige Gebäudereinigung in Dieburg für Gewerbe und Hausverwaltungen. Persönlicher Ansprechpartner, faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64807 Dieburg – persönlich betreut aus Darmstadt.

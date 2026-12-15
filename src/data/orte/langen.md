@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Langen (Hessen) – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Altstadt, Neurott, Oberlinden, Steinberg & Nordend
+title: Reinigungsdienst in Langen (Hessen) – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Altstadt, Neurott, Oberlinden, Steinberg & Nordend
 h1: Reinigungsdienst in Langen – zuverlässig, persönlich und gründlich
 description: Gebäudereinigung in Langen gesucht? MOSAG bietet Büro-, Treppenhaus- und Fensterreinigung. Persönlicher Kontakt. Jetzt unverbindlich anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 63225 Langen (Hessen), Kreis Offenbach – persönlich betreut aus Darmstadt.

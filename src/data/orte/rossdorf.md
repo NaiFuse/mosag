@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Roßdorf – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Roßdorf, Gundernhausen & das Gewerbegebiet Roßdorf-West
+title: Reinigungsdienst in Roßdorf – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Roßdorf, Gundernhausen & das Gewerbegebiet Roßdorf-West
 h1: Reinigungsdienst in Roßdorf – gründlich, persönlich und direkt aus Ihrer Nähe
 description: Gebäudereinigung in Roßdorf & Gundernhausen. Gründliche Reinigung, persönliche Betreuung und faire Preise. Jetzt Angebot anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Roßdorf und Gundernhausen – persönlich betreut aus Darmstadt.

@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Groß-Umstadt – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Gewerbegebiet Nord, Klein-Umstadt & alle Stadtteile
+title: Reinigungsdienst in Groß-Umstadt – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Kernstadt, Gewerbegebiet Nord, Klein-Umstadt & alle Stadtteile
 h1: Reinigungsdienst in Groß-Umstadt – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Groß-Umstadt für Büros, Gewerbe und Hausverwaltungen. Gründlich, persönlich und zu fairen Preisen. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in 64823 Groß-Umstadt und allen Stadtteilen – persönlich betreut aus Darmstadt.

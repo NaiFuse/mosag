@@ -161,3 +161,4 @@ Offen: GTM-Container-ID in `src/data/site.ts` (`gtmId`) eintragen und CSP in `ve
 | /leistungen/sonderreinigung/ | Abschnitt „Grundreinigung für Büros und Gewerbeflächen“ entfernt und auf die neue Seite verlinkt, SEO-Titel ohne „Grundreinigung“ | 2026-12-15 | Zwei Seiten sollen nicht um denselben Begriff konkurrieren |
 | Büro-, Gastronomie-, Unterhaltsreinigung | Interne Links auf /leistungen/grundreinigung/ | 2026-12-15 | Interne Verlinkung der neuen Seite |
 | /leistungen/ | „Zwölf Leistungsbereiche“ → „Viele Leistungen“, Meta-Beschreibung ohne feste Anzahl | 2026-12-15 | Es kommen laufend Seiten dazu, Plan: seo/LEISTUNGSSEITEN-PLAN.md |
+| 43 Seiten (Titel) | „Beste“/„Bester“ am Anfang der SEO-Titel entfernt (Startseite, Leistungen, Orte, Kontakt, Einsatzgebiet, Über uns). Rest der Titel unverändert | 2026-12-15 | Keine Spitzenstellungsbehauptung (UWG), Kundenwunsch |

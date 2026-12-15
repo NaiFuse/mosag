@@ -1,5 +1,5 @@
 ---
-title: Bester Reinigungsdienst in Groß-Zimmern – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Groß-Zimmern, Klein-Zimmern & Gewerbegebiet Waldstraße
+title: Reinigungsdienst in Groß-Zimmern – Gebäudereinigung, Büroreinigung, Treppenhausreinigung, Hausmeisterservice & Winterdienst für Groß-Zimmern, Klein-Zimmern & Gewerbegebiet Waldstraße
 h1: Reinigungsdienst in Groß-Zimmern – gründlich, persönlich und zuverlässig
 description: Gebäudereinigung in Groß-Zimmern & Klein-Zimmern. Gründliche Reinigung, persönliche Betreuung und faire Preise. Jetzt Preis anfragen.
 lead: Gebäudeservice für Unternehmen, Hausverwaltungen und öffentliche Einrichtungen in Groß-Zimmern und Klein-Zimmern – persönlich betreut aus Darmstadt.
