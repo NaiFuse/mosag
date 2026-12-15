@@ -1,0 +1,53 @@
+---
+/**
+ * Google-Maps-Karte des Unternehmensprofils (Local SEO: GBP-Karte auf der Startseite).
+ * Lädt erst nach Einwilligung in die Cookie-Kategorie „Sonstige“ (extern), siehe CookieConsent.astro.
+ * Ohne Einwilligung: Platzhalter mit Adresse, Button „Karte laden“ (öffnet die Cookie-Einstellungen)
+ * und Link zu Google Maps. CSP: frame-src in vercel.json erlaubt www.google.com.
+ */
+import {site} from '../data/site';
+
+const query = encodeURIComponent(`${site.name} Gebäudeservice, ${site.street}, ${site.zipCity}`);
+const embedSrc = `https://www.google.com/maps?q=${query}&hl=de&z=15&output=embed`;
+const mapsHref = `https://www.google.com/maps/search/?api=1&query=${query}`;
+---
+<div class="gmap" data-gmap data-src={embedSrc}>
+ <div class="gmap-placeholder" data-gmap-placeholder>
+  <p class="gmap-address"><strong>{site.name} Gebäudeservice</strong><br>{site.street}, {site.zipCity}</p>
+  <p class="gmap-note">Zum Anzeigen der Karte lädt Ihr Browser Inhalte von Google Maps. Dabei werden Daten an Google übertragen.</p>
+  <div class="gmap-actions">
+   <button type="button" class="btn btn-secondary" data-consent-open>Karte laden</button>
+   <a class="text-link" href={mapsHref} target="_blank" rel="noopener">In Google Maps öffnen <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+</div>
+
+<script>
+ type ConsentApi = { get: (cat: 'statistik' | 'extern') => boolean };
+ function load(el: HTMLElement) {
+  if (el.querySelector('iframe')) return;
+  const iframe = document.createElement('iframe');
+  iframe.src = el.dataset.src!;
+  iframe.title = 'Standort von MOSAG Gebäudeservice in Google Maps';
+  iframe.loading = 'lazy';
+  iframe.referrerPolicy = 'no-referrer-when-downgrade';
+  iframe.allowFullscreen = true;
+  el.querySelector('[data-gmap-placeholder]')?.remove();
+  el.appendChild(iframe);
+ }
+ function update(extern: boolean) {
+  if (extern) document.querySelectorAll<HTMLElement>('[data-gmap]').forEach(load);
+ }
+ document.addEventListener('mosag:consent', (e) => update(!!(e as CustomEvent).detail?.extern));
+ const api = (window as unknown as { mosagConsent?: ConsentApi }).mosagConsent;
+ if (api) update(api.get('extern'));
+</script>
+
+<style>
+ .gmap { position: relative; margin-top: clamp(24px, 3vw, 40px); aspect-ratio: 4 / 3; border-radius: var(--radius-card); overflow: hidden; background: var(--color-muted); }
+ .gmap :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+ .gmap-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: clamp(20px, 3vw, 40px); }
+ .gmap-address { margin: 0; }
+ .gmap-note { margin: 0; font-size: .9em; opacity: .8; }
+ .gmap-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+</style>
