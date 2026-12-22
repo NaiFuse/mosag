@@ -26,6 +26,7 @@ export const services = [
  {slug:'winterdienst',name:'Winterdienst',seoTitle:'Winterdienst Darmstadt – wenn Sie Schneeräumung, Streudienst oder Winterdienst für Gewerbeflächen und Hausverwaltungen in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'❄',teaser:'Gut vorbereitet auf die kalte Jahreszeit.',intro:'Winterdienstleistungen für gewerbliche Außenflächen nach individueller Vereinbarung und örtlichen Anforderungen.',items:['Abstimmung der zu betreuenden Flächen','Saisonale Einsatzplanung','Dokumentation nach Vereinbarung']},
  {slug:'hausmeisterservice',name:'Hausmeisterservice',seoTitle:'Hausmeisterservice Darmstadt – wenn Sie Objektbetreuung, Objektkontrollen oder die Pflege von Außenanlagen in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'⌂',teaser:'Verlässliche Betreuung rund um Ihre Immobilie.',intro:'Unterstützende Objektbetreuung und regelmäßige Kontroll- und Pflegeaufgaben nach Absprache.',items:['Regelmäßige Objektkontrollen','Pflege gemeinschaftlicher Bereiche','Koordination vereinbarter Serviceaufgaben']},
  {slug:'grundreinigung',name:'Grundreinigung',seoTitle:'Grundreinigung Darmstadt – für Büros, Praxen und Gewerbe | MOSAG',icon:'◈',teaser:'Gründlich bis in Ecken und Fugen.',intro:'Gründliche Reinigung von Büros, Praxen und Gewerbeflächen – auch an den Stellen, die im Alltag liegen bleiben.',items:['Böden, Ränder und Ecken','Sanitärräume und Teeküchen','Türen, Heizkörper und Fensterbänke']},
+ {slug:'haushaltsreinigung',name:'Haushaltsreinigung',seoTitle:'Haushaltsreinigung Darmstadt – auch als Haushaltshilfe | MOSAG',icon:'◇',teaser:'Eine saubere Wohnung, ohne den Samstag zu opfern.',intro:'Reinigung von Wohnungen und Häusern – regelmäßig oder einmalig, mit genau den Arbeiten, die Sie abgeben möchten.',items:['Bad, WC und Küche','Wohn- und Schlafräume, Böden und Innentreppen','Haushaltshilfe nach Absprache']},
  {slug:'sonderreinigung',name:'Sonderreinigung',seoTitle:'Sonderreinigung Darmstadt – wenn Sie Polsterreinigung, Desinfektionsreinigung oder Hilfe bei hartnäckigen Verschmutzungen in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'✧',teaser:'Besondere Aufgaben brauchen passende Lösungen.',intro:'Individuell geplante Reinigungsleistungen außerhalb des üblichen Turnus – passend zum Objekt und Bedarf.',items:['Reinigung bei besonderem Anlass','Individuelle Objektbesichtigung','Leistungsumfang nach Angebot']}
 ];
 
@@ -50,7 +51,7 @@ export const allServices: {title: string; items: {name: string; slug?: string}[]
   {name:'Rasenmähen und Rasenpflege'},{name:'Heckenschnitt'},{name:'Unkrautentfernung'},{name:'Moosentfernung'}]},
  {title:'Entrümpelung und Entsorgung',items:[
   {name:'Entrümpelung'},{name:'Haushaltsauflösung'},{name:'Betriebsauflösung'},{name:'Messie-Wohnung'},{name:'Entsorgung'},{name:'Müllbeseitigung'}]},
- {title:'Privathaushalt',items:[{name:'Haushaltsreinigung'},{name:'Haushaltshilfe'}]}
+ {title:'Privathaushalt',items:[{name:'Haushaltsreinigung',slug:'haushaltsreinigung'},{name:'Haushaltshilfe',slug:'haushaltsreinigung'}]}
 ];
 
 /**
@@ -82,6 +83,7 @@ export const photos: Record<string, PhotoSlot> = {
  hausmeisterservice: { src: '/images/leistungen/hausmeisterservice-mosag.webp', alt: 'Hausmeister wechseln Leuchtmittel und warten Türen im Foyer', note: 'Hausmeisterservice im Objekt' },
  sonderreinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'Reinigungskräfte bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Sonderreinigung / Grundreinigung' },
  grundreinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'Reinigungskräfte bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Grundreinigung (vorläufig Foto der Sonderreinigung)' },
+ haushaltsreinigung: { src: '/images/leistungen/unterhaltsreinigung-mosag.webp', alt: 'Reinigungskräfte reinigen Empfangstheke, Boden und Glaswand in einem Bürogebäude', note: 'Haushaltsreinigung (vorläufig Foto der Unterhaltsreinigung)' },
  process: { alt: 'Gemeinsame Objektbesichtigung vor Angebotserstellung', note: 'Objektbesichtigung / Beratungsgespräch' },
  about1: { alt: 'Reinigungskräfte bei der Arbeit', note: 'Team / Inhaber bei der Arbeit (Hochformat)' },
  about2: { alt: 'Reinigungsausstattung von MOSAG', note: 'Arbeitsmaterial / Ausstattung' },

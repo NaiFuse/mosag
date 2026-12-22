@@ -91,6 +91,8 @@ Gemeinschaftsräume, Keller oder Gewerbeeinheiten, um die sich länger niemand g
 
 Steht die Fläche wegen eines Mieterwechsels leer, ist meist die [Umzugsreinigung](/leistungen/umzugsreinigung/) die passende Leistung.
 
+Geht es um Ihre eigene Wohnung, lesen Sie am besten bei der [Haushaltsreinigung](/leistungen/haushaltsreinigung/) weiter.
+
 ## Wie oft ist eine Grundreinigung sinnvoll?
 
 Das hängt davon ab, wie viele Menschen die Räume nutzen und wie regelmäßig sonst gereinigt wird. Einen festen Termin, der für alle gilt, gibt es nicht.

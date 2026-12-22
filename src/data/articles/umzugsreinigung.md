@@ -195,7 +195,7 @@ Die Umzugsreinigung ist auf leerstehende Räume ausgerichtet. Deshalb sollten M�
 
 ### Reinigt MOSAG auch Privatwohnungen nach dem Auszug?
 
-Die Anforderungen an die Endreinigung einer Wohnung können individuell anhand ihrer Größe, ihres Zustands und der geplanten Übergabe besprochen werden.
+Die Anforderungen an die Endreinigung einer Wohnung können individuell anhand ihrer Größe, ihres Zustands und der geplanten Übergabe besprochen werden. Für bewohnte Wohnungen und Häuser gibt es unsere [Haushaltsreinigung](/leistungen/haushaltsreinigung/).
 
 ### Kann die Reinigung direkt am Tag der Schlüsselübergabe stattfinden?
 
