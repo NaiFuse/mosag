@@ -67,7 +67,7 @@ In Häusern kommen die Innentreppen hinzu. Sie gelten gern als Nebensache und sa
 
 ### Fenster und Polster
 
-Fenster putzen Sie vermutlich seltener als den Boden. Sie laufen deshalb als eigener Punkt im Angebot, mehr dazu steht bei der [Fensterreinigung](/leistungen/fensterreinigung/).
+Fenster putzen Sie vermutlich seltener als den Boden. Sie laufen deshalb als eigener Punkt im Angebot, mehr dazu steht bei der [Fensterreinigung](/leistungen/fensterreinigung/). Für Module auf Garage oder Balkon gibt es die [Solarreinigung](/leistungen/solarreinigung/).
 
 Sofa und Sessel gehören zur Polsterreinigung. Die finden Sie bei unserer [Sonderreinigung](/leistungen/sonderreinigung/).
 

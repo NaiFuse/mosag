@@ -8,7 +8,7 @@ Status: `offen`, `live (Datum)` oder `wartet (Grund)`. Seiten mit `wartet` werde
 |---|---|---|---|
 | 1 | grundreinigung | Grundreinigung | live (2026-12-15) |
 | 2 | haushaltsreinigung | Haushaltsreinigung, Haushaltshilfe | live (2026-12-22) |
-| 3 | solarreinigung | Solar- und Photovoltaikreinigung | offen |
+| 3 | solarreinigung | Solar- und Photovoltaikreinigung | live (2026-12-29) |
 | 4 | gruenpflege | Rasenmähen und Rasenpflege, Heckenschnitt, Unkraut- und Moosentfernung, Außenanlagen | offen |
 | 5 | polsterreinigung | Polsterreinigung | offen |
 | 6 | graffitientfernung | Graffitientfernung | offen |

@@ -81,6 +81,8 @@ Ergänzend zur Industriereinigung bieten wir eine [Fenster- und Glasreinigung](/
 
 Bei schwer zugänglichen Glasflächen, Oberlichtern und anderen Arbeiten in größerer Höhe muss zunächst geklärt werden, ob und unter welchen Voraussetzungen diese gereinigt werden können.
 
+Liegen auf dem Hallendach Solarmodule, finden Sie die passenden Informationen bei der [Solarreinigung](/leistungen/solarreinigung/).
+
 ## Für welche Unternehmen eignet sich unsere Industriereinigung?
 
 ### Produktions- und Fertigungsunternehmen

@@ -169,3 +169,6 @@ Offen: GTM-Container-ID in `src/data/site.ts` (`gtmId`) eintragen und CSP in `ve
 | /leistungen/haushaltsreinigung/ | Neue Leistungsseite (Text, Schema, FAQ, Einzugsgebiet, Formular-Option, Sitemap), deckt auch „Haushaltshilfe“ ab. Foto vorläufig von der Unterhaltsreinigung | 2026-12-22 | Eigene Seite für „Haushaltsreinigung Darmstadt“ |
 | Grund-, Umzugs-, Treppenhausreinigung | Interne Links auf /leistungen/haushaltsreinigung/ | 2026-12-22 | Interne Verlinkung der neuen Seite |
 | /leistungen/ | „Haushaltsreinigung“ und „Haushaltshilfe“ in der Leistungsliste verlinken auf die neue Seite | 2026-12-22 | Interne Verlinkung der neuen Seite |
+| /leistungen/solarreinigung/ | Neue Leistungsseite (Text, Schema, FAQ, Einzugsgebiet, Formular-Option, Sitemap), deckt Photovoltaik und Solarthermie ab. Foto vorläufig von der Fensterreinigung | 2026-12-29 | Eigene Seite für „Solarreinigung Darmstadt“ |
+| Industriereinigung, Hausmeisterservice, Haushaltsreinigung | Interne Links auf /leistungen/solarreinigung/ | 2026-12-29 | Interne Verlinkung der neuen Seite |
+| /leistungen/ | „Solar- und Photovoltaikreinigung“ in der Leistungsliste verlinkt auf die neue Seite | 2026-12-29 | Interne Verlinkung der neuen Seite |

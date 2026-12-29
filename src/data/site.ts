@@ -27,6 +27,7 @@ export const services = [
  {slug:'hausmeisterservice',name:'Hausmeisterservice',seoTitle:'Hausmeisterservice Darmstadt – wenn Sie Objektbetreuung, Objektkontrollen oder die Pflege von Außenanlagen in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'⌂',teaser:'Verlässliche Betreuung rund um Ihre Immobilie.',intro:'Unterstützende Objektbetreuung und regelmäßige Kontroll- und Pflegeaufgaben nach Absprache.',items:['Regelmäßige Objektkontrollen','Pflege gemeinschaftlicher Bereiche','Koordination vereinbarter Serviceaufgaben']},
  {slug:'grundreinigung',name:'Grundreinigung',seoTitle:'Grundreinigung Darmstadt – für Büros, Praxen und Gewerbe | MOSAG',icon:'◈',teaser:'Gründlich bis in Ecken und Fugen.',intro:'Gründliche Reinigung von Büros, Praxen und Gewerbeflächen – auch an den Stellen, die im Alltag liegen bleiben.',items:['Böden, Ränder und Ecken','Sanitärräume und Teeküchen','Türen, Heizkörper und Fensterbänke']},
  {slug:'haushaltsreinigung',name:'Haushaltsreinigung',seoTitle:'Haushaltsreinigung Darmstadt – auch als Haushaltshilfe | MOSAG',icon:'◇',teaser:'Eine saubere Wohnung, ohne den Samstag zu opfern.',intro:'Reinigung von Wohnungen und Häusern – regelmäßig oder einmalig, mit genau den Arbeiten, die Sie abgeben möchten.',items:['Bad, WC und Küche','Wohn- und Schlafräume, Böden und Innentreppen','Haushaltshilfe nach Absprache']},
+ {slug:'solarreinigung',name:'Solarreinigung',seoTitle:'Solarreinigung Darmstadt – Photovoltaik und Solaranlagen | MOSAG',icon:'☀',teaser:'Wenn der Regen allein nicht mehr reicht.',intro:'Reinigung von Photovoltaik- und Solaranlagen an Wohnhäusern und Gewerbeobjekten – nach Klärung von Zugang, Zustand und Herstellerangaben.',items:['Photovoltaikmodule und Solarkollektoren','Staub, Pollen und Vogelkot','Zugang und Umfang nach Absprache']},
  {slug:'sonderreinigung',name:'Sonderreinigung',seoTitle:'Sonderreinigung Darmstadt – wenn Sie Polsterreinigung, Desinfektionsreinigung oder Hilfe bei hartnäckigen Verschmutzungen in Ihrer Nähe suchen, ist MOSAG Gebäudeservice die richtige Wahl',icon:'✧',teaser:'Besondere Aufgaben brauchen passende Lösungen.',intro:'Individuell geplante Reinigungsleistungen außerhalb des üblichen Turnus – passend zum Objekt und Bedarf.',items:['Reinigung bei besonderem Anlass','Individuelle Objektbesichtigung','Leistungsumfang nach Angebot']}
 ];
 
@@ -36,7 +37,7 @@ export const allServices: {title: string; items: {name: string; slug?: string}[]
   {name:'Gebäudereinigung'},{name:'Unterhaltsreinigung',slug:'unterhaltsreinigung'},{name:'Büroreinigung',slug:'bueroreinigung'},{name:'Gewerbereinigung'},
   {name:'Treppenhausreinigung',slug:'treppenhausreinigung'},{name:'Reinigung von Mehrmieterobjekten'},{name:'Sanitärreinigung'},{name:'Hygienereinigung'},{name:'Kellerreinigung'},{name:'Reinigungskraft'}]},
  {title:'Glas und Fenster',items:[
-  {name:'Glas- und Fensterreinigung',slug:'fensterreinigung'},{name:'Glas- und Rahmenreinigung'},{name:'Glas- und Spiegelreinigung'},{name:'Wintergarten-Reinigung'},{name:'Solar- und Photovoltaikreinigung'}]},
+  {name:'Glas- und Fensterreinigung',slug:'fensterreinigung'},{name:'Glas- und Rahmenreinigung'},{name:'Glas- und Spiegelreinigung'},{name:'Wintergarten-Reinigung'},{name:'Solar- und Photovoltaikreinigung',slug:'solarreinigung'}]},
  {title:'Bau und Umzug',items:[
   {name:'Baureinigung',slug:'baureinigung'},{name:'Bauendreinigung'},{name:'Baufeinreinigung'},{name:'Umzugsreinigung',slug:'umzugsreinigung'}]},
  {title:'Branchen und Einrichtungen',items:[
@@ -84,6 +85,7 @@ export const photos: Record<string, PhotoSlot> = {
  sonderreinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'Reinigungskräfte bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Sonderreinigung / Grundreinigung' },
  grundreinigung: { src: '/images/leistungen/sonderreinigung-mosag.webp', alt: 'Reinigungskräfte bei der Grundreinigung einer Großküche mit Einscheibenmaschine', note: 'Grundreinigung (vorläufig Foto der Sonderreinigung)' },
  haushaltsreinigung: { src: '/images/leistungen/unterhaltsreinigung-mosag.webp', alt: 'Reinigungskräfte reinigen Empfangstheke, Boden und Glaswand in einem Bürogebäude', note: 'Haushaltsreinigung (vorläufig Foto der Unterhaltsreinigung)' },
+ solarreinigung: { src: '/images/leistungen/fensterreinigung-mosag.webp', alt: 'Reinigungskräfte reinigen Glasfassade und Eingangstüren mit Fensterabzieher', note: 'Solarreinigung (vorläufig Foto der Fensterreinigung)' },
  process: { alt: 'Gemeinsame Objektbesichtigung vor Angebotserstellung', note: 'Objektbesichtigung / Beratungsgespräch' },
  about1: { alt: 'Reinigungskräfte bei der Arbeit', note: 'Team / Inhaber bei der Arbeit (Hochformat)' },
  about2: { alt: 'Reinigungsausstattung von MOSAG', note: 'Arbeitsmaterial / Ausstattung' },

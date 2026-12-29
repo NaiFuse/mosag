@@ -66,6 +66,8 @@ Wir entfernen Unkraut aus Fugen, Wegen, Hofflächen und Beeten und halten die ve
 
 Auch Rasenmähen und Rasenpflege, Heckenschnitt und Moosentfernung können Sie bei uns beauftragen.
 
+Gehört eine Photovoltaikanlage zum Gebäude, lesen Sie mehr dazu bei unserer [Solarreinigung](/leistungen/solarreinigung/).
+
 Im Winter übernehmen wir auf Wunsch auch den [Winterdienst](/leistungen/winterdienst/) für dieselben Flächen.
 
 ### Koordination vereinbarter Serviceaufgaben
